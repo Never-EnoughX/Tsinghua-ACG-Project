@@ -1,0 +1,65 @@
+{
+  "method": "Five temporally separated high-area frames tested for actual shared-edge surface connectivity. Largest-area connected component is the bulk water. Flying components are excluded. Areas and distances are scene units.",
+  "selected": [
+    {
+      "index": 28,
+      "time": 1.1666666666666667,
+      "main_liquid_area": 43.20339322877358,
+      "area_above_z028": 13.297524753438537,
+      "main_q99_height": 0.857501228650411,
+      "main_surface_max_height": 1.1230196952819824,
+      "elevated_sheet_5_to_95_percentile_spans": [
+        2.5824671496947604,
+        3.46256154179573
+      ]
+    },
+    {
+      "index": 31,
+      "time": 1.2916666666666667,
+      "main_liquid_area": 42.79033523761302,
+      "area_above_z028": 11.96863536665761,
+      "main_q99_height": 0.9734183549880981,
+      "main_surface_max_height": 1.2480823993682861,
+      "elevated_sheet_5_to_95_percentile_spans": [
+        2.516935606797536,
+        3.3997602244218186
+      ]
+    },
+    {
+      "index": 51,
+      "time": 2.125,
+      "main_liquid_area": 32.04038510424482,
+      "area_above_z028": 9.99232488525501,
+      "main_q99_height": 1.472861886024475,
+      "main_surface_max_height": 1.6873273849487305,
+      "elevated_sheet_5_to_95_percentile_spans": [
+        1.4210507631301876,
+        2.31594074567159
+      ]
+    },
+    {
+      "index": 54,
+      "time": 2.25,
+      "main_liquid_area": 32.68911561162109,
+      "area_above_z028": 9.312426700737209,
+      "main_q99_height": 1.3559813499450684,
+      "main_surface_max_height": 1.6419092416763306,
+      "elevated_sheet_5_to_95_percentile_spans": [
+        1.6138599127531048,
+        2.369733921686808
+      ]
+    },
+    {
+      "index": 48,
+      "time": 2.0,
+      "main_liquid_area": 31.802166924723736,
+      "area_above_z028": 8.911147191625286,
+      "main_q99_height": 1.3768571217854817,
+      "main_surface_max_height": 1.5805206298828125,
+      "elevated_sheet_5_to_95_percentile_spans": [
+        1.2048425460855166,
+        2.3512207200129827
+      ]
+    }
+  ]
+}

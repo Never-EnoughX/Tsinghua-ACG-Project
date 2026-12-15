@@ -1,0 +1,87 @@
+{
+  "outflow_markers": 906,
+  "west_markers": 69,
+  "exterior_stem_clearance_m": -0.013824390389682452,
+  "first_deposition_events": [
+    {
+      "id": 1536969,
+      "time": 2.233742561340332,
+      "target": "young peltate blade 2"
+    },
+    {
+      "id": 1550993,
+      "time": 2.0969142570495607,
+      "target": "young peltate blade 2"
+    },
+    {
+      "id": 1550994,
+      "time": 2.102591814994812,
+      "target": "young peltate blade 2"
+    },
+    {
+      "id": 1565274,
+      "time": 2.0642746772766114,
+      "target": "young peltate blade 2"
+    },
+    {
+      "id": 1579214,
+      "time": 2.0591845474243167,
+      "target": "young peltate blade 2"
+    },
+    {
+      "id": 1636844,
+      "time": 1.2257843418121337,
+      "target": "exterior petiole",
+      "segment": 16,
+      "weight": 0.042842148139200606,
+      "wetting_impulse_Ns": [
+        -0.130247740778421,
+        -0.01607548263930078,
+        0.024614853353771185
+      ]
+    },
+    {
+      "id": 1637354,
+      "time": 1.3644763479232789,
+      "target": "exterior petiole",
+      "segment": 21,
+      "weight": 0.5252143450733826,
+      "wetting_impulse_Ns": [
+        -0.0005362426544096056,
+        -0.01884509183050464,
+        0.02625202484577892
+      ]
+    }
+  ],
+  "exterior_stem_events": [
+    {
+      "id": 1636844,
+      "time": 1.2257843418121337,
+      "target": "exterior petiole",
+      "segment": 16,
+      "weight": 0.042842148139200606,
+      "wetting_impulse_Ns": [
+        -0.130247740778421,
+        -0.01607548263930078,
+        0.024614853353771185
+      ]
+    },
+    {
+      "id": 1637354,
+      "time": 1.3644763479232789,
+      "target": "exterior petiole",
+      "segment": 21,
+      "weight": 0.5252143450733826,
+      "wetting_impulse_Ns": [
+        -0.0005362426544096056,
+        -0.01884509183050464,
+        0.02625202484577892
+      ]
+    }
+  ],
+  "flight_sampling_hz": 2000.0,
+  "exterior_generalized_translation_impulse_bound_Ns": 0.11327783478032431,
+  "exterior_generalized_angular_impulse_bound_Nms": 0.12236538349065249,
+  "exterior_tip_motion_bound_m": 0.0006109077878227566,
+  "exterior_coupling": "External escaped markers deposit on first physical contact. This unrendered outflow load is recorded separately; only in-tank plant contact is fed into the coupled mechanics."
+}

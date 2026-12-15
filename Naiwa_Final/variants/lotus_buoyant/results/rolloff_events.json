@@ -1,0 +1,250 @@
+{
+  "contact_sha256": "972cf01a1624fe6630956ba8224ea624733497dd20ab46d1ee116caaa453e3e3",
+  "water_gauge_sha256": "934317248a84666f6b25a913dde7c4f9717b944dfa8725a02a64462b9411cf72",
+  "units": "SI, local t=0 at end of entry shot",
+  "rolls": [
+    {
+      "kind": "natural",
+      "bunny": 1,
+      "partner": null,
+      "seated_time": 1.4583333333333333,
+      "onset": 1.5,
+      "first_belly_contact": 1.4583333333333333,
+      "last_elastic_support_time": 2.25,
+      "last_flank_contact": 2.466145833333333,
+      "support_exit": 2.466145833333333,
+      "water_entry": 2.5833333333333335,
+      "submerged_time": 2.7083333333333335,
+      "collision_time": null,
+      "contact": null,
+      "nearest_wall": "east",
+      "direction_local": [
+        0.9965995896873564,
+        -0.08239695282589483
+      ],
+      "travel_tangent_m": 0.6892645021711845,
+      "frog_relative_orientation_change_deg": 179.34774569151705,
+      "earliest_glass_floor_contact_s": null,
+      "estimated_water_volume_fraction_at_entry": 0.27766998140512583,
+      "seated_support_longitudinal_fraction": 0.013904788066111154,
+      "widest_supported_scan_fraction": 0.3209756832755287,
+      "widest_support_time": 1.5416666666666667,
+      "total_belly_impulse_to_roll_Ns": 142.82486622300152,
+      "initial_to_support_exit_seconds": 1.0078124999999998,
+      "median_relative_motion_before_onset_ms": 1.0787932218462681,
+      "fall_in_gravitational_potential_between_onset_and_submersion_J": 125.73026584840326,
+      "other_toy_normal_impulse_between_seat_and_water_Ns": 0.0,
+      "measured_water_response": {
+        "pressure_sha256": "a3bf9e6c535dd40fc1da627df0c9b45da55db3276b9d4f7aff2f5dc9a053bbbf",
+        "window_seconds": [
+          2.5,
+          3.0
+        ],
+        "net_fluid_impulse_on_toy_Ns": [
+          -10.124937364831567,
+          3.709804069250822,
+          121.68541339039803
+        ],
+        "net_fluid_angular_impulse_about_toy_com_Nms": [
+          1.664977766922675,
+          -2.1224008527351543,
+          0.46555180836003274
+        ],
+        "peak_wet_grid_faces": 2816,
+        "peak_local_water_height_rms_change_m": 0.08483373497570458
+      }
+    },
+    {
+      "kind": "collision",
+      "bunny": 4,
+      "partner": 5,
+      "seated_time": 8.083333333333334,
+      "onset": 8.2734375,
+      "first_belly_contact": 6.5,
+      "last_elastic_support_time": 9.583333333333334,
+      "last_flank_contact": 9.783854166666666,
+      "support_exit": 9.783854166666666,
+      "water_entry": 9.791666666666666,
+      "submerged_time": 9.875,
+      "collision_time": 8.2734375,
+      "contact": {
+        "time": 8.2734375,
+        "normal_sum_Ns": 51.882009308998676,
+        "net_world_impulse_Ns": [
+          45.515041761037736,
+          2.84613765424856,
+          -34.74018899316984
+        ],
+        "instantaneous_peak_normal_Ns": 10.62804521601413,
+        "first_contact_world_m": [
+          0.5020897373507371,
+          -0.3473982221424564,
+          0.8626248389649374
+        ],
+        "duration_s": 0.21875
+      },
+      "nearest_wall": "east",
+      "direction_local": [
+        0.999984590445373,
+        0.005551474740964897
+      ],
+      "travel_tangent_m": 0.9498414013687688,
+      "frog_relative_orientation_change_deg": 177.5691864826339,
+      "earliest_glass_floor_contact_s": null,
+      "estimated_water_volume_fraction_at_entry": 0.4007801762470692,
+      "seated_support_longitudinal_fraction": 0.484035176055895,
+      "widest_supported_scan_fraction": 0.484035176055895,
+      "widest_support_time": 8.083333333333334,
+      "total_belly_impulse_to_roll_Ns": 328.97803451672615,
+      "initial_to_support_exit_seconds": 3.283854166666666,
+      "median_relative_motion_before_onset_ms": 0.007560756889999574,
+      "fall_in_gravitational_potential_between_onset_and_submersion_J": 159.57010835651295,
+      "other_toy_normal_impulse_between_seat_and_water_Ns": 51.882009308998676,
+      "measured_water_response": {
+        "pressure_sha256": "a3bf9e6c535dd40fc1da627df0c9b45da55db3276b9d4f7aff2f5dc9a053bbbf",
+        "window_seconds": [
+          9.666666666666666,
+          10.208333333333332
+        ],
+        "net_fluid_impulse_on_toy_Ns": [
+          -7.659228573553264,
+          -5.761006637752871,
+          123.11302048387006
+        ],
+        "net_fluid_angular_impulse_about_toy_com_Nms": [
+          -1.0470835920591526,
+          -3.6417500579555053,
+          -0.1478977043152554
+        ],
+        "peak_wet_grid_faces": 3016,
+        "peak_local_water_height_rms_change_m": 0.07868995128817231
+      }
+    }
+  ],
+  "body_response": {
+    "frog_mass_kg": 1126.1489356799998,
+    "bunny_mass_kg": [
+      19.14374343894737,
+      19.958263844372485,
+      19.548175491270566,
+      19.14374343894737,
+      19.958263844372485
+    ],
+    "bunny_displaced_volume_m3": [
+      0.023939756382546258,
+      0.02495833564509629,
+      0.024445509337123198,
+      0.023939756382546258,
+      0.02495833564509629
+    ],
+    "bunny_effective_density_kg_m3": [
+      799.663251916151,
+      799.663251916151,
+      799.6632519161509,
+      799.663251916151,
+      799.663251916151
+    ],
+    "previous_mass_kg": 92.34421272575999,
+    "mass_ratio_to_previous": 0.20730853481635786,
+    "theoretical_quiescent_displaced_fraction": [
+      0.7996632519161511,
+      0.799663251916151,
+      0.7996632519161508,
+      0.7996632519161511,
+      0.799663251916151
+    ],
+    "bunny_belly_support": [
+      {
+        "bunny": 1,
+        "first_support_s": 1.4583333333333333,
+        "last_support_s": 2.25,
+        "supported_frames": 10,
+        "total_measured_belly_normal_impulse_Ns": 142.8248662230015,
+        "peak_frame_belly_normal_impulse_Ns": 51.303682319505164,
+        "peak_scene_belly_indent_during_support_m": 0.086321160197258
+      },
+      {
+        "bunny": 2,
+        "first_support_s": 3.0833333333333335,
+        "last_support_s": 3.4166666666666665,
+        "supported_frames": 4,
+        "total_measured_belly_normal_impulse_Ns": 117.95441518832634,
+        "peak_frame_belly_normal_impulse_Ns": 57.45001366775219,
+        "peak_scene_belly_indent_during_support_m": 0.05195082351565361
+      },
+      {
+        "bunny": 3,
+        "first_support_s": 4.833333333333333,
+        "last_support_s": 5.041666666666667,
+        "supported_frames": 6,
+        "total_measured_belly_normal_impulse_Ns": 60.42118638166819,
+        "peak_frame_belly_normal_impulse_Ns": 13.816244192717097,
+        "peak_scene_belly_indent_during_support_m": 0.10789208114147186
+      },
+      {
+        "bunny": 4,
+        "first_support_s": 6.5,
+        "last_support_s": 9.583333333333334,
+        "supported_frames": 49,
+        "total_measured_belly_normal_impulse_Ns": 560.0250437983989,
+        "peak_frame_belly_normal_impulse_Ns": 52.54406282397697,
+        "peak_scene_belly_indent_during_support_m": 0.09960931539535522
+      },
+      {
+        "bunny": 5,
+        "first_support_s": 8.541666666666666,
+        "last_support_s": 13.5,
+        "supported_frames": 119,
+        "total_measured_belly_normal_impulse_Ns": 908.5830335374977,
+        "peak_frame_belly_normal_impulse_Ns": 40.64876317011624,
+        "peak_scene_belly_indent_during_support_m": 0.08119189739227295
+      }
+    ],
+    "peak_tilt_degrees": 7.628184204985291,
+    "peak_initial_to_lowest_com_drop_m": 0.07113134285443426,
+    "minimum_com_height_m": -0.16495008653010562,
+    "maximum_belly_indentation_m": 0.10789208114147186,
+    "exact_mesh_mean_density_kg_m3": [
+      800.0000000000001,
+      800.0,
+      800.0,
+      800.0000000000001,
+      800.0
+    ],
+    "exact_mesh_displacement_m3": [
+      0.02392967929868421,
+      0.024947829805465605,
+      0.02443521936408821,
+      0.02392967929868421,
+      0.024947829805465605
+    ],
+    "unloaded_duration_s": 13.5,
+    "unloaded_sha256": "e4332dc08e1c985cfe717efab6d52d9baa2bcf92fbdd9aac8264f3f9a1c59015",
+    "maximum_extra_draft_vs_unloaded_m": 0.012967507476953272,
+    "final_extra_draft_vs_unloaded_m": 0.006151928330477591
+  },
+  "counterfactual": {
+    "source_sha256": "ec10f14d34ec2e80364b4b689321408c90ffe04a6a13f6327837325c74460c8d",
+    "bunny": 4,
+    "control_water_gauge_sha256": "5ed901dcd784e4170061ea01dc07a0eab71373c9c4e34df7c0a884b6e8cadc46",
+    "comparison_endpoint_s": 13.5,
+    "original_world_height_at_endpoint_m": -0.19883648532528608,
+    "control_world_height_at_endpoint_m": 0.6532830335255994,
+    "original_vertical_velocity_at_endpoint_m_s": 0.0905239202533665,
+    "control_vertical_velocity_at_endpoint_m_s": -0.3287783469234337,
+    "original_submerged_fraction_at_endpoint": 0.7489489853666453,
+    "control_submerged_fraction_at_endpoint": 0.0,
+    "control_pair_normal_impulse_Ns": 0.0,
+    "maximum_preimpact_com_difference_m": 0.002124533374494526,
+    "control_belly_normal_support_in_final_half_second_Ns": 88.33445803898593,
+    "signed_world_height_at_main_entry_m": 0.6949792347836421,
+    "reference_open_water_fraction_at_main_entry": 0.0,
+    "final_world_height_m": 0.6532830335255994,
+    "final_skin_span_longitudinal_fraction": 0.19736430160580762,
+    "main_com_z_at_entry_m": -0.029053620830737776,
+    "control_minus_main_com_z_at_entry_m": 0.7240328556143799,
+    "control_belly_impulse_within_quarter_second_of_main_entry_Ns": 92.51440089808665,
+    "collision_caused_loss_of_support_verified": true
+  },
+  "waterline_method": "Median neighbouring open-water gauges when supplied; otherwise the incident plane. Immersion uses volume quadrature of the closed scanned rabbit, excluding solid frog tissue."
+}

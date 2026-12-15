@@ -1,0 +1,118 @@
+{
+  "states": 145,
+  "fluid_steps": 1152,
+  "leaf_vertices": 2305,
+  "rate_hz": 192,
+  "first_contact_s": 1.765625,
+  "last_contact_s": 4.28125,
+  "contacts_marker_steps_blade_stem": [
+    171159,
+    109
+  ],
+  "peak_single_step_body_impulse_Ns": [
+    12.223391384375969,
+    0.030607515963686188
+  ],
+  "sum_node_impulse_magnitudes_Ns": [
+    405.5923159495287,
+    0.23366428972076392
+  ],
+  "max_step_momentum_imbalance_Ns": 7.2786643387844706e-06,
+  "total_signed_momentum_imbalance_Ns": [
+    1.0315188887943805e-05,
+    4.077819539816119e-07,
+    -1.3433564163278788e-05
+  ],
+  "peak_leaf_motion_from_first_frame_m": 0.2095262585530876,
+  "peak_leaf_motion_time_s": 2.4166666666666665,
+  "leaf_sha256": "86760b69c919c538767fcff6dbe23d1ed2a1a4fa33cf07bbb39c464fd03fd24f",
+  "exchange_sha256": "d33042349c6bdf8b5bceed62c0639166f95833361a853d297abd02fc487a1c32",
+  "method": "A swept sphere representing each FLIP marker tests both sides of moving triangles and the tapered petiole each liquid substep. FLIP velocity changes give the fluid momentum; the opposite normal impulse is distributed by triangle barycentrics or stem segment shape functions.",
+  "exterior": {
+    "outflow_markers": 906,
+    "west_markers": 69,
+    "exterior_stem_clearance_m": -0.013824390389682452,
+    "first_deposition_events": [
+      {
+        "id": 1536969,
+        "time": 2.233742561340332,
+        "target": "young peltate blade 2"
+      },
+      {
+        "id": 1550993,
+        "time": 2.0969142570495607,
+        "target": "young peltate blade 2"
+      },
+      {
+        "id": 1550994,
+        "time": 2.102591814994812,
+        "target": "young peltate blade 2"
+      },
+      {
+        "id": 1565274,
+        "time": 2.0642746772766114,
+        "target": "young peltate blade 2"
+      },
+      {
+        "id": 1579214,
+        "time": 2.0591845474243167,
+        "target": "young peltate blade 2"
+      },
+      {
+        "id": 1636844,
+        "time": 1.2257843418121337,
+        "target": "exterior petiole",
+        "segment": 16,
+        "weight": 0.042842148139200606,
+        "wetting_impulse_Ns": [
+          -0.130247740778421,
+          -0.01607548263930078,
+          0.024614853353771185
+        ]
+      },
+      {
+        "id": 1637354,
+        "time": 1.3644763479232789,
+        "target": "exterior petiole",
+        "segment": 21,
+        "weight": 0.5252143450733826,
+        "wetting_impulse_Ns": [
+          -0.0005362426544096056,
+          -0.01884509183050464,
+          0.02625202484577892
+        ]
+      }
+    ],
+    "exterior_stem_events": [
+      {
+        "id": 1636844,
+        "time": 1.2257843418121337,
+        "target": "exterior petiole",
+        "segment": 16,
+        "weight": 0.042842148139200606,
+        "wetting_impulse_Ns": [
+          -0.130247740778421,
+          -0.01607548263930078,
+          0.024614853353771185
+        ]
+      },
+      {
+        "id": 1637354,
+        "time": 1.3644763479232789,
+        "target": "exterior petiole",
+        "segment": 21,
+        "weight": 0.5252143450733826,
+        "wetting_impulse_Ns": [
+          -0.0005362426544096056,
+          -0.01884509183050464,
+          0.02625202484577892
+        ]
+      }
+    ],
+    "flight_sampling_hz": 2000.0,
+    "exterior_generalized_translation_impulse_bound_Ns": 0.11327783478032431,
+    "exterior_generalized_angular_impulse_bound_Nms": 0.12236538349065249,
+    "exterior_tip_motion_bound_m": 0.0006109077878227566,
+    "exterior_coupling": "External escaped markers deposit on first physical contact. This unrendered outflow load is recorded separately; only in-tank plant contact is fed into the coupled mechanics."
+  }
+}

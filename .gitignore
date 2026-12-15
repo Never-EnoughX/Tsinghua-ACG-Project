@@ -1,0 +1,19 @@
+__pycache__/
+.venv/
+.work/
+.render_work/
+.taichi-cache/
+*.log
+*.blend1
+*.aux
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Render meshes, full restart checkpoints and earlier local movie exports
+Naiwa_Final/variants/*/cache/**/F[0-9][0-9][0-9][0-9].npz
+Naiwa_Final/variants/*/cache/entry_restart.npz
+Naiwa_Final/variants/*/cache/entry_frames/
+Naiwa_Final/film/
+Naiwa_Final/results/scene.npz
+ACG_Project_Announcement_zh/work/

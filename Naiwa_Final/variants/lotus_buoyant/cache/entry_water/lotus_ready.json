@@ -1,0 +1,7 @@
+{
+  "lotus.npz": "86760b69c919c538767fcff6dbe23d1ed2a1a4fa33cf07bbb39c464fd03fd24f",
+  "manifest.json": "6e1fb12c642a0599712507760494dee174f9baf87d60c692e5d35857d382f5c9",
+  "plant_restart.npz": "141d69fda39a72cd139f86c1fd1377b2dc7e817de5409e780911ae90caf0a8fb",
+  "body_coupled.npz": "805453270dcdb38158da0f5703c2fd0ab3d0788990be46cfdb3adfbe79fa812e",
+  "plant_exchange.npz": "d33042349c6bdf8b5bceed62c0639166f95833361a853d297abd02fc487a1c32"
+}

@@ -1,0 +1,95 @@
+% UTF-8. Compile twice with XeLaTeX from this directory.
+\documentclass[sigconf,nonacm]{acmart}
+\usepackage{xeCJK}
+\usepackage{tabularx}
+\usepackage{tikz}
+\raggedbottom
+\setCJKmainfont{FandolSong-Regular.otf}[BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf]
+\setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf]
+\settopmatter{printacmref=false,printccs=false,printfolios=true}
+\renewcommand{\abstractname}{摘要}
+\renewcommand{\figurename}{图}
+\renewcommand{\tablename}{表}
+\graphicspath{{figures/}}
+
+\begin{document}
+\title{奶蛙与荷叶：玻璃水槽中的接触与浮沉}
+\subtitle{高级计算机图形学课程项目期中报告}
+\author{ACG 项目组}
+\affiliation{\institution{高级计算机图形学课程}\city{北京}\country{中国}}
+\renewcommand{\shortauthors}{ACG 项目组}
+
+\begin{abstract}
+一只玩具兔落到浮在水面的奶蛙身上，肚皮会凹下多少，整只奶蛙又会下沉多少？为区分这两种运动，我们让奶蛙落入透明水槽并仰浮，再让五只兔子依次从盆栽荷叶滑向蛙腹。我们关注同一次接触如何改变叶片、兔子、腹面和水面的运动，并设计对照试验来区分这些响应。
+\end{abstract}
+
+\begin{teaserfigure}
+\centering
+\includegraphics[width=.485\textwidth]{entry-top.jpg}\hfill
+\includegraphics[width=.485\textwidth]{bunny-leaf-wide.png}
+\caption{左图为奶蛙入水时的俯视图，仿真时刻为 $t=1.42\,\mathrm{s}$。右图取自单兔接触试验，叶柄支撑的荷叶上有一只白兔，奶蛙在玻璃水槽中仰浮。}
+\Description{左图显示荷叶从盆栽伸到玻璃水槽上方，水花沿奶蛙身侧扬起。右图显示单兔试验全景，白兔位于绿色荷叶上，下方可见叶柄和水面，奶蛙肚皮朝上。}
+\label{fig:entry}
+\end{teaserfigure}
+\maketitle
+
+\section{选题与场景}
+项目选择物理仿真方向。奶蛙先从空中落入有玻璃侧壁和底面的水槽，在重力和浮力作用下调整姿态。待它仰面浮起，兔子依次从空中落到荷叶上。一根叶柄从水槽外的花盆伸到水面上方，支撑着整片叶子。兔子压弯叶片、沿叶面滑动，离开叶缘后落向蛙腹。我们希望在同一套物理规则下观察两种滚落。一只兔子可能失去腹面支撑后自行滚下，另一只可能因后来的兔子碰撞而失稳入水。
+
+场景中有两个可直接观察的差别。落在腹部中央和偏向一侧，即使质量相同，也可能产生不同的凹陷和力矩。兔子随后入水时，新产生的波又可能与奶蛙入水留下的反射波叠加。保留水槽的侧壁和连续的水体状态，才能把这些先后发生的作用联系起来。
+
+\section{阶段进展}
+已把奶蛙入水的位姿与逐帧液面接入 Blender。图~\ref{fig:entry} 左侧的入水帧显示落点与池壁的相对位置，供后续比较水波传播时使用。我们另用一只兔子测试叶面接触，右图记录了兔子受荷叶支撑时的场景。
+
+
+\newpage
+\section{物理表示与求解思路}
+\textbf{叶片、叶柄与兔子。}
+荷叶用带预张力和弯曲刚度的三角薄壳表示，网格有 2,305 个顶点和 4,512 个三角形。将叶面载荷投影到 44 个弯曲振型上，更新模态幅值。叶柄通过六自由度弹簧与阻尼支撑叶心，叶片随叶柄平移和转动。兔子采用封闭的 Stanford Bunny 三角网格，质量和转动惯量决定其平移与转动响应。在接触点，根据双方的相对速度计算法向冲量和库仑摩擦冲量，并把反向冲量分配给受力叶面。偏离兔子质心的冲量还会产生角冲量，改变它离开叶缘时的朝向。
+
+\textbf{蛙腹与漂浮躯干。}
+奶蛙的躯干随水面升沉和倾转，腹面在躯干坐标系中单独形变。兔子压入腹面时，弹性项提供恢复力，阻尼项抑制持续振荡；腹面位移在与躯干相接的边缘逐渐减为零。把刚体位姿与局部位移合成，就得到用于下一次接触检测的皮肤表面。后续分别跟踪局部压陷量与躯干吃水，便可区分肚皮回弹和整只奶蛙的升沉。
+
+\textbf{水与固体边界。}
+水体采用三维 PIC/FLIP 方法。粒子先将速度传到交错 MAC 网格，网格面保存速度分量，单元中心保存压力。用 Jacobi 迭代求压力，再由压力梯度校正网格速度，并约束池壁处的法向流动。回传粒子时，PIC 取网格速度的插值，FLIP 取速度变化量的插值，二者混合以减轻数值耗散。每个流体步在浸湿的兔体边界累加压力冲量和角冲量，将其传给后续的固体步。奶蛙躯干的浮力按局部液面与浸没体积估算，躯干的运动和腹面的局部变形则给出流体固壁速度。
+
+\clearpage
+\section{后续验证与改进}
+\subsection*{叶面承载与偏心接触}
+先用单只兔子改变其在叶面上的初始落点，分别记录叶缘挠度、离叶时刻和角速度。将离叶前最后一次法向接触和叶缘回弹对齐，可以判断叶面何时失去支撑。随后固定兔子质量，分别改变叶片与叶柄的刚度，比较离叶方向。再减小时间步，检查离叶时刻是否稳定。
+
+\subsection*{腹面压陷与两种滚落}
+从相同的仰浮状态出发，比较无兔与单兔落腹时的响应。设接触区域中同一个腹面顶点在躯干坐标系里的静止位置为 $x_0$，受载后的位置为 $x(t)$，静止时的外法向为 $n_0$。沿内法向的凹陷量记为
+\[ d(t)=-[x(t)-x_0]\mathbin{\cdot}n_0. \]
+另取躯干上的固定参考点，用附近液面高度减去该点的世界坐标高度，比较有兔和无兔两组的吃水变化。对于多兔场景，保留所有初值和释放时刻，只关闭两只指定兔子之间的接触。比较两次计算中被碰兔子的角速度、最后一次受到蛙腹支撑的时间和入水位置，用来判断另一只兔子的碰撞对滚落起了多大作用。
+
+\subsection*{水波传播与浮回}
+在落点附近和对侧玻璃壁前各设一个水位测点，记录波峰的到达次序、近壁反射和后续衰减。兔子入水后，同时记录其质心和附近连通液面；由于耳朵可能仍露出水面，判断全身浸没时还应检查兔子网格相对局部液面的位置。后续将以水位曲线和这些几何记录校验镜头中的沉浮过程。
+
+\begin{figure}[h]
+\centering\input{figures/gauges.tex}
+\caption{后续对照实验的测量示意。$d$ 为局部腹面凹陷量，$P$ 为随躯干运动的参考点，$\eta_1$ 和 $\eta_2$ 分别为落点附近与对侧壁前的水面高度。}
+\Description{水槽剖面示意，曲线表示受载腹面和水面，两个测点分别位于浮体附近与远端池壁前。}
+\end{figure}
+\newpage
+\section{项目时间表}
+\begin{table}[h]
+\caption{阶段安排与可检查的交付物。}
+\label{tab:schedule}
+\small\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\columnwidth}{@{}p{.23\columnwidth}X@{}}
+\toprule
+时间 & 工作与交付物 \\
+\midrule
+12/3--12/8 & 检查叶片承载和偏心接触，比较两种落点的离叶速度。\\
+12/9--12/15 & 检查腹面凹陷与躯干吃水，并记录近壁与远端测点的水位。\\
+12/16--12/22 & 复核两种滚落的接触记录，完成性能对照和演示排练。\\
+\bottomrule
+\end{tabularx}
+\end{table}
+\section{工具与复现}
+Python 配置释放位置、初始姿态及对照条件。NumPy 按时间保存质心、姿态四元数、变形顶点和水位测点，便于重算腹面凹陷与波峰到达时间。自编流体与固体分步推进，力学步长为 $1/384$ 秒，流体步长为 $1/192$ 秒。Taichi 的 CUDA 后端并行执行粒子与网格传输、压力投影及浸湿边界采样。
+
+每秒导出 24 组同步状态。Blender Cycles 根据同一时刻的刚体位姿、薄壳顶点和水面网格计算玻璃折射、叶影和水面反光。集群用 Slurm 将不同帧分配给 H100，同一缓存可从不同机位复用。性能对照将固定粒子数、网格间距和模拟时长，分开记录编译预热、仿真步耗时和逐帧渲染耗时；比较 CPU 与 GPU 前均等待计算完成。
+
+\end{document}

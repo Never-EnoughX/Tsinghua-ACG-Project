@@ -1,0 +1,159 @@
+{
+  "contact_sha256": "972cf01a1624fe6630956ba8224ea624733497dd20ab46d1ee116caaa453e3e3",
+  "poses": 30,
+  "triangles": 4512,
+  "runs": [
+    {
+      "algorithm": "exhaustive",
+      "seconds": [
+        37.252880699932575,
+        41.262150399852544,
+        40.60872570006177
+      ],
+      "median_seconds": 40.60872570006177,
+      "exact_point_triangle_tests": 215723232,
+      "queried_points": 47811
+    },
+    {
+      "algorithm": "grid",
+      "seconds": [
+        0.13266149978153408,
+        0.11118760006502271,
+        0.11339369998313487
+      ],
+      "median_seconds": 0.11339369998313487,
+      "exact_point_triangle_tests": 533829,
+      "queried_points": 47811
+    }
+  ],
+  "face_identity_mismatches": 0,
+  "maximum_barycentric_difference": 0.0,
+  "hardware": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "numpy": "2.4.6",
+  "pose_frame_bunny_index": [
+    [
+      10,
+      0
+    ],
+    [
+      13,
+      0
+    ],
+    [
+      17,
+      0
+    ],
+    [
+      20,
+      0
+    ],
+    [
+      24,
+      0
+    ],
+    [
+      28,
+      0
+    ],
+    [
+      52,
+      1
+    ],
+    [
+      55,
+      1
+    ],
+    [
+      58,
+      1
+    ],
+    [
+      62,
+      1
+    ],
+    [
+      65,
+      1
+    ],
+    [
+      69,
+      1
+    ],
+    [
+      93,
+      2
+    ],
+    [
+      96,
+      2
+    ],
+    [
+      100,
+      2
+    ],
+    [
+      104,
+      2
+    ],
+    [
+      108,
+      2
+    ],
+    [
+      112,
+      2
+    ],
+    [
+      135,
+      3
+    ],
+    [
+      138,
+      3
+    ],
+    [
+      141,
+      3
+    ],
+    [
+      145,
+      3
+    ],
+    [
+      148,
+      3
+    ],
+    [
+      152,
+      3
+    ],
+    [
+      178,
+      4
+    ],
+    [
+      181,
+      4
+    ],
+    [
+      185,
+      4
+    ],
+    [
+      189,
+      4
+    ],
+    [
+      193,
+      4
+    ],
+    [
+      197,
+      4
+    ]
+  ],
+  "median_speedup": 358.1215332606797,
+  "same_result": true,
+  "raw_samples_file": "lotus_query_samples.npz",
+  "raw_samples_sha256": "3239a0115082e23377338e977792426c4eec412bb3d05633ccb57f68190135a3"
+}

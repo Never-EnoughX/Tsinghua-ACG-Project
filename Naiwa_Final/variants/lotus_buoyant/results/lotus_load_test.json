@@ -1,0 +1,67 @@
+{
+  "test": "Quasistatic linearization of the same force and stiffness terms used in the integrated dynamic blade and petiole. All three loads share the same distributed 72 mm-radius patch.",
+  "point_world_m": [
+    -0.7202542269357576,
+    -0.2201736146850873,
+    1.2402819704618435
+  ],
+  "blade_area_m2": 4.514816602184631,
+  "blade_wet_mass_kg": 26.1239031356515,
+  "material": {
+    "constitutive_model": "Linear isotropic prestressed plate on the curved material surface. Raised radial relief and the corrugated rim are part of the rest geometry. Effective membrane tension and bending rigidity are spatially uniform.",
+    "reduction": "44 transverse finite-element modes in a six-degree-of-freedom spring-damped petiole frame.",
+    "calibrated_reference_area_m2": 4.504121230284742,
+    "triangulated_surface_area_m2": 4.514816602184631,
+    "nominal_areal_density_kg_m2": 5.8,
+    "conserved_wet_blade_mass_kg": 26.1239031356515,
+    "equivalent_bending_rigidity_Nm": 860.0,
+    "equivalent_membrane_tension_N_m": 310.0,
+    "petiole_effective_mass_kg": 62.0,
+    "petiole_translation_spring_N_m": [
+      23500.0,
+      25500.0,
+      36500.0
+    ],
+    "petiole_angular_spring_Nm_rad": [
+      9900.0,
+      11200.0,
+      5400.0
+    ],
+    "petiole_rotational_inertia_kg_m2": [
+      27.0,
+      32.0,
+      20.0
+    ]
+  },
+  "blade_equivalent_bending_rigidity_Nm": 860.0,
+  "membrane_tension_N_m": 310.0,
+  "measured_mass_deflection": [
+    {
+      "applied_mass_kg": 9.571871719473686,
+      "vertical_load_N": 93.90006156803686,
+      "blade_deflection_m": 0.0042742779573948534,
+      "petiole_translation_m": 0.0025726044265215577,
+      "petiole_rotation_contribution_m": 0.0029124030040856524,
+      "total_deflection_m": 0.009759285388002064,
+      "blade_equilibrium_max_residual": 1.7763568394002505e-15
+    },
+    {
+      "applied_mass_kg": 19.14374343894737,
+      "vertical_load_N": 187.80012313607372,
+      "blade_deflection_m": 0.008548555914789707,
+      "petiole_translation_m": 0.005145208853043115,
+      "petiole_rotation_contribution_m": 0.005824806008171305,
+      "total_deflection_m": 0.019518570776004128,
+      "blade_equilibrium_max_residual": 3.552713678800501e-15
+    },
+    {
+      "applied_mass_kg": 38.28748687789474,
+      "vertical_load_N": 375.60024627214744,
+      "blade_deflection_m": 0.017097111829579414,
+      "petiole_translation_m": 0.01029041770608623,
+      "petiole_rotation_contribution_m": 0.01164961201634261,
+      "total_deflection_m": 0.039037141552008256,
+      "blade_equilibrium_max_residual": 7.105427357601002e-15
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "states": 325,
+  "fluid_steps": 2592,
+  "leaf_vertices": 2305,
+  "rate_hz": 192,
+  "first_contact_s": null,
+  "last_contact_s": null,
+  "contacts_marker_steps_blade_stem": [
+    0,
+    0
+  ],
+  "peak_single_step_body_impulse_Ns": [
+    0.0,
+    0.0
+  ],
+  "sum_node_impulse_magnitudes_Ns": [
+    0.0,
+    0.0
+  ],
+  "max_step_momentum_imbalance_Ns": 0.0,
+  "total_signed_momentum_imbalance_Ns": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "peak_leaf_motion_from_first_frame_m": 0.12965659471264068,
+  "peak_leaf_motion_time_s": 1.0833333333333333,
+  "leaf_sha256": "834478fc609081a40b8ab7b7b4105aed4e35774b6b98e4f2b97ff92960139dff",
+  "exchange_sha256": "7e38f4c89e77e502744b626808c7461a6883d13c2e092bc628332cec1f2c7014",
+  "method": "A swept sphere representing each FLIP marker tests both sides of moving triangles and the tapered petiole each liquid substep. FLIP velocity changes give the fluid momentum; the opposite normal impulse is distributed by triangle barycentrics or stem segment shape functions."
+}

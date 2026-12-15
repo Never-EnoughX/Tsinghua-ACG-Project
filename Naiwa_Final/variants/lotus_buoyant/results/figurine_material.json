@@ -1,0 +1,92 @@
+{
+  "closed_scan_sha256": "6c7bc3eb3efeac8f0fea5e1d1999ac8270ae133123ed77dc5f4d63a6f5dab387",
+  "water_density_kg_m3": 1000.0,
+  "method": "Signed tetrahedral volume of the closed, scaled Stanford scan and an independent count of inside SDF cells. Static freshwater reference; the floating pose and time-dependent pressure are measured by the coupled scene.",
+  "figures": [
+    {
+      "id": 1,
+      "mass_kg": 19.14374343894737,
+      "mesh_displacement_m3": 0.02392967929868421,
+      "sdf_displacement_m3": 0.02393975638254626,
+      "mean_density_kg_m3": 800.0000000000001,
+      "weight_N": 187.80012313607372,
+      "full_immersion_static_net_up_N": 47.048886976705106,
+      "theoretical_equilibrium_displaced_fraction": 0.7996632519161508,
+      "reference_upright_com_depth_m": 0.0628529909277078,
+      "reference_upright_tip_above_water_m": 0.2276702999999999,
+      "inertia_eigenvalues_kg_m2": [
+        0.3558768533065137,
+        0.5882146823631714,
+        0.6766126458749048
+      ]
+    },
+    {
+      "id": 2,
+      "mass_kg": 19.958263844372485,
+      "mesh_displacement_m3": 0.024947829805465605,
+      "sdf_displacement_m3": 0.024958335645096294,
+      "mean_density_kg_m3": 800.0,
+      "weight_N": 195.7905683132941,
+      "full_immersion_static_net_up_N": 49.05070436510057,
+      "theoretical_equilibrium_displaced_fraction": 0.7996632519161508,
+      "reference_upright_com_depth_m": 0.06373205373788553,
+      "reference_upright_tip_above_water_m": 0.2308544999999999,
+      "inertia_eigenvalues_kg_m2": [
+        0.3814692765278082,
+        0.6305153797986749,
+        0.7252703684247793
+      ]
+    },
+    {
+      "id": 3,
+      "mass_kg": 19.548175491270566,
+      "mesh_displacement_m3": 0.02443521936408821,
+      "sdf_displacement_m3": 0.024445509337123198,
+      "mean_density_kg_m3": 800.0,
+      "weight_N": 191.76760156936427,
+      "full_immersion_static_net_up_N": 48.04284502781432,
+      "theoretical_equilibrium_displaced_fraction": 0.7996632519161508,
+      "reference_upright_com_depth_m": 0.06329252233279667,
+      "reference_upright_tip_above_water_m": 0.22926239999999992,
+      "inertia_eigenvalues_kg_m2": [
+        0.3684953526110205,
+        0.6090712974853354,
+        0.7006036307396605
+      ]
+    },
+    {
+      "id": 4,
+      "mass_kg": 19.14374343894737,
+      "mesh_displacement_m3": 0.02392967929868421,
+      "sdf_displacement_m3": 0.02393975638254626,
+      "mean_density_kg_m3": 800.0000000000001,
+      "weight_N": 187.80012313607372,
+      "full_immersion_static_net_up_N": 47.048886976705106,
+      "theoretical_equilibrium_displaced_fraction": 0.7996632519161508,
+      "reference_upright_com_depth_m": 0.0628529909277078,
+      "reference_upright_tip_above_water_m": 0.2276702999999999,
+      "inertia_eigenvalues_kg_m2": [
+        0.3558768533065137,
+        0.5882146823631714,
+        0.6766126458749048
+      ]
+    },
+    {
+      "id": 5,
+      "mass_kg": 19.958263844372485,
+      "mesh_displacement_m3": 0.024947829805465605,
+      "sdf_displacement_m3": 0.024958335645096294,
+      "mean_density_kg_m3": 800.0,
+      "weight_N": 195.7905683132941,
+      "full_immersion_static_net_up_N": 49.05070436510057,
+      "theoretical_equilibrium_displaced_fraction": 0.7996632519161508,
+      "reference_upright_com_depth_m": 0.06373205373788553,
+      "reference_upright_tip_above_water_m": 0.2308544999999999,
+      "inertia_eigenvalues_kg_m2": [
+        0.3814692765278082,
+        0.6305153797986749,
+        0.7252703684247793
+      ]
+    }
+  ]
+}

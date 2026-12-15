@@ -1,0 +1,64 @@
+{
+  "camera_id": "detail_b500fa75eb1668c90d4676d86500ceb9030b11c0b88b1186d1094e167b24bb85",
+  "crop_scale": 1.0,
+  "sheet_jpg_sha256": "6a6f65b3a378eb072382886d43339099ea95562e901656a21cdb53ddb9ae8492",
+  "frames": [
+    {
+      "section": "rabbit",
+      "frame": 35,
+      "display_seconds": 9.322916666666666,
+      "timestamp": "00:09.32",
+      "source_png_sha256": "c81cbbf0f51badcd3ee99cb1e1db9a4b5788ca3ba8bb792b4453f8fe4990afca",
+      "source_digest": "822ce8ca99725234abfd13ae4a3740c35196b2a400cb424d07767201afabe8ff",
+      "source_box_ltrb": [
+        804,
+        270,
+        1316,
+        690
+      ],
+      "pasted_at_xy": [
+        0,
+        0
+      ],
+      "uncompressed_crop_rgb_sha256": "8ffc3e80e279d07f3136e3893a8e3ea9adb7b977509fd7690b9080f2d50818e5"
+    },
+    {
+      "section": "rabbit",
+      "frame": 199,
+      "display_seconds": 17.864583333333332,
+      "timestamp": "00:17.86",
+      "source_png_sha256": "271b66729aef17a0ca1ae6f86033221ab42beba98c4df8f5643f100c39cc443f",
+      "source_digest": "187e79be54d5970977e570dc96dfff6d4746f06744699494d0d52cf5663b032f",
+      "source_box_ltrb": [
+        830,
+        128,
+        1342,
+        548
+      ],
+      "pasted_at_xy": [
+        516,
+        0
+      ],
+      "uncompressed_crop_rgb_sha256": "346dd22b87ebf8bc52167b02c9f3cf01811b202ccc5f05e036ac463c58ad3cce"
+    },
+    {
+      "section": "rabbit",
+      "frame": 250,
+      "display_seconds": 20.520833333333332,
+      "timestamp": "00:20.52",
+      "source_png_sha256": "7ccf914616d8e8ac99a8532fa4a30a840989ad90fa18cda15804633c2856f8f7",
+      "source_digest": "5ed9e5dd08fa8ded2807b62b77c397070514019bfc1f7d7b48fcebc2c90e1f30",
+      "source_box_ltrb": [
+        490,
+        607,
+        1002,
+        1027
+      ],
+      "pasted_at_xy": [
+        1032,
+        0
+      ],
+      "uncompressed_crop_rgb_sha256": "28c623ac5c7a528823f07734221e234728565ed49a82f7ac85573fd76fbbd3b9"
+    }
+  ]
+}

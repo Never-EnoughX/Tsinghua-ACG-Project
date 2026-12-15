@@ -1,0 +1,32 @@
+{
+  "slurm_job": 38533,
+  "frames": [
+    "frame_0034.png",
+    "frame_0070.png",
+    "frame_0143.png"
+  ],
+  "matched_inputs": true,
+  "psnr_db_against_rtx4060": {
+    "frame_0034.png": 63.38,
+    "frame_0070.png": 63.45,
+    "frame_0143.png": 63.84
+  },
+  "h100_write_s": [
+    264.211,
+    266.123,
+    267.832
+  ],
+  "rtx4060_write_s": [
+    12.328,
+    16.078,
+    19.563
+  ],
+  "h100_warm_intervals_s": [
+    1.912,
+    1.709
+  ],
+  "rtx4060_warm_intervals_s": [
+    3.75,
+    3.485
+  ]
+}

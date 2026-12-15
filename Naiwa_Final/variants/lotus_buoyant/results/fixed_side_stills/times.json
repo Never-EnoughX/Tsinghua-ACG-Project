@@ -1,0 +1,110 @@
+[
+  {
+    "bunny": 1,
+    "event": "below_nearby_gauges",
+    "physics_event_s": 9.375,
+    "film_frame": 225,
+    "sample_display_s": 11.71875,
+    "file": "Rabbit_01_below_nearby_gauges.png",
+    "png_sha256": "72e68bbec7317da98e3d6718f79b2653165142b92eb49154b1e1cf7ebb916403"
+  },
+  {
+    "bunny": 1,
+    "event": "lowest_center",
+    "physics_event_s": 10.083333333333332,
+    "film_frame": 242,
+    "sample_display_s": 12.604166666666666,
+    "file": "Rabbit_01_lowest_center.png",
+    "png_sha256": "c334da6662d23739add374417c7ea27dafeb46ea83bed857141c260f1c3f3eb0"
+  },
+  {
+    "bunny": 1,
+    "event": "afloat",
+    "physics_event_s": 10.541666666666668,
+    "film_frame": 253,
+    "sample_display_s": 13.177083333333334,
+    "file": "Rabbit_01_afloat.png",
+    "png_sha256": "cf7aa78b1fdf919f79ecb17cf294e0ccbb5967123fe608d86722b66c763366ab"
+  },
+  {
+    "bunny": 1,
+    "event": "fully_submerged",
+    "physics_event_s": 10.291666666666668,
+    "film_frame": 247,
+    "sample_display_s": 12.864583333333334,
+    "file": "Rabbit_01_fully_submerged.png",
+    "png_sha256": "8544efa9b0c6b0ca60456c50857ca18a7621ce7c74c5b3311f878f42f60ce56c"
+  },
+  {
+    "bunny": 2,
+    "event": "below_nearby_gauges",
+    "physics_event_s": 10.083333333333332,
+    "film_frame": 242,
+    "sample_display_s": 12.604166666666666,
+    "file": "Rabbit_02_below_nearby_gauges.png",
+    "png_sha256": "c334da6662d23739add374417c7ea27dafeb46ea83bed857141c260f1c3f3eb0"
+  },
+  {
+    "bunny": 2,
+    "event": "lowest_center",
+    "physics_event_s": 10.541666666666668,
+    "film_frame": 253,
+    "sample_display_s": 13.177083333333334,
+    "file": "Rabbit_02_lowest_center.png",
+    "png_sha256": "cf7aa78b1fdf919f79ecb17cf294e0ccbb5967123fe608d86722b66c763366ab"
+  },
+  {
+    "bunny": 2,
+    "event": "afloat",
+    "physics_event_s": 11.083333333333332,
+    "film_frame": 266,
+    "sample_display_s": 13.854166666666666,
+    "file": "Rabbit_02_afloat.png",
+    "png_sha256": "20d66cf0d0b3d81e5bf4e9859eb48ca4f1e94847959c77e0d7d2ea4474800d3e"
+  },
+  {
+    "bunny": 2,
+    "event": "fully_submerged",
+    "physics_event_s": 10.583333333333332,
+    "film_frame": 254,
+    "sample_display_s": 13.229166666666666,
+    "file": "Rabbit_02_fully_submerged.png",
+    "png_sha256": "716d3367f6782ca754a406ed13c21095f00028a80727b28e2f0e0c6d852ec9ff"
+  },
+  {
+    "bunny": 4,
+    "event": "below_nearby_gauges",
+    "physics_event_s": 16.125,
+    "film_frame": 387,
+    "sample_display_s": 20.15625,
+    "file": "Rabbit_04_below_nearby_gauges.png",
+    "png_sha256": "5529ce49f495160043d3d2195ef120c55d231e282a341fe21e877f8b0f9a8d1d"
+  },
+  {
+    "bunny": 4,
+    "event": "lowest_center",
+    "physics_event_s": 16.291666666666664,
+    "film_frame": 391,
+    "sample_display_s": 20.364583333333332,
+    "file": "Rabbit_04_lowest_center.png",
+    "png_sha256": "ca174685a6752f7a1b4ba822cd824fcb4d71c6255b24d3773715a585aff2bf1b"
+  },
+  {
+    "bunny": 4,
+    "event": "afloat",
+    "physics_event_s": 16.791666666666664,
+    "film_frame": 403,
+    "sample_display_s": 20.989583333333332,
+    "file": "Rabbit_04_afloat.png",
+    "png_sha256": "084fa47fb66ef2ad438bb371f57dcccbb0f71756af76309959f65a25bc331d0d"
+  },
+  {
+    "bunny": 4,
+    "event": "fully_submerged",
+    "physics_event_s": 16.416666666666664,
+    "film_frame": 394,
+    "sample_display_s": 20.520833333333332,
+    "file": "Rabbit_04_fully_submerged.png",
+    "png_sha256": "4766d0e0f226be66269364b72f7915ccab628ac5e6bf2afefb857ef0c6460ff9"
+  }
+]

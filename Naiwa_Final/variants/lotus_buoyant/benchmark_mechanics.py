@@ -1,0 +1,52 @@
+"""Compare the complete CPU mechanics advance using frozen, measured water inputs."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import pickle
+from time import perf_counter
+import numpy as np
+from online_bunnies import OnlineBunnies
+from support_search import HERE,library
+
+
+def run(source,start,steps,repeats,out):
+    library(build=True)
+    with np.load(source,allow_pickle=False) as f:
+        planes=f['incident_plane'];J=f['impulse'];T=f['angular_impulse']
+    if start+steps>len(J):raise ValueError('Selected window exceeds the measured pressure history')
+    state=OnlineBunnies()
+    def advance(s,i):
+        s.advance(planes[min(i//8,len(planes)-1)],J[i],T[i])
+    for i in range(start):advance(state,i)
+    initial=pickle.dumps(state,protocol=5)
+    timings={'brute':[],'bvh':[]};outputs={};errors={}
+    for r in range(repeats+1):
+        for method in (('brute','bvh') if r%2==0 else ('bvh','brute')):
+            current=pickle.loads(initial);current.support_method=method
+            # Rebuild derived BVHs outside timing as in the ongoing scene.
+            from support_search import SurfaceBounds
+            field=SurfaceBounds(current.skin.height,current.skin.origin,current.skin.dx)
+            for tree in current.scan_trees:tree.query(field,np.eye(3),np.zeros(3),.75,method)
+            begin=perf_counter()
+            for i in range(start,start+steps):advance(current,i)
+            elapsed=perf_counter()-begin
+            if r:timings[method].append(elapsed)
+            p=current.pose()
+            outputs[method]={k:p[k] for k in ('position','quaternion','velocity','bunny_pos','bunny_quat',
+                                               'bunny_velocity','leaf_vertices','belly_grid_delta')}
+        errors={k:float(np.max(abs(v-outputs['brute'][k]))) for k,v in outputs['bvh'].items()}
+        if max(errors.values())>1e-9:raise ValueError(f'Changed physical solution: {errors}')
+    med={k:float(np.median(v)) for k,v in timings.items()}
+    info=dict(source_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),start_step=start,fluid_steps=steps,
+              mechanical_steps=2*steps,seconds_by_repeat=timings,median_seconds=med,maximum_abs_error=errors,
+              speedup=med['brute']/med['bvh'],scope='CPU only. Body, five scans, nonlinear skin, reduced shell, contacts, water impulse application, and capture all timed. Measured water impulses and incident plane are held constant for both branches. One warmup per method. GPU fluid projection, rendering and disk excluded.')
+    out.parent.mkdir(parents=True,exist_ok=True);out.write_text(json.dumps(info,indent=2),encoding='utf8')
+    print(json.dumps(info))
+
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser();p.add_argument('--source',type=Path,default=HERE/'cache/contact_online_fluid.npz')
+    p.add_argument('--start',type=int,default=1160);p.add_argument('--steps',type=int,default=96)
+    p.add_argument('--repeat',type=int,default=5);p.add_argument('--output',type=Path,default=HERE/'results/mechanics_acceleration.json')
+    a=p.parse_args();run(a.source,a.start,a.steps,a.repeat,a.output)

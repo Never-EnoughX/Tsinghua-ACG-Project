@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "required_bunnies": [
+    1,
+    4
+  ],
+  "time_origin": "seconds after the six-second entry",
+  "waterline": "Median measured nearby open water; displaced volume excludes frog interior",
+  "track_sha256": "972cf01a1624fe6630956ba8224ea624733497dd20ab46d1ee116caaa453e3e3",
+  "gauges_sha256": "934317248a84666f6b25a913dde7c4f9717b944dfa8725a02a64462b9411cf72",
+  "scan_sha256": "6c7bc3eb3efeac8f0fea5e1d1999ac8270ae133123ed77dc5f4d63a6f5dab387",
+  "bunnies": [
+    {
+      "bunny": 1,
+      "whole_scan_below_local_waterline": true,
+      "passed": true,
+      "submerged_t_s": 3.375,
+      "wet_fraction_at_submergence": 1.0,
+      "lowest_com_t_s": 4.083333333333333,
+      "lowest_com_z_m": -0.35241172266771936,
+      "deepest_scan_top_relative_to_water_m": -0.07427896076405621,
+      "reached_glass_floor": false,
+      "final_com_z_m": -0.1955559064831154,
+      "final_wet_fraction": 0.7787816314981036,
+      "floating_in_final_half_second": true,
+      "afloat_from_t_s": 4.541666666666667,
+      "afloat_confirmation_s": 0.49999999999999956,
+      "com_rise_m": 0.19165569650564923,
+      "max_exposed_height_in_window_m": 0.22099103261530645,
+      "wet_fraction_range_in_window": [
+        0.6050206160562708,
+        0.9328361225644793
+      ]
+    },
+    {
+      "bunny": 2,
+      "whole_scan_below_local_waterline": true,
+      "passed": true,
+      "submerged_t_s": 4.083333333333333,
+      "wet_fraction_at_submergence": 1.0,
+      "lowest_com_t_s": 4.541666666666667,
+      "lowest_com_z_m": -0.4019643311915068,
+      "deepest_scan_top_relative_to_water_m": -0.10249728382657919,
+      "reached_glass_floor": false,
+      "final_com_z_m": -0.24466677058307054,
+      "final_wet_fraction": 0.860760772899996,
+      "floating_in_final_half_second": true,
+      "afloat_from_t_s": 5.083333333333333,
+      "afloat_confirmation_s": 0.49999999999999956,
+      "com_rise_m": 0.2557113849241025,
+      "max_exposed_height_in_window_m": 0.1651035914367166,
+      "wet_fraction_range_in_window": [
+        0.6359851241005753,
+        0.9410825450723626
+      ]
+    },
+    {
+      "bunny": 3,
+      "whole_scan_below_local_waterline": false,
+      "passed": false
+    },
+    {
+      "bunny": 4,
+      "whole_scan_below_local_waterline": true,
+      "passed": true,
+      "submerged_t_s": 10.125,
+      "wet_fraction_at_submergence": 1.0,
+      "lowest_com_t_s": 10.291666666666666,
+      "lowest_com_z_m": -0.3877271969249102,
+      "deepest_scan_top_relative_to_water_m": -0.12589724786307327,
+      "reached_glass_floor": false,
+      "final_com_z_m": -0.19883648532528608,
+      "final_wet_fraction": 0.7489489853666453,
+      "floating_in_final_half_second": true,
+      "afloat_from_t_s": 10.791666666666666,
+      "afloat_confirmation_s": 0.49999999999999956,
+      "com_rise_m": 0.20155641707601255,
+      "max_exposed_height_in_window_m": 0.1260402533930273,
+      "wet_fraction_range_in_window": [
+        0.8502102029266756,
+        0.9542202279893317
+      ]
+    },
+    {
+      "bunny": 5,
+      "whole_scan_below_local_waterline": false,
+      "passed": false
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+\documentclass[sigconf,nonacm,balance=false]{acmart}
+\usepackage{tabularx}
+\usepackage{tikz}
+\settopmatter{printacmref=false,printccs=false,printfolios=true}
+\frenchspacing
+\begin{document}
+\title{Naiwa in a Glass Tank}
+\subtitle{Contact Across a Lotus Leaf, an Elastic Belly, and Water}
+\author{ACG Project Team}
+\affiliation{\institution{Advanced Computer Graphics 2026 --- Midterm Report}\city{Beijing}\country{China}}
+\renewcommand{\shortauthors}{ACG Project Team}
+
+\begin{abstract}
+A potted lotus overhangs a glass tank where Naiwa, a cartoon character,
+floats belly-up. Our simulation asks how a falling toy's weight travels
+through the leaf, the character, and the water. In particular, we want
+to distinguish the local dent in the belly from the motion of the whole
+floating body. This midterm report describes the model, an initial water-entry
+study, and the comparisons we plan to use to test the interactions.
+\end{abstract}
+
+\begin{teaserfigure}
+  \centering
+  \includegraphics[width=.494\textwidth]{figures/entry-top.jpg}\hfill
+  \includegraphics[width=.494\textwidth]{figures/bunny-leaf-wide.png}
+  \caption{Left, Naiwa enters the glass tank at $t=1.42$\,s. Right, a separate
+  single-toy trial shows the Stanford Bunny on the overhanging lotus leaf,
+  with Naiwa and the water surface visible below.}
+  \Description{Left, an overhead view of water splashing around Naiwa. Right,
+  an oblique view shows a white rabbit on the green leaf above the yellow
+  character, with the glass tank and the water visible around them.}
+  \label{fig:entry}
+\end{teaserfigure}
+\maketitle
+
+\section{Scene and project goal}
+Naiwa falls under gravity, enters the tank at an angle, and turns toward a
+belly-up floating posture. In the proposed sequence, five Stanford Bunny
+toys then drop one at a time onto a leaf supported by a stalk outside
+the tank. Each toy can tilt the leaf, slide off its edge, and land on the
+belly. A toy can roll off as the belly tilts, or a later toy can knock it
+into the water. Gravity and contact should determine when a toy leaves
+either supporting surface.
+
+\section{Progress at the midterm}
+In the entry test, the splash rises higher on one side of Naiwa than on
+the other (Figure~\ref{fig:entry}, left). The single-toy trial (right)
+lets us inspect the rabbit's first contact with the leaf. We use these
+two events as starting points for the comparisons on page~2.
+
+\newpage
+\section{Physical model}
+\textbf{Leaf and rigid toys.}
+We represent the prestressed leaf blade with 2,305 vertices and 4,512
+triangles. Its 44 lowest transverse vibration modes describe how it bends
+under load. A six-degree-of-freedom spring and damper support the blade
+at the stalk. At contact, we compute a normal impulse and a tangential
+impulse limited by Coulomb friction. An impulse $\mathbf J$ on the bunny
+changes its angular momentum by $\mathbf r\times\mathbf J$, where
+$\mathbf r$ runs from its centre of mass to the contact. The opposite
+impulse excites the leaf modes and loads the stalk.
+
+\textbf{Belly and torso.}
+Six deformation modes describe broad changes in belly shape. A local
+viscoelastic layer resolves a smaller dent under the toy. Displacement
+tapers to zero at the seam so that the skin follows the torso there.
+Contact transfers momentum to both the belly and the floating body.
+We estimate torso buoyancy from its submerged volume beneath the nearby
+water surface, and apply drag to the immersed parts.
+
+\textbf{Water and glass.}
+Our three-dimensional PIC/FLIP solver transfers particle velocities to a
+staggered grid. A Jacobi pressure solve corrects the face velocities for
+incompressibility and enforces zero normal flow through the glass.
+Each particle blends the interpolated grid velocity (PIC) with its old
+velocity plus the interpolated grid increment (FLIP). A moving toy sets the local solid
+boundary velocity. Pressure integrated over its wetted grid faces returns
+an impulse and torque to the toy.
+\clearpage
+\section{Validation and refinement}
+\subsection*{Leaf loading and release}
+We will compare a loaded leaf to a run with the same initial shape and
+no toy. We will follow the blade under the contact point, the direction
+of its normal, and the toy's rotation up to release. Changing the blade
+stiffness while keeping the toy mass fixed will show how much of the
+departure angle is set by bending. A reduction in time step will test
+whether the recorded release time is sensitive to the contact update.
+
+\subsection*{Local indentation and body draft}
+We will compare two runs started from the same floating state, one with
+a single toy and one without it. We will track a point on the belly in
+body coordinates. Let $\mathbf{x}_0$ be its unloaded position and
+$\mathbf{n}_0$ the outward surface normal there. The local indentation is
+\[
+    d_{\mathrm{skin}}(t) =
+       \big[\mathbf{x}_0-\mathbf{x}(t)\big]\cdot\mathbf{n}_0 .
+\]
+A positive value records how far the skin moves inward. We will then
+measure body draft as the depth of a fixed torso point below the nearby
+water surface. Taking the difference in draft between the two runs
+isolates the extra downward motion after impact. Surface-height histories
+near the impact and by the far wall will provide the arrival times of the
+outward and reflected disturbances.
+
+\subsection*{Roll-off and immersion}
+For a spontaneous roll, we will inspect the rotation and the loss of
+belly support before water entry. For a roll following a collision, we
+will repeat the same run with contact disabled only between the two toys
+involved. If the second run changes the fall, the comparison identifies
+the role of that contact. To distinguish a wet toy from a fully submerged
+one, we will compare the closed toy surface with the connected local
+liquid interface. The height of the toy's centre alone can miss an
+exposed ear or an air cavity next to the body.
+
+\subsection*{Performance}
+We plan to time CPU and GPU runs with the same grid, time steps, particle
+count, and physical duration. Compilation and warm-up will be reported
+separately. We will synchronize the device before reading the simulation
+timer and measure image rendering in a separate pass.
+
+\begin{figure}[h]
+\centering\input{figures/gauges.tex}
+\caption{Planned measurements in a tank section. The local dent $d$ is measured on the belly. Torso point $P$ follows the body, and gauges $\eta_1$ and $\eta_2$ sample the liquid near the impact and the far wall.}
+\Description{A schematic tank section shows the unloaded and indented belly and two gauges at different distances from the body.}
+\end{figure}
+\newpage
+\section{Schedule}
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\columnwidth}{@{}p{.23\columnwidth}@{\hspace{.03\columnwidth}}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Period} & \textbf{Work and review point}\\
+\midrule
+Dec.~3--8 & Test leaf loading and off-centre contact. Compare the toy's speed as it leaves the leaf for two landing positions.\\
+Dec.~9--15 & Check belly indentation and body draft. Record water levels at the near-wall and far gauges.\\
+Dec.~16--22 & Review the contact records for both roll-off cases, compare simulation performance, and rehearse the demonstration.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\section{Tools and outputs}
+\subsection*{Python, Taichi and CUDA}
+Python advances the contact model twice per fluid step, at 384\,Hz and
+192\,Hz respectively. The signed distance to the closed Stanford Bunny
+scan identifies the grid cells occupied by each moving toy. We write the
+particle transfers and pressure iterations as Taichi kernels. On the CUDA
+backend, threads accumulate particle contributions onto grid faces, then
+update the liquid cells in parallel. Each Jacobi iteration reads the
+previous pressure field and writes to a second buffer.
+
+\subsection*{NumPy and simulation caches}
+We save the toy and torso poses (position and quaternion), the deformed
+leaf and belly, and the water-surface measurements against a common
+24\,Hz output clock. NumPy arrays let us compare two runs at the same
+physical time. For example, we can subtract belly positions in the torso
+frame to measure a dent even while the entire body is sinking.
+
+\subsection*{Blender Cycles and Slurm}
+A Blender Python script reads each cached state, places the rigid meshes
+and updates the deforming surfaces. Cycles traces the light through the
+glass and water and casts the leaf's shadow onto the tank. Once the
+simulation is cached, a Slurm job array distributes independent frames
+across H100 GPUs. Changing the camera then requires only a new render,
+so two views of an impact can use precisely the same physical state.
+\end{document}

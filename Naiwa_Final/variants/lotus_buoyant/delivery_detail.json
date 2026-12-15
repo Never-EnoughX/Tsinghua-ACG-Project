@@ -1,0 +1,44 @@
+{
+  "phase": "final",
+  "sha256": {
+    "detail_camera.py": "8adee357d51a6f0a9903b48c8447d6ac80e62db7e3cb1e83bd6e4843f7cc24ed",
+    "render_detail.py": "50ec07796323b5b4e46112763e30380b2466f5705c42ee7cfaa02c10d963a052",
+    "encode_detail.py": "fb27abdd46a6023e92cadc0ae6db0bd3ce1c9485485167acd9eb8a752ea7fde9",
+    "encode_fixed_view.py": "2a03ce53076fcb30c3a3cb09a39d85a61f407d86d3c618c5f86c3001101c95d5",
+    "verify_detail.py": "4f251f04436c04a661d4db0c414d1e01fe7b7e4c36f10ae882fad29f23b4d7ed",
+    "check_detail_framing.py": "de35024c40d6f6bfbf4d339aa48db64a166526c830e7ee550637d49dd79127b2",
+    "cluster_detail.py": "405974b5aaf6de1bade7ed857754111840e35d2c2ffd7a27629f8bf9caf90686",
+    "cluster_detail.sbatch": "566a3563f9ed777fcb35f776328e36d4544b5be0797a09db23891cf0893b3855",
+    "README_Detail.md": "cccebb8cc7327c704e068e1d68270d5311a5a41d7ae0f240e7597111d84fcbd2",
+    "Naiwa_Lotus_Buoyant_Detail.mp4": "bb4ddb07c15356b144ce4eb9fdb9fdbb690ee9c8527a26283e6ed4eeda5f1f67",
+    "results/detail_playback.json": "07ebea099fb8d25ceedccb806af9a45a18401e5a6e810ff28fb8fc391479c7d8",
+    "results/detail_framing.json": "7fed8716e4cc2d11b207c2bce8e29a6b4c8cc6bf435e303f68d98d97c7f0037c",
+    "results/detail_inputs/entry.json": "49ee1c9ea81bf667df7a7b566cfd107d1d9ef4174ad7d14d3507a520debbe260",
+    "results/detail_inputs/rabbit.json": "d770b3959223bb76e84295ce6f8439f7e8a22356dac49707d5b999e5814d1100",
+    "make_detail_stills.py": "60a8928eedb185dee5bd6baaf96e46d795a57590db7da958a506dd9883d93d44",
+    "results/detail_stills/Detail_Contact.jpg": "6a6f65b3a378eb072382886d43339099ea95562e901656a21cdb53ddb9ae8492",
+    "results/detail_stills/Detail_Contact.json": "c08c07024f8b612dbe8a2d27102d35a68f6dfa9a4b3a94c8e52a3f67d011451b"
+  },
+  "verified": {
+    "sha256": "bb4ddb07c15356b144ce4eb9fdb9fdbb690ee9c8527a26283e6ed4eeda5f1f67",
+    "frames": 468,
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "samples": 64,
+    "display_seconds": 24.375,
+    "display_fps": "96/5",
+    "camera_id": "detail_b500fa75eb1668c90d4676d86500ceb9030b11c0b88b1186d1094e167b24bb85",
+    "minimum_decoded_psnr_db": 40.931,
+    "input_manifests_sha256": {
+      "entry": "49ee1c9ea81bf667df7a7b566cfd107d1d9ef4174ad7d14d3507a520debbe260",
+      "rabbit": "d770b3959223bb76e84295ce6f8439f7e8a22356dac49707d5b999e5814d1100"
+    },
+    "mp4_clock": {
+      "timescale": 12288,
+      "sample_delta": 640,
+      "frames": 468
+    }
+  }
+}

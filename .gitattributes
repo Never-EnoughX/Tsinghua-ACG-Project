@@ -1,0 +1,9 @@
+# Frame verification hashes original file bytes, including line endings.
+Naiwa_Final/** -text
+*.sbatch text eol=lf
+*.npz binary
+*.mp4 binary
+*.png binary
+*.jpg binary
+*.pdf binary
+*.zip binary

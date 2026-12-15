@@ -1,0 +1,2294 @@
+{
+  "method": "Two full three-dimensional Taichi PIC/FLIP runs begin from one checkpoint. Loaded minus unloaded gauges are spatially averaged over five grid cells before RMS. Each interval includes all preceding loads and reflected waves. Units are world-space distances.",
+  "frames": 325,
+  "particle_count": 2983160,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "reference_hash": "93943431b6e317df62efc2ecca3b0d8bc0beb57e3f755641512c8c66db208c83",
+  "first_surface_matches_entry": true,
+  "first_advanced_wave_rms": 0.016564629504507673,
+  "preceding_second_wave_increment_median_rms": 0.01767781293568711,
+  "preceding_second_wave_increment_max_rms": 0.019569221476419492,
+  "incident_feedback_error": {
+    "probes_world_xy_offsets": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        -0.65,
+        0.0
+      ],
+      [
+        0.65,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "rms_scene_units": 0.0027955942560729035,
+    "p95_abs_scene_units": 0.005899602951700588,
+    "max_abs_scene_units": 0.012085861098949362
+  },
+  "pre_contact_rms_median": 0.00026070416278584974,
+  "events": [
+    {
+      "bunny": 1,
+      "first_hit": 1.4583333333333333,
+      "window_ends": 3.0416666666666665,
+      "near_max_rms": 0.044052343624285686,
+      "near_peak_time": 3.0416666666666665,
+      "bulk_max_rms": 0.02454351610338348,
+      "wall_peak_loaded_minus_unloaded_rms": {
+        "west": 0.022971349983473832,
+        "east": 0.020972788797601134,
+        "south": 0.024333750113913193,
+        "north": 0.021584778479540472
+      },
+      "global_mean_height_change": -0.0009370278382505847
+    },
+    {
+      "bunny": 2,
+      "first_hit": 3.083333333333333,
+      "window_ends": 4.791666666666666,
+      "near_max_rms": 0.04126748966906989,
+      "near_peak_time": 3.083333333333333,
+      "bulk_max_rms": 0.03240505886927184,
+      "wall_peak_loaded_minus_unloaded_rms": {
+        "west": 0.03391525202825663,
+        "east": 0.03918124295037634,
+        "south": 0.02982791992392458,
+        "north": 0.026328970754814277
+      },
+      "global_mean_height_change": -0.00139772824197427
+    },
+    {
+      "bunny": 3,
+      "first_hit": 4.833333333333333,
+      "window_ends": 6.458333333333333,
+      "near_max_rms": 0.05961467310876939,
+      "near_peak_time": 6.125,
+      "bulk_max_rms": 0.0405957676045999,
+      "wall_peak_loaded_minus_unloaded_rms": {
+        "west": 0.040421192574311815,
+        "east": 0.03999885613135513,
+        "south": 0.03194588215178647,
+        "north": 0.04018451875234397
+      },
+      "global_mean_height_change": -0.004513721629678992
+    },
+    {
+      "bunny": 4,
+      "first_hit": 6.5,
+      "window_ends": 8.5,
+      "near_max_rms": 0.040642923108100325,
+      "near_peak_time": 6.5,
+      "bulk_max_rms": 0.03454507343725114,
+      "wall_peak_loaded_minus_unloaded_rms": {
+        "west": 0.05232034771305252,
+        "east": 0.0768812079603073,
+        "south": 0.04152052092500603,
+        "north": 0.030897581153540875
+      },
+      "global_mean_height_change": 0.0006640802695281984
+    },
+    {
+      "bunny": 5,
+      "first_hit": 8.541666666666666,
+      "window_ends": 13.5,
+      "near_max_rms": 0.04163994628655706,
+      "near_peak_time": 10.208333333333332,
+      "bulk_max_rms": 0.03758439152014879,
+      "wall_peak_loaded_minus_unloaded_rms": {
+        "west": 0.04194296346173373,
+        "east": 0.08596822462741295,
+        "south": 0.05191603712303183,
+        "north": 0.0415575062617609
+      },
+      "global_mean_height_change": -0.004930419604561996
+    }
+  ],
+  "additional_response_to_fifth_rabbit": null,
+  "final_bulk_mean_loaded_minus_unloaded": -0.004930419604561996,
+  "max_side_mesh_overrun": 4.7683715642676816e-08,
+  "min_bottom_mesh_clearance": 0.0,
+  "corrected_bottom_contact_frames": [
+    {
+      "frame": 0,
+      "vertices": 13,
+      "largest_original_depth": 0.00011682510375976562
+    },
+    {
+      "frame": 1,
+      "vertices": 19,
+      "largest_original_depth": 0.0002999305725097656
+    },
+    {
+      "frame": 2,
+      "vertices": 25,
+      "largest_original_depth": 0.000225067138671875
+    },
+    {
+      "frame": 3,
+      "vertices": 15,
+      "largest_original_depth": 0.00015234947204589844
+    },
+    {
+      "frame": 4,
+      "vertices": 18,
+      "largest_original_depth": 0.0001285076141357422
+    },
+    {
+      "frame": 5,
+      "vertices": 29,
+      "largest_original_depth": 0.00022530555725097656
+    },
+    {
+      "frame": 6,
+      "vertices": 29,
+      "largest_original_depth": 0.00022339820861816406
+    },
+    {
+      "frame": 7,
+      "vertices": 27,
+      "largest_original_depth": 0.0002524852752685547
+    },
+    {
+      "frame": 8,
+      "vertices": 36,
+      "largest_original_depth": 0.00024962425231933594
+    },
+    {
+      "frame": 9,
+      "vertices": 34,
+      "largest_original_depth": 0.00027489662170410156
+    },
+    {
+      "frame": 10,
+      "vertices": 39,
+      "largest_original_depth": 0.0002601146697998047
+    },
+    {
+      "frame": 11,
+      "vertices": 56,
+      "largest_original_depth": 0.0004715919494628906
+    },
+    {
+      "frame": 12,
+      "vertices": 38,
+      "largest_original_depth": 0.0004754066467285156
+    },
+    {
+      "frame": 13,
+      "vertices": 39,
+      "largest_original_depth": 0.00033402442932128906
+    },
+    {
+      "frame": 14,
+      "vertices": 19,
+      "largest_original_depth": 0.00022459030151367188
+    },
+    {
+      "frame": 15,
+      "vertices": 38,
+      "largest_original_depth": 0.00019121170043945312
+    },
+    {
+      "frame": 16,
+      "vertices": 44,
+      "largest_original_depth": 0.00021195411682128906
+    },
+    {
+      "frame": 17,
+      "vertices": 41,
+      "largest_original_depth": 0.00018143653869628906
+    },
+    {
+      "frame": 18,
+      "vertices": 56,
+      "largest_original_depth": 0.00020742416381835938
+    },
+    {
+      "frame": 19,
+      "vertices": 47,
+      "largest_original_depth": 0.00015211105346679688
+    },
+    {
+      "frame": 20,
+      "vertices": 52,
+      "largest_original_depth": 0.0002636909484863281
+    },
+    {
+      "frame": 21,
+      "vertices": 57,
+      "largest_original_depth": 0.0003020763397216797
+    },
+    {
+      "frame": 22,
+      "vertices": 43,
+      "largest_original_depth": 0.0002684593200683594
+    },
+    {
+      "frame": 23,
+      "vertices": 70,
+      "largest_original_depth": 0.00023627281188964844
+    },
+    {
+      "frame": 24,
+      "vertices": 79,
+      "largest_original_depth": 0.00022912025451660156
+    },
+    {
+      "frame": 25,
+      "vertices": 75,
+      "largest_original_depth": 0.0001678466796875
+    },
+    {
+      "frame": 26,
+      "vertices": 89,
+      "largest_original_depth": 0.00033020973205566406
+    },
+    {
+      "frame": 27,
+      "vertices": 91,
+      "largest_original_depth": 0.0002124309539794922
+    },
+    {
+      "frame": 28,
+      "vertices": 70,
+      "largest_original_depth": 0.00017023086547851562
+    },
+    {
+      "frame": 29,
+      "vertices": 78,
+      "largest_original_depth": 0.00017976760864257812
+    },
+    {
+      "frame": 30,
+      "vertices": 75,
+      "largest_original_depth": 0.00018453598022460938
+    },
+    {
+      "frame": 31,
+      "vertices": 76,
+      "largest_original_depth": 0.0002334117889404297
+    },
+    {
+      "frame": 32,
+      "vertices": 90,
+      "largest_original_depth": 0.00022840499877929688
+    },
+    {
+      "frame": 33,
+      "vertices": 106,
+      "largest_original_depth": 0.00019407272338867188
+    },
+    {
+      "frame": 34,
+      "vertices": 74,
+      "largest_original_depth": 0.00018668174743652344
+    },
+    {
+      "frame": 35,
+      "vertices": 83,
+      "largest_original_depth": 0.0002288818359375
+    },
+    {
+      "frame": 36,
+      "vertices": 81,
+      "largest_original_depth": 0.00024199485778808594
+    },
+    {
+      "frame": 37,
+      "vertices": 103,
+      "largest_original_depth": 0.0003540515899658203
+    },
+    {
+      "frame": 38,
+      "vertices": 97,
+      "largest_original_depth": 0.00027370452880859375
+    },
+    {
+      "frame": 39,
+      "vertices": 114,
+      "largest_original_depth": 0.00023293495178222656
+    },
+    {
+      "frame": 40,
+      "vertices": 113,
+      "largest_original_depth": 0.0001888275146484375
+    },
+    {
+      "frame": 41,
+      "vertices": 110,
+      "largest_original_depth": 0.00022172927856445312
+    },
+    {
+      "frame": 42,
+      "vertices": 100,
+      "largest_original_depth": 0.00021696090698242188
+    },
+    {
+      "frame": 43,
+      "vertices": 79,
+      "largest_original_depth": 0.00020933151245117188
+    },
+    {
+      "frame": 44,
+      "vertices": 94,
+      "largest_original_depth": 0.00023603439331054688
+    },
+    {
+      "frame": 45,
+      "vertices": 108,
+      "largest_original_depth": 0.00022411346435546875
+    },
+    {
+      "frame": 46,
+      "vertices": 105,
+      "largest_original_depth": 0.0002276897430419922
+    },
+    {
+      "frame": 47,
+      "vertices": 96,
+      "largest_original_depth": 0.0003211498260498047
+    },
+    {
+      "frame": 48,
+      "vertices": 102,
+      "largest_original_depth": 0.0003476142883300781
+    },
+    {
+      "frame": 49,
+      "vertices": 102,
+      "largest_original_depth": 0.00026416778564453125
+    },
+    {
+      "frame": 50,
+      "vertices": 86,
+      "largest_original_depth": 0.00019741058349609375
+    },
+    {
+      "frame": 51,
+      "vertices": 111,
+      "largest_original_depth": 0.000179290771484375
+    },
+    {
+      "frame": 52,
+      "vertices": 132,
+      "largest_original_depth": 0.00022649765014648438
+    },
+    {
+      "frame": 53,
+      "vertices": 133,
+      "largest_original_depth": 0.0003008842468261719
+    },
+    {
+      "frame": 54,
+      "vertices": 124,
+      "largest_original_depth": 0.00026035308837890625
+    },
+    {
+      "frame": 55,
+      "vertices": 109,
+      "largest_original_depth": 0.00031876564025878906
+    },
+    {
+      "frame": 56,
+      "vertices": 135,
+      "largest_original_depth": 0.00029921531677246094
+    },
+    {
+      "frame": 57,
+      "vertices": 99,
+      "largest_original_depth": 0.00022411346435546875
+    },
+    {
+      "frame": 58,
+      "vertices": 132,
+      "largest_original_depth": 0.00022172927856445312
+    },
+    {
+      "frame": 59,
+      "vertices": 132,
+      "largest_original_depth": 0.00037598609924316406
+    },
+    {
+      "frame": 60,
+      "vertices": 116,
+      "largest_original_depth": 0.00034356117248535156
+    },
+    {
+      "frame": 61,
+      "vertices": 117,
+      "largest_original_depth": 0.00027680397033691406
+    },
+    {
+      "frame": 62,
+      "vertices": 93,
+      "largest_original_depth": 0.0002338886260986328
+    },
+    {
+      "frame": 63,
+      "vertices": 120,
+      "largest_original_depth": 0.0002372264862060547
+    },
+    {
+      "frame": 64,
+      "vertices": 128,
+      "largest_original_depth": 0.00026726722717285156
+    },
+    {
+      "frame": 65,
+      "vertices": 164,
+      "largest_original_depth": 0.00028252601623535156
+    },
+    {
+      "frame": 66,
+      "vertices": 142,
+      "largest_original_depth": 0.00027942657470703125
+    },
+    {
+      "frame": 67,
+      "vertices": 120,
+      "largest_original_depth": 0.00030612945556640625
+    },
+    {
+      "frame": 68,
+      "vertices": 110,
+      "largest_original_depth": 0.0002741813659667969
+    },
+    {
+      "frame": 69,
+      "vertices": 143,
+      "largest_original_depth": 0.00030422210693359375
+    },
+    {
+      "frame": 70,
+      "vertices": 156,
+      "largest_original_depth": 0.00020623207092285156
+    },
+    {
+      "frame": 71,
+      "vertices": 160,
+      "largest_original_depth": 0.0002498626708984375
+    },
+    {
+      "frame": 72,
+      "vertices": 154,
+      "largest_original_depth": 0.00020241737365722656
+    },
+    {
+      "frame": 73,
+      "vertices": 162,
+      "largest_original_depth": 0.00022983551025390625
+    },
+    {
+      "frame": 74,
+      "vertices": 149,
+      "largest_original_depth": 0.00020360946655273438
+    },
+    {
+      "frame": 75,
+      "vertices": 126,
+      "largest_original_depth": 0.00025773048400878906
+    },
+    {
+      "frame": 76,
+      "vertices": 120,
+      "largest_original_depth": 0.00019073486328125
+    },
+    {
+      "frame": 77,
+      "vertices": 158,
+      "largest_original_depth": 0.00023889541625976562
+    },
+    {
+      "frame": 78,
+      "vertices": 159,
+      "largest_original_depth": 0.0002505779266357422
+    },
+    {
+      "frame": 79,
+      "vertices": 165,
+      "largest_original_depth": 0.0002760887145996094
+    },
+    {
+      "frame": 80,
+      "vertices": 152,
+      "largest_original_depth": 0.0002281665802001953
+    },
+    {
+      "frame": 81,
+      "vertices": 141,
+      "largest_original_depth": 0.0002319812774658203
+    },
+    {
+      "frame": 82,
+      "vertices": 153,
+      "largest_original_depth": 0.00018215179443359375
+    },
+    {
+      "frame": 83,
+      "vertices": 170,
+      "largest_original_depth": 0.00033736228942871094
+    },
+    {
+      "frame": 84,
+      "vertices": 194,
+      "largest_original_depth": 0.0002605915069580078
+    },
+    {
+      "frame": 85,
+      "vertices": 170,
+      "largest_original_depth": 0.0002570152282714844
+    },
+    {
+      "frame": 86,
+      "vertices": 204,
+      "largest_original_depth": 0.00029754638671875
+    },
+    {
+      "frame": 87,
+      "vertices": 173,
+      "largest_original_depth": 0.0004699230194091797
+    },
+    {
+      "frame": 88,
+      "vertices": 128,
+      "largest_original_depth": 0.00034689903259277344
+    },
+    {
+      "frame": 89,
+      "vertices": 172,
+      "largest_original_depth": 0.00021338462829589844
+    },
+    {
+      "frame": 90,
+      "vertices": 168,
+      "largest_original_depth": 0.0002913475036621094
+    },
+    {
+      "frame": 91,
+      "vertices": 178,
+      "largest_original_depth": 0.0002689361572265625
+    },
+    {
+      "frame": 92,
+      "vertices": 145,
+      "largest_original_depth": 0.00019693374633789062
+    },
+    {
+      "frame": 93,
+      "vertices": 143,
+      "largest_original_depth": 0.00023412704467773438
+    },
+    {
+      "frame": 94,
+      "vertices": 169,
+      "largest_original_depth": 0.00030803680419921875
+    },
+    {
+      "frame": 95,
+      "vertices": 159,
+      "largest_original_depth": 0.00020432472229003906
+    },
+    {
+      "frame": 96,
+      "vertices": 164,
+      "largest_original_depth": 0.0003025531768798828
+    },
+    {
+      "frame": 97,
+      "vertices": 153,
+      "largest_original_depth": 0.00031280517578125
+    },
+    {
+      "frame": 98,
+      "vertices": 166,
+      "largest_original_depth": 0.0002040863037109375
+    },
+    {
+      "frame": 99,
+      "vertices": 152,
+      "largest_original_depth": 0.00024700164794921875
+    },
+    {
+      "frame": 100,
+      "vertices": 169,
+      "largest_original_depth": 0.00031447410583496094
+    },
+    {
+      "frame": 101,
+      "vertices": 218,
+      "largest_original_depth": 0.0002727508544921875
+    },
+    {
+      "frame": 102,
+      "vertices": 163,
+      "largest_original_depth": 0.0002167224884033203
+    },
+    {
+      "frame": 103,
+      "vertices": 189,
+      "largest_original_depth": 0.00035309791564941406
+    },
+    {
+      "frame": 104,
+      "vertices": 146,
+      "largest_original_depth": 0.0002529621124267578
+    },
+    {
+      "frame": 105,
+      "vertices": 198,
+      "largest_original_depth": 0.00030231475830078125
+    },
+    {
+      "frame": 106,
+      "vertices": 174,
+      "largest_original_depth": 0.00026488304138183594
+    },
+    {
+      "frame": 107,
+      "vertices": 188,
+      "largest_original_depth": 0.0002789497375488281
+    },
+    {
+      "frame": 108,
+      "vertices": 189,
+      "largest_original_depth": 0.00027942657470703125
+    },
+    {
+      "frame": 109,
+      "vertices": 197,
+      "largest_original_depth": 0.0002639293670654297
+    },
+    {
+      "frame": 110,
+      "vertices": 205,
+      "largest_original_depth": 0.0002770423889160156
+    },
+    {
+      "frame": 111,
+      "vertices": 213,
+      "largest_original_depth": 0.00025153160095214844
+    },
+    {
+      "frame": 112,
+      "vertices": 175,
+      "largest_original_depth": 0.000274658203125
+    },
+    {
+      "frame": 113,
+      "vertices": 190,
+      "largest_original_depth": 0.00027871131896972656
+    },
+    {
+      "frame": 114,
+      "vertices": 211,
+      "largest_original_depth": 0.00036072731018066406
+    },
+    {
+      "frame": 115,
+      "vertices": 209,
+      "largest_original_depth": 0.0002894401550292969
+    },
+    {
+      "frame": 116,
+      "vertices": 212,
+      "largest_original_depth": 0.00022125244140625
+    },
+    {
+      "frame": 117,
+      "vertices": 241,
+      "largest_original_depth": 0.00029730796813964844
+    },
+    {
+      "frame": 118,
+      "vertices": 192,
+      "largest_original_depth": 0.0002598762512207031
+    },
+    {
+      "frame": 119,
+      "vertices": 240,
+      "largest_original_depth": 0.00022554397583007812
+    },
+    {
+      "frame": 120,
+      "vertices": 216,
+      "largest_original_depth": 0.0003352165222167969
+    },
+    {
+      "frame": 121,
+      "vertices": 228,
+      "largest_original_depth": 0.0002105236053466797
+    },
+    {
+      "frame": 122,
+      "vertices": 194,
+      "largest_original_depth": 0.00020122528076171875
+    },
+    {
+      "frame": 123,
+      "vertices": 206,
+      "largest_original_depth": 0.0002827644348144531
+    },
+    {
+      "frame": 124,
+      "vertices": 190,
+      "largest_original_depth": 0.0003724098205566406
+    },
+    {
+      "frame": 125,
+      "vertices": 214,
+      "largest_original_depth": 0.0002338886260986328
+    },
+    {
+      "frame": 126,
+      "vertices": 190,
+      "largest_original_depth": 0.00022745132446289062
+    },
+    {
+      "frame": 127,
+      "vertices": 225,
+      "largest_original_depth": 0.0003399848937988281
+    },
+    {
+      "frame": 128,
+      "vertices": 203,
+      "largest_original_depth": 0.0002849102020263672
+    },
+    {
+      "frame": 129,
+      "vertices": 210,
+      "largest_original_depth": 0.0002231597900390625
+    },
+    {
+      "frame": 130,
+      "vertices": 204,
+      "largest_original_depth": 0.00029349327087402344
+    },
+    {
+      "frame": 131,
+      "vertices": 212,
+      "largest_original_depth": 0.00021719932556152344
+    },
+    {
+      "frame": 132,
+      "vertices": 155,
+      "largest_original_depth": 0.00023484230041503906
+    },
+    {
+      "frame": 133,
+      "vertices": 163,
+      "largest_original_depth": 0.0002353191375732422
+    },
+    {
+      "frame": 134,
+      "vertices": 197,
+      "largest_original_depth": 0.0002913475036621094
+    },
+    {
+      "frame": 135,
+      "vertices": 197,
+      "largest_original_depth": 0.00020384788513183594
+    },
+    {
+      "frame": 136,
+      "vertices": 193,
+      "largest_original_depth": 0.00022172927856445312
+    },
+    {
+      "frame": 137,
+      "vertices": 177,
+      "largest_original_depth": 0.000255584716796875
+    },
+    {
+      "frame": 138,
+      "vertices": 217,
+      "largest_original_depth": 0.0002474784851074219
+    },
+    {
+      "frame": 139,
+      "vertices": 207,
+      "largest_original_depth": 0.0003719329833984375
+    },
+    {
+      "frame": 140,
+      "vertices": 240,
+      "largest_original_depth": 0.00026607513427734375
+    },
+    {
+      "frame": 141,
+      "vertices": 210,
+      "largest_original_depth": 0.00026035308837890625
+    },
+    {
+      "frame": 142,
+      "vertices": 222,
+      "largest_original_depth": 0.00022602081298828125
+    },
+    {
+      "frame": 143,
+      "vertices": 270,
+      "largest_original_depth": 0.0002758502960205078
+    },
+    {
+      "frame": 144,
+      "vertices": 199,
+      "largest_original_depth": 0.0002639293670654297
+    },
+    {
+      "frame": 145,
+      "vertices": 209,
+      "largest_original_depth": 0.00023698806762695312
+    },
+    {
+      "frame": 146,
+      "vertices": 179,
+      "largest_original_depth": 0.00026345252990722656
+    },
+    {
+      "frame": 147,
+      "vertices": 183,
+      "largest_original_depth": 0.00023698806762695312
+    },
+    {
+      "frame": 148,
+      "vertices": 200,
+      "largest_original_depth": 0.0003981590270996094
+    },
+    {
+      "frame": 149,
+      "vertices": 228,
+      "largest_original_depth": 0.00023317337036132812
+    },
+    {
+      "frame": 150,
+      "vertices": 208,
+      "largest_original_depth": 0.00024580955505371094
+    },
+    {
+      "frame": 151,
+      "vertices": 232,
+      "largest_original_depth": 0.0002536773681640625
+    },
+    {
+      "frame": 152,
+      "vertices": 223,
+      "largest_original_depth": 0.00020956993103027344
+    },
+    {
+      "frame": 153,
+      "vertices": 218,
+      "largest_original_depth": 0.0002472400665283203
+    },
+    {
+      "frame": 154,
+      "vertices": 216,
+      "largest_original_depth": 0.0002453327178955078
+    },
+    {
+      "frame": 155,
+      "vertices": 235,
+      "largest_original_depth": 0.00023126602172851562
+    },
+    {
+      "frame": 156,
+      "vertices": 204,
+      "largest_original_depth": 0.0002770423889160156
+    },
+    {
+      "frame": 157,
+      "vertices": 233,
+      "largest_original_depth": 0.00020742416381835938
+    },
+    {
+      "frame": 158,
+      "vertices": 230,
+      "largest_original_depth": 0.0002713203430175781
+    },
+    {
+      "frame": 159,
+      "vertices": 205,
+      "largest_original_depth": 0.0002803802490234375
+    },
+    {
+      "frame": 160,
+      "vertices": 220,
+      "largest_original_depth": 0.0002911090850830078
+    },
+    {
+      "frame": 161,
+      "vertices": 206,
+      "largest_original_depth": 0.0002694129943847656
+    },
+    {
+      "frame": 162,
+      "vertices": 181,
+      "largest_original_depth": 0.00029468536376953125
+    },
+    {
+      "frame": 163,
+      "vertices": 222,
+      "largest_original_depth": 0.00033855438232421875
+    },
+    {
+      "frame": 164,
+      "vertices": 209,
+      "largest_original_depth": 0.00032901763916015625
+    },
+    {
+      "frame": 165,
+      "vertices": 198,
+      "largest_original_depth": 0.00023603439331054688
+    },
+    {
+      "frame": 166,
+      "vertices": 185,
+      "largest_original_depth": 0.00028061866760253906
+    },
+    {
+      "frame": 167,
+      "vertices": 209,
+      "largest_original_depth": 0.00035834312438964844
+    },
+    {
+      "frame": 168,
+      "vertices": 210,
+      "largest_original_depth": 0.0002593994140625
+    },
+    {
+      "frame": 169,
+      "vertices": 201,
+      "largest_original_depth": 0.0002734661102294922
+    },
+    {
+      "frame": 170,
+      "vertices": 229,
+      "largest_original_depth": 0.000423431396484375
+    },
+    {
+      "frame": 171,
+      "vertices": 205,
+      "largest_original_depth": 0.00022649765014648438
+    },
+    {
+      "frame": 172,
+      "vertices": 201,
+      "largest_original_depth": 0.00036454200744628906
+    },
+    {
+      "frame": 173,
+      "vertices": 189,
+      "largest_original_depth": 0.00028252601623535156
+    },
+    {
+      "frame": 174,
+      "vertices": 192,
+      "largest_original_depth": 0.0003085136413574219
+    },
+    {
+      "frame": 175,
+      "vertices": 192,
+      "largest_original_depth": 0.0002455711364746094
+    },
+    {
+      "frame": 176,
+      "vertices": 200,
+      "largest_original_depth": 0.0002574920654296875
+    },
+    {
+      "frame": 177,
+      "vertices": 224,
+      "largest_original_depth": 0.0003542900085449219
+    },
+    {
+      "frame": 178,
+      "vertices": 230,
+      "largest_original_depth": 0.00026345252990722656
+    },
+    {
+      "frame": 179,
+      "vertices": 259,
+      "largest_original_depth": 0.0002887248992919922
+    },
+    {
+      "frame": 180,
+      "vertices": 237,
+      "largest_original_depth": 0.0003485679626464844
+    },
+    {
+      "frame": 181,
+      "vertices": 227,
+      "largest_original_depth": 0.0002758502960205078
+    },
+    {
+      "frame": 182,
+      "vertices": 243,
+      "largest_original_depth": 0.0002770423889160156
+    },
+    {
+      "frame": 183,
+      "vertices": 252,
+      "largest_original_depth": 0.00025844573974609375
+    },
+    {
+      "frame": 184,
+      "vertices": 232,
+      "largest_original_depth": 0.00035381317138671875
+    },
+    {
+      "frame": 185,
+      "vertices": 227,
+      "largest_original_depth": 0.0002903938293457031
+    },
+    {
+      "frame": 186,
+      "vertices": 238,
+      "largest_original_depth": 0.0002760887145996094
+    },
+    {
+      "frame": 187,
+      "vertices": 240,
+      "largest_original_depth": 0.00025391578674316406
+    },
+    {
+      "frame": 188,
+      "vertices": 216,
+      "largest_original_depth": 0.00030612945556640625
+    },
+    {
+      "frame": 189,
+      "vertices": 226,
+      "largest_original_depth": 0.000331878662109375
+    },
+    {
+      "frame": 190,
+      "vertices": 224,
+      "largest_original_depth": 0.0002512931823730469
+    },
+    {
+      "frame": 191,
+      "vertices": 263,
+      "largest_original_depth": 0.0003070831298828125
+    },
+    {
+      "frame": 192,
+      "vertices": 261,
+      "largest_original_depth": 0.00028252601623535156
+    },
+    {
+      "frame": 193,
+      "vertices": 254,
+      "largest_original_depth": 0.0003006458282470703
+    },
+    {
+      "frame": 194,
+      "vertices": 266,
+      "largest_original_depth": 0.0003399848937988281
+    },
+    {
+      "frame": 195,
+      "vertices": 255,
+      "largest_original_depth": 0.0003857612609863281
+    },
+    {
+      "frame": 196,
+      "vertices": 252,
+      "largest_original_depth": 0.0003161430358886719
+    },
+    {
+      "frame": 197,
+      "vertices": 256,
+      "largest_original_depth": 0.00023365020751953125
+    },
+    {
+      "frame": 198,
+      "vertices": 224,
+      "largest_original_depth": 0.00034165382385253906
+    },
+    {
+      "frame": 199,
+      "vertices": 208,
+      "largest_original_depth": 0.0003783702850341797
+    },
+    {
+      "frame": 200,
+      "vertices": 220,
+      "largest_original_depth": 0.00028705596923828125
+    },
+    {
+      "frame": 201,
+      "vertices": 257,
+      "largest_original_depth": 0.00035643577575683594
+    },
+    {
+      "frame": 202,
+      "vertices": 241,
+      "largest_original_depth": 0.0003941059112548828
+    },
+    {
+      "frame": 203,
+      "vertices": 244,
+      "largest_original_depth": 0.0003654956817626953
+    },
+    {
+      "frame": 204,
+      "vertices": 252,
+      "largest_original_depth": 0.0003619194030761719
+    },
+    {
+      "frame": 205,
+      "vertices": 231,
+      "largest_original_depth": 0.0003037452697753906
+    },
+    {
+      "frame": 206,
+      "vertices": 280,
+      "largest_original_depth": 0.0002963542938232422
+    },
+    {
+      "frame": 207,
+      "vertices": 246,
+      "largest_original_depth": 0.0002810955047607422
+    },
+    {
+      "frame": 208,
+      "vertices": 256,
+      "largest_original_depth": 0.00026488304138183594
+    },
+    {
+      "frame": 209,
+      "vertices": 256,
+      "largest_original_depth": 0.00025773048400878906
+    },
+    {
+      "frame": 210,
+      "vertices": 271,
+      "largest_original_depth": 0.0002849102020263672
+    },
+    {
+      "frame": 211,
+      "vertices": 248,
+      "largest_original_depth": 0.00029540061950683594
+    },
+    {
+      "frame": 212,
+      "vertices": 274,
+      "largest_original_depth": 0.0003097057342529297
+    },
+    {
+      "frame": 213,
+      "vertices": 239,
+      "largest_original_depth": 0.00031566619873046875
+    },
+    {
+      "frame": 214,
+      "vertices": 235,
+      "largest_original_depth": 0.0003135204315185547
+    },
+    {
+      "frame": 215,
+      "vertices": 231,
+      "largest_original_depth": 0.0002903938293457031
+    },
+    {
+      "frame": 216,
+      "vertices": 254,
+      "largest_original_depth": 0.0002903938293457031
+    },
+    {
+      "frame": 217,
+      "vertices": 244,
+      "largest_original_depth": 0.00028824806213378906
+    },
+    {
+      "frame": 218,
+      "vertices": 231,
+      "largest_original_depth": 0.0002751350402832031
+    },
+    {
+      "frame": 219,
+      "vertices": 250,
+      "largest_original_depth": 0.00026988983154296875
+    },
+    {
+      "frame": 220,
+      "vertices": 227,
+      "largest_original_depth": 0.00025200843811035156
+    },
+    {
+      "frame": 221,
+      "vertices": 251,
+      "largest_original_depth": 0.0002880096435546875
+    },
+    {
+      "frame": 222,
+      "vertices": 212,
+      "largest_original_depth": 0.00032639503479003906
+    },
+    {
+      "frame": 223,
+      "vertices": 181,
+      "largest_original_depth": 0.000278472900390625
+    },
+    {
+      "frame": 224,
+      "vertices": 232,
+      "largest_original_depth": 0.00024890899658203125
+    },
+    {
+      "frame": 225,
+      "vertices": 221,
+      "largest_original_depth": 0.000244140625
+    },
+    {
+      "frame": 226,
+      "vertices": 232,
+      "largest_original_depth": 0.00023651123046875
+    },
+    {
+      "frame": 227,
+      "vertices": 244,
+      "largest_original_depth": 0.0002377033233642578
+    },
+    {
+      "frame": 228,
+      "vertices": 263,
+      "largest_original_depth": 0.00030040740966796875
+    },
+    {
+      "frame": 229,
+      "vertices": 256,
+      "largest_original_depth": 0.00025534629821777344
+    },
+    {
+      "frame": 230,
+      "vertices": 256,
+      "largest_original_depth": 0.00022935867309570312
+    },
+    {
+      "frame": 231,
+      "vertices": 273,
+      "largest_original_depth": 0.00025534629821777344
+    },
+    {
+      "frame": 232,
+      "vertices": 272,
+      "largest_original_depth": 0.00028133392333984375
+    },
+    {
+      "frame": 233,
+      "vertices": 242,
+      "largest_original_depth": 0.00029587745666503906
+    },
+    {
+      "frame": 234,
+      "vertices": 271,
+      "largest_original_depth": 0.00025725364685058594
+    },
+    {
+      "frame": 235,
+      "vertices": 253,
+      "largest_original_depth": 0.0005538463592529297
+    },
+    {
+      "frame": 236,
+      "vertices": 324,
+      "largest_original_depth": 0.0003085136413574219
+    },
+    {
+      "frame": 237,
+      "vertices": 306,
+      "largest_original_depth": 0.00034117698669433594
+    },
+    {
+      "frame": 238,
+      "vertices": 258,
+      "largest_original_depth": 0.0003795623779296875
+    },
+    {
+      "frame": 239,
+      "vertices": 261,
+      "largest_original_depth": 0.00023293495178222656
+    },
+    {
+      "frame": 240,
+      "vertices": 308,
+      "largest_original_depth": 0.00022792816162109375
+    },
+    {
+      "frame": 241,
+      "vertices": 302,
+      "largest_original_depth": 0.00022864341735839844
+    },
+    {
+      "frame": 242,
+      "vertices": 337,
+      "largest_original_depth": 0.00028252601623535156
+    },
+    {
+      "frame": 243,
+      "vertices": 292,
+      "largest_original_depth": 0.00026798248291015625
+    },
+    {
+      "frame": 244,
+      "vertices": 291,
+      "largest_original_depth": 0.00023746490478515625
+    },
+    {
+      "frame": 245,
+      "vertices": 278,
+      "largest_original_depth": 0.00028324127197265625
+    },
+    {
+      "frame": 246,
+      "vertices": 267,
+      "largest_original_depth": 0.00035643577575683594
+    },
+    {
+      "frame": 247,
+      "vertices": 250,
+      "largest_original_depth": 0.0003237724304199219
+    },
+    {
+      "frame": 248,
+      "vertices": 243,
+      "largest_original_depth": 0.0002772808074951172
+    },
+    {
+      "frame": 249,
+      "vertices": 285,
+      "largest_original_depth": 0.0002803802490234375
+    },
+    {
+      "frame": 250,
+      "vertices": 299,
+      "largest_original_depth": 0.00026035308837890625
+    },
+    {
+      "frame": 251,
+      "vertices": 345,
+      "largest_original_depth": 0.00027561187744140625
+    },
+    {
+      "frame": 252,
+      "vertices": 323,
+      "largest_original_depth": 0.0003464221954345703
+    },
+    {
+      "frame": 253,
+      "vertices": 346,
+      "largest_original_depth": 0.00032138824462890625
+    },
+    {
+      "frame": 254,
+      "vertices": 253,
+      "largest_original_depth": 0.0004010200500488281
+    },
+    {
+      "frame": 255,
+      "vertices": 259,
+      "largest_original_depth": 0.0002467632293701172
+    },
+    {
+      "frame": 256,
+      "vertices": 295,
+      "largest_original_depth": 0.0002446174621582031
+    },
+    {
+      "frame": 257,
+      "vertices": 251,
+      "largest_original_depth": 0.00026679039001464844
+    },
+    {
+      "frame": 258,
+      "vertices": 235,
+      "largest_original_depth": 0.00020503997802734375
+    },
+    {
+      "frame": 259,
+      "vertices": 275,
+      "largest_original_depth": 0.0002460479736328125
+    },
+    {
+      "frame": 260,
+      "vertices": 295,
+      "largest_original_depth": 0.00025153160095214844
+    },
+    {
+      "frame": 261,
+      "vertices": 286,
+      "largest_original_depth": 0.00029349327087402344
+    },
+    {
+      "frame": 262,
+      "vertices": 293,
+      "largest_original_depth": 0.0002818107604980469
+    },
+    {
+      "frame": 263,
+      "vertices": 296,
+      "largest_original_depth": 0.00031566619873046875
+    },
+    {
+      "frame": 264,
+      "vertices": 236,
+      "largest_original_depth": 0.0003838539123535156
+    },
+    {
+      "frame": 265,
+      "vertices": 239,
+      "largest_original_depth": 0.0002834796905517578
+    },
+    {
+      "frame": 266,
+      "vertices": 286,
+      "largest_original_depth": 0.0002815723419189453
+    },
+    {
+      "frame": 267,
+      "vertices": 308,
+      "largest_original_depth": 0.0002884864807128906
+    },
+    {
+      "frame": 268,
+      "vertices": 308,
+      "largest_original_depth": 0.0002923011779785156
+    },
+    {
+      "frame": 269,
+      "vertices": 272,
+      "largest_original_depth": 0.00029850006103515625
+    },
+    {
+      "frame": 270,
+      "vertices": 301,
+      "largest_original_depth": 0.0002529621124267578
+    },
+    {
+      "frame": 271,
+      "vertices": 314,
+      "largest_original_depth": 0.0002911090850830078
+    },
+    {
+      "frame": 272,
+      "vertices": 342,
+      "largest_original_depth": 0.0002541542053222656
+    },
+    {
+      "frame": 273,
+      "vertices": 324,
+      "largest_original_depth": 0.00039577484130859375
+    },
+    {
+      "frame": 274,
+      "vertices": 348,
+      "largest_original_depth": 0.00024008750915527344
+    },
+    {
+      "frame": 275,
+      "vertices": 330,
+      "largest_original_depth": 0.0002474784851074219
+    },
+    {
+      "frame": 276,
+      "vertices": 331,
+      "largest_original_depth": 0.00029850006103515625
+    },
+    {
+      "frame": 277,
+      "vertices": 360,
+      "largest_original_depth": 0.00030922889709472656
+    },
+    {
+      "frame": 278,
+      "vertices": 346,
+      "largest_original_depth": 0.00028824806213378906
+    },
+    {
+      "frame": 279,
+      "vertices": 336,
+      "largest_original_depth": 0.0002799034118652344
+    },
+    {
+      "frame": 280,
+      "vertices": 338,
+      "largest_original_depth": 0.00025963783264160156
+    },
+    {
+      "frame": 281,
+      "vertices": 288,
+      "largest_original_depth": 0.00029087066650390625
+    },
+    {
+      "frame": 282,
+      "vertices": 315,
+      "largest_original_depth": 0.00026679039001464844
+    },
+    {
+      "frame": 283,
+      "vertices": 303,
+      "largest_original_depth": 0.00029921531677246094
+    },
+    {
+      "frame": 284,
+      "vertices": 335,
+      "largest_original_depth": 0.0002777576446533203
+    },
+    {
+      "frame": 285,
+      "vertices": 324,
+      "largest_original_depth": 0.00027441978454589844
+    },
+    {
+      "frame": 286,
+      "vertices": 319,
+      "largest_original_depth": 0.0002560615539550781
+    },
+    {
+      "frame": 287,
+      "vertices": 254,
+      "largest_original_depth": 0.0002532005310058594
+    },
+    {
+      "frame": 288,
+      "vertices": 297,
+      "largest_original_depth": 0.0002627372741699219
+    },
+    {
+      "frame": 289,
+      "vertices": 306,
+      "largest_original_depth": 0.0003273487091064453
+    },
+    {
+      "frame": 290,
+      "vertices": 323,
+      "largest_original_depth": 0.00031447410583496094
+    },
+    {
+      "frame": 291,
+      "vertices": 295,
+      "largest_original_depth": 0.00030159950256347656
+    },
+    {
+      "frame": 292,
+      "vertices": 255,
+      "largest_original_depth": 0.0002853870391845703
+    },
+    {
+      "frame": 293,
+      "vertices": 236,
+      "largest_original_depth": 0.00027298927307128906
+    },
+    {
+      "frame": 294,
+      "vertices": 254,
+      "largest_original_depth": 0.0002655982971191406
+    },
+    {
+      "frame": 295,
+      "vertices": 288,
+      "largest_original_depth": 0.0002651214599609375
+    },
+    {
+      "frame": 296,
+      "vertices": 283,
+      "largest_original_depth": 0.00026607513427734375
+    },
+    {
+      "frame": 297,
+      "vertices": 298,
+      "largest_original_depth": 0.0003304481506347656
+    },
+    {
+      "frame": 298,
+      "vertices": 298,
+      "largest_original_depth": 0.0002987384796142578
+    },
+    {
+      "frame": 299,
+      "vertices": 321,
+      "largest_original_depth": 0.00026535987854003906
+    },
+    {
+      "frame": 300,
+      "vertices": 331,
+      "largest_original_depth": 0.0002486705780029297
+    },
+    {
+      "frame": 301,
+      "vertices": 302,
+      "largest_original_depth": 0.0002505779266357422
+    },
+    {
+      "frame": 302,
+      "vertices": 315,
+      "largest_original_depth": 0.0002560615539550781
+    },
+    {
+      "frame": 303,
+      "vertices": 307,
+      "largest_original_depth": 0.0002663135528564453
+    },
+    {
+      "frame": 304,
+      "vertices": 338,
+      "largest_original_depth": 0.0003247261047363281
+    },
+    {
+      "frame": 305,
+      "vertices": 322,
+      "largest_original_depth": 0.00026345252990722656
+    },
+    {
+      "frame": 306,
+      "vertices": 308,
+      "largest_original_depth": 0.00030112266540527344
+    },
+    {
+      "frame": 307,
+      "vertices": 284,
+      "largest_original_depth": 0.00029659271240234375
+    },
+    {
+      "frame": 308,
+      "vertices": 276,
+      "largest_original_depth": 0.0003025531768798828
+    },
+    {
+      "frame": 309,
+      "vertices": 295,
+      "largest_original_depth": 0.0002644062042236328
+    },
+    {
+      "frame": 310,
+      "vertices": 269,
+      "largest_original_depth": 0.0002484321594238281
+    },
+    {
+      "frame": 311,
+      "vertices": 288,
+      "largest_original_depth": 0.00028514862060546875
+    },
+    {
+      "frame": 312,
+      "vertices": 289,
+      "largest_original_depth": 0.0002570152282714844
+    },
+    {
+      "frame": 313,
+      "vertices": 302,
+      "largest_original_depth": 0.00030040740966796875
+    },
+    {
+      "frame": 314,
+      "vertices": 295,
+      "largest_original_depth": 0.0002446174621582031
+    },
+    {
+      "frame": 315,
+      "vertices": 292,
+      "largest_original_depth": 0.00032067298889160156
+    },
+    {
+      "frame": 316,
+      "vertices": 290,
+      "largest_original_depth": 0.0002675056457519531
+    },
+    {
+      "frame": 317,
+      "vertices": 283,
+      "largest_original_depth": 0.000263214111328125
+    },
+    {
+      "frame": 318,
+      "vertices": 277,
+      "largest_original_depth": 0.00031757354736328125
+    },
+    {
+      "frame": 319,
+      "vertices": 359,
+      "largest_original_depth": 0.0002384185791015625
+    },
+    {
+      "frame": 320,
+      "vertices": 363,
+      "largest_original_depth": 0.00024819374084472656
+    },
+    {
+      "frame": 321,
+      "vertices": 306,
+      "largest_original_depth": 0.0002617835998535156
+    },
+    {
+      "frame": 322,
+      "vertices": 324,
+      "largest_original_depth": 0.00023508071899414062
+    },
+    {
+      "frame": 323,
+      "vertices": 324,
+      "largest_original_depth": 0.00023818016052246094
+    },
+    {
+      "frame": 324,
+      "vertices": 356,
+      "largest_original_depth": 0.00029206275939941406
+    }
+  ],
+  "render_mesh_sha256": {
+    "F0000.npz": "93943431b6e317df62efc2ecca3b0d8bc0beb57e3f755641512c8c66db208c83",
+    "F0001.npz": "a05f40530c2cd10bdb181988221d31a16a18c87405148fca256ec8cbdb07f699",
+    "F0002.npz": "65d8493214b485f66fe7939f58da1de68d20696a360ccc2f298d02ac429946d6",
+    "F0003.npz": "ea95622374208bddb1aca08e73b96db48475434c008b27a0fa4db9d3aa06ec70",
+    "F0004.npz": "5f36de3425cd6a39f3c6745c98aff4da936838173165a3b2acc0cc4a36f61bcc",
+    "F0005.npz": "3c0aefa79f135f247aa756cb433922b187a9846144dd287241cf2ab4270d0df0",
+    "F0006.npz": "23ebb8e638453de20aa2e10cacd48624ebaf875452606c1af11c1162f286e70c",
+    "F0007.npz": "43d1826a4e4e79474f9b01813b889064e313c13bc88de9df2b000a5cf8ccbc02",
+    "F0008.npz": "f13d89d94e1755e9582a282a5bbb70cab877cb185087fecf70e93f256958f174",
+    "F0009.npz": "65a94b648f07b5df02b6466d4d9a6818f62f8829ca2d4aa1ab7186609c5f719c",
+    "F0010.npz": "f560779dad6545d5b40b615828f9e06b01c38e65148dd6d24c9748fdbfd762e0",
+    "F0011.npz": "cfee6278d64de4ad3589c89bf571cc5dc4818ccfb207d4f911532011e1dcb755",
+    "F0012.npz": "9458454b13f3f4bcbf89cdd6edadb53cc4258ec85472dd90342ffe7d8f309f4d",
+    "F0013.npz": "4f91e0615f61800d0c5177de4cfdecc791ef05ed083897d7d6e9c67cb9ddab2c",
+    "F0014.npz": "4ef82bae43daf2a9236fc0aa5102c388b81755e3392b7ce0322cf32a4b5f6e13",
+    "F0015.npz": "c7bfdd2cfae996357cf8043b40e990458aa5e4959e7f7e92cf5e3120f34856a9",
+    "F0016.npz": "7f19fa670216eafb150a2e4b52d0e0491e8ac0ef9109a2593b47e3edf636f17b",
+    "F0017.npz": "8e8b34177ca6f22954a745551b2015968e4a301ae2c33ed5a6a4a59aabb8904f",
+    "F0018.npz": "0fef870c8608cee6530c9414c101b7c7d4b013c7e052fdbfd966550c0eca1967",
+    "F0019.npz": "be54c2f784b88817ed39a059722258e107d6ff588f23bedce2715806c480d4d4",
+    "F0020.npz": "31d40a78b5475b39d2d37fd952eb8663686a774525c48308990ef23f60ca036f",
+    "F0021.npz": "d4f95f8387f36a8be21954cfb018969a7e36128debdafe4fcb6471b43bdcb463",
+    "F0022.npz": "533882b8705eb6d43706d2e715bfd71e5767e5741d21dcbbd9839748da9ff838",
+    "F0023.npz": "fcf515d862f2d61bed0eb5f52f339679704bdfd6b1070a029d236ff8057cae36",
+    "F0024.npz": "e846e895ddbc04dfc703f17f302aa67b794f42dc5584eb50816b0f92ef29397a",
+    "F0025.npz": "4eced003243bb6a18fc261f0df096c30e6a26f27b739fe69ce0198dd6ec7445c",
+    "F0026.npz": "fe13ee215ce4204084a99f23845e6f67e0b25854a49c49e149eb1aca3e83f9a1",
+    "F0027.npz": "a3c84c2584edfdc7e5efb5f0cf8aba404a10a4084730d60e1cbf28f1458ae75c",
+    "F0028.npz": "b0a4c53e54e204a33189b424b93149ec3a15044133cc799103a799825a0afd72",
+    "F0029.npz": "60e72e273b3e87e643d2715e9abb9f8c6f8cab1addd37ad40cd649d18db07ab6",
+    "F0030.npz": "4c6328a941adcbb6fecbc0817163f50e01e6d4fd3ff05c673cf0d63e90027e9b",
+    "F0031.npz": "244e67927e0a9fd8eccfad2df4144d42ecc13a0959e7959d7abec5f4de703546",
+    "F0032.npz": "dd62ae6bdddf38bb9d291fa7bcb6c2407dffafe3522ab25f2cefed1d4d761c45",
+    "F0033.npz": "36885f9fa27e28ce449c39b93cc1332738ded8345d42428383c4393a736b4e0e",
+    "F0034.npz": "652ee949399a7e4ca0d9c26cbba6114e633fa9990b87f22bd6ac2f292102fd91",
+    "F0035.npz": "535a1d82560cf1ee7f5668bbab453246c92c3897101952b03276a7757ff5df94",
+    "F0036.npz": "1bb44c1233c440814eb0599e1d984dcd126b807f10e009775792e95eaaa6e56b",
+    "F0037.npz": "fa73a273cbcba4d15dc55dc2d851fae838e573b2d08598842b63e8637c240419",
+    "F0038.npz": "ff33fe924101d7b2ffcca5a8957e7f8da63c01c3a04a4773acb632055a3a39e3",
+    "F0039.npz": "bf5b4184d33bc13bba2c3ca9d81a3357ebda6d0b971d1817b85d066e63a4219e",
+    "F0040.npz": "557c1a8a5e3a3bb755af9d8c489beacf3b966b886d7a4fece1aea71707f908b8",
+    "F0041.npz": "e2c59e338d5375a74421c6aa5ecdcb63391a0032314f7e6d8970076705130eff",
+    "F0042.npz": "d8ce3219d5cace1ca8b7f02313cb5e27eea44409b1c3983e8405ea8ee76dcb04",
+    "F0043.npz": "df4019fc204cb00e8ebb872cb72b6e028ef81cdfb29b53ca83b9450ee89172e6",
+    "F0044.npz": "c20f3b070977f825a1c32441a1fb3d3489d946de995e52f5102d2d5495abd4eb",
+    "F0045.npz": "9ded3bc8b2c1514d45a9370fdaf47140ee7867f606760c4059cff6b3fa790271",
+    "F0046.npz": "f76fdcbfc69e51427ed66d138f4e93daad4e68905345b20c30715210936f0764",
+    "F0047.npz": "ac3f68ccb928271108640ba6af9a199b9adbb87441c267ce0acff737f43b749f",
+    "F0048.npz": "877c4bd322f1ab08a072936f2de750f0acbbb305524b3d95ce6a8f2871b66fbd",
+    "F0049.npz": "108f921ccb628b9b9d4fc5459f8d1d68fd7c0925e1b0c4c2e2c9f3a0348c652f",
+    "F0050.npz": "3737fd8eb2d02ece11a466c1795e8df2ac18cdb178f1d2003eb02783b6390051",
+    "F0051.npz": "b5c7cb9e08f07519927f3e41fa379aa5a2b592c9581c835d31cf87d7bf777304",
+    "F0052.npz": "ee2c2fcf22f885ed27b8b879afa293b9586b537bc6d8601bafd5cd28a07bcf53",
+    "F0053.npz": "89e4799f2fa938bed2da450beec58f4b31ccd42bf339df4ff151ace7365d278d",
+    "F0054.npz": "eb8d115a4efdf7462387cdd56b8f784ef130ef25a828b11c5c5895b6c1867763",
+    "F0055.npz": "b345bde371681e49fd10b7c16f176d4ea23c609ca0c745b3cbd1e6853a431ef5",
+    "F0056.npz": "c7c1fa8f541d953032c1cf5c9a4e3c1ea417ed053c29c921878a69515cd39e37",
+    "F0057.npz": "f57c96ce377815423d4a9f1edd8e2d96bfaa150e64f00a58e59f6cd47cd16c6c",
+    "F0058.npz": "f97ea0a57e70948d1c721f44e198f4f24510b9e1a341f5e00b537dca409191d4",
+    "F0059.npz": "9ef99014539d9528c1626b3b1c5e6e447e29a74ff845e6ed8ce4e9e9c20a6103",
+    "F0060.npz": "2ec05e85aa257e0fb27bb68f1e796bce48b6654dc8d1648d7e110f255b762404",
+    "F0061.npz": "d53a00a145704b89e92261f9f9c704ea2f8e942adf36f68b159d6f7ed0ecd0cf",
+    "F0062.npz": "c325861ec39d801e0399741cf637e9f5e0cbc4d9ec13e8228ff26f5bd9dc13e9",
+    "F0063.npz": "8260e7f31c132be2b4fd03af8997bdbf31d2339e726432b030c2b77cdd366d47",
+    "F0064.npz": "3e27ef20f87de222051958ed4c2ce468235fa36809ec5467ce44e8cd22ac9775",
+    "F0065.npz": "4c07f95c45070abf745f4365132c82aa3399b1017d4f9eec791c1ba829dbcbb3",
+    "F0066.npz": "bf17870cf8e61d29c887b496636bc316eb16fc8aeea3a41cad098698b38a33c6",
+    "F0067.npz": "8d3f2b660e86b2ff52211f6b375e2efb0372bfee0d483e0da788d551160326a2",
+    "F0068.npz": "4e14cda4d4fbca9a9b0d33b8e46cfdca79148409171b7a5fe0f096a23c173cc2",
+    "F0069.npz": "8332179622dee9399f8adb69a40ed46291aa1c3fedea0d530f5e23c4e45db83c",
+    "F0070.npz": "5eec88233778ba05351fab1242b563f699435b560e03c88d19d762a9208c0bdb",
+    "F0071.npz": "222f039297dc71f917249b891b088fd4f43dfe379c8ddb30efaf9623f3d89e53",
+    "F0072.npz": "9b3dc9297da23738c65ce7a3467c8e3fc82f92382c2dca067c0b074156fb20f0",
+    "F0073.npz": "2ee22945af4cf3303768a5d9bb1adccd9c9de67691607129c027a4633415ec8a",
+    "F0074.npz": "5d04a3c499a6f9ca79f4b77628a56c187acb1d71443f805e652b835261b776e7",
+    "F0075.npz": "749de0ae4431f05a29b6f704efcb6ae341cb032a3a396eecb04df0a6f6b890f3",
+    "F0076.npz": "faba47dee3c7f100fc6c0616d588f6d372c3233b3487b756c29a1b6a16d9ba21",
+    "F0077.npz": "f285278ea9043b6d6d9924cbb2cab5197ebcdf0f14e15eeeb29a06d9a58be284",
+    "F0078.npz": "3178ccaa2a4353db1f938297011e395f1b7964198ec4ea5f9c45c5e673ff5969",
+    "F0079.npz": "02ec539e58883cbb31a2ecf7a42c1b34c464b9fa31c3caac066b90e8b00921cc",
+    "F0080.npz": "ed9f0df055dfb2f4926db25b985c35f8a604250b8bd3c25ad1af94e7e2e68f60",
+    "F0081.npz": "c4f0e556c6b4222c88f7af30ec0f5e424d4202cad410d3f1a8af98cc3a2a9bd0",
+    "F0082.npz": "6a8b43eed777f33073e08b6d2213c1c397b6f9622ced75d8cfea83d3ed072af7",
+    "F0083.npz": "9ed8738a390bd262031dc1b3b890c43b9ad27acebad8529d0b7aa51d62bccc8f",
+    "F0084.npz": "42e24b0256fbfa5023fb98fe343d9ee4ce649e6de0c315b4729b713fff1cdad3",
+    "F0085.npz": "22ca85fd762a01918a4993fde46e8fb8af526ae14265cce93b712963187dc4b9",
+    "F0086.npz": "04bf4706672cbea90b6063920552397e99974940d9840c9ca2847776c5f0e40b",
+    "F0087.npz": "3a0479fa791755641f6cf4e562dfeb1cd161d063a1a94026a8de73e53b3e5652",
+    "F0088.npz": "d3a490e11776ebf28ee85cbf619a8dbb25367dfa86949e932485a8f8ae298633",
+    "F0089.npz": "b489779a9652c8b9b7fae3528ef708139b561833adb9c357082fddbd71c692ff",
+    "F0090.npz": "65827a45a6221646ee583d2eeb9afc55690e4c9d6c3db640a15409020265f4f9",
+    "F0091.npz": "551fde4ffb969fc7dd16bc90159758a53552331736386e681c4352395673204a",
+    "F0092.npz": "0a23589e66f1e9af13a052765a2a58389122f9d2e58d03ce1b64e9e2a8fb277e",
+    "F0093.npz": "be6355bb894a55efc80ad40700b4b7912a3d7e15e622b559ef867cb07c7b8e75",
+    "F0094.npz": "a238a8f085bd902e33f8bc06e007dda5770f1b65c0a974eef1847f56daf375d7",
+    "F0095.npz": "b2ae84c4562ab2bc59af8ca81f15b4e1ed7f18d2ff70d418ea85cbec48385b3d",
+    "F0096.npz": "2574d59409c4895937b50720a237480b141d0f98c2416271b1d32f9c399451b6",
+    "F0097.npz": "dafdaf6d3f4d3d7e9b3f6bbfd7daed9ca2fae711cd35a1df488452a24ca8bfb8",
+    "F0098.npz": "551ec6e7f96bbd957f513e94ad9ad418f9f8477f43b73feb82cef8268e3e0923",
+    "F0099.npz": "ead5cf49155c10552116781df3f20b848bcd0524501ac8d4820a590c13c5a60d",
+    "F0100.npz": "7f79389a5c356c1a9a9f183029a751a11570daa142d7eb7e04c2957ea31a591a",
+    "F0101.npz": "6c5a5ca55c878f2573aa545bfd904d45bb3b1998ee0548d6e4f3e66113129be9",
+    "F0102.npz": "8033c5e1db61ad8e2396b665fa339ba456b464f7736d38de7c817e6a93c0afd2",
+    "F0103.npz": "09dc4a1f4177550365d7b0b0e9cb83d5abea031def135fecf4f6e7b19b62fa6d",
+    "F0104.npz": "7c238c449f1228356c6f2a825301a2bca1a81fca309a3249b69dd74fa93f1571",
+    "F0105.npz": "862c38fb628ad00ad7789877e5a68c3c0af73cb2549cf91683e62b8aa1f01752",
+    "F0106.npz": "0fa4241fd0a5ca6a43a1de4efe5330d61d4afc46e7b79859d7920e489b6f294b",
+    "F0107.npz": "272478b8488f0cc5f15ec5cf11adcaae69565939ddda2593e8a707655746c1c5",
+    "F0108.npz": "738e41bc520651978e44a1655dd5785f0afa6916e292046fb04243a3bd8bf62b",
+    "F0109.npz": "e19fc3e885a32b757afc1fbd302ffc76dd2dcfe9344b10a43dbc4014b34322c3",
+    "F0110.npz": "438f7bcd6e8eec1c12e1347f184bf80e5364c67451ac8aa98defe55e2d7957d4",
+    "F0111.npz": "f84b9f04d8d260642b99e71a5520d81baef13e9e7069b222bfe841839e7636fc",
+    "F0112.npz": "dbf0e8895068eae2a1e122b6f3d4d0153bec94abe18dfe9232c2546883265993",
+    "F0113.npz": "97c201b04c00500a336a8f04916f38bab9e332b51a9c079a540ba54e6f5b0e2b",
+    "F0114.npz": "bef2a876d98144b50cf43430fbe0b8e0db352bebd9d3920d77700cf7dc4fa71f",
+    "F0115.npz": "69d949ecc1cc273a51eb545ca79f1783ad41659a8cbedd2713acb97ffa477438",
+    "F0116.npz": "0876a7f68541f9012efa74c22f5868bfdea1738625176410c335ccbe19dcd655",
+    "F0117.npz": "b6344e01a29e3b16e2a2844a819590794409e01c690fc80a31745fbccaefdf22",
+    "F0118.npz": "4925957e32a9907f26847c88f71b9f69a2a491d849c7e61f8613a7b4bd5182ee",
+    "F0119.npz": "0b4a709221ea845a6d7b45d1f5e1cea0d4c91f76f76566c407a8aaf11521f7b1",
+    "F0120.npz": "409f7e1f640ec8ed1f7faaa7462019b2f071e9a358c41877175aad00ba6d8734",
+    "F0121.npz": "45d4672ad795bd4b6667f7bad0c974124aaa6f30d6f8b77fc93f5fb0b19ad681",
+    "F0122.npz": "79f94e2ea0fcb120f8d38e4e88d36259673d7a1f02fde13d04d23107dcfc433c",
+    "F0123.npz": "70482290012559ea569aa95cd93521a6ac9180133011b52b76d50ce554f4ee78",
+    "F0124.npz": "7208ff57f732050494a7753db60e39da792da128e9ece77a380e8577ef3ff905",
+    "F0125.npz": "0d2b05f1b435573733e48604b4742af3a0ccbdd7a6743b666dc91f1ad18e28a1",
+    "F0126.npz": "205e3180174685d679e7d23c0d65630e02d8b6a81297e9717d11e74ed9684c26",
+    "F0127.npz": "8a83218d204e4f7ca8ed889653f7c6627088f34c52b151123595fbab00e550d0",
+    "F0128.npz": "0355f548b74abb886683f51f7aa0e8be2b95229c8e5916e916bc9a78013b517c",
+    "F0129.npz": "721ba48c79afd38af476ad983565b48aebf3a51ec4bec96d5e1f40ea02a8a778",
+    "F0130.npz": "22ccd4b97bcfd90c843f27bf88afe8d454c429d72d0e5c8b4afea24a4d5782d7",
+    "F0131.npz": "3a0b45b86786df8788eb5f76c6f2d05f07dc0d8347b6c2a1f0e2267760db48e1",
+    "F0132.npz": "2cf27f7b4023d9ad7e58281b9359dad81a91a8b6a74906662ae4e24f68c5a647",
+    "F0133.npz": "8c2da0caca9b8a7c0fa07dd248776d486a9ff67b14fe8ebcb0fe4cafed2cd9ba",
+    "F0134.npz": "4b8e44a5e881134743d3dc15381d86367d1131f5789aeb95af6e2db11ed26288",
+    "F0135.npz": "7d538b71bcfe4de6a993094e10b30a8a91af120a0bbb02da4932b0085c6b871a",
+    "F0136.npz": "e198aee168b872e1b28ab33480ae35c6eab58d7632ffe62b7b6514c42193df68",
+    "F0137.npz": "ee6896bfde48ec7c8e882f5bcef59051924eb963a022b92ee8db3f65a554a3e8",
+    "F0138.npz": "c4f6a877d19bb04b07e991af5a3d9551b2b616bdd2a16a971dddf340d58f0905",
+    "F0139.npz": "315c30fac9ac156bfeaae125f0189c6310c9e5595b45cb369bdbeaaafa83be3a",
+    "F0140.npz": "18a3cc63d1bd2d0b9e22ab1435cf3d18c5956baca0407cd04b756cf468a5418a",
+    "F0141.npz": "ce875b3f01bf982ed9a968cda839ed795d806ed787ea1caa6ac471cb335834f4",
+    "F0142.npz": "492b17d5f3455ac80bf6747c1ed0e0dd87628ab15d343add923f07ab7bdb891f",
+    "F0143.npz": "26feb48faf6b4e0dadc4e6a18d0ba9de5a4088169d6266a0fc84b260c75828a8",
+    "F0144.npz": "b6218273920d83c92342ab0aa64b4ef7935e0a5c68e84e98e96bc40de0b50fc3",
+    "F0145.npz": "b5bc216f086104dcf8c21ac459a54061537d994f43d8e4421f3cc2be376880f3",
+    "F0146.npz": "23cd31582a96156be9f917d6eeab8c27dbd60fc7be19a8be75fdfe8b640d9caf",
+    "F0147.npz": "5619af9f658b852cc59eb7b787f67240906fafc12ac7a044e906ec907e4478b4",
+    "F0148.npz": "714b6c118a6cba1e0c33028a7ac019be5fdaf60fe987fa1f76fae66b1f8f8374",
+    "F0149.npz": "7c37ee3a6c1d256c759fd24d8be6511ea3af7757f6514d6624ba2d17457f2578",
+    "F0150.npz": "40347b3f4e04cdb3c7ecdb3867333f4913f9432dc398d3b77879dbd519edcb2d",
+    "F0151.npz": "32a0700cb8ec88c514a524495f9567ea6e7c20ba1966ad2ac34102104b754c84",
+    "F0152.npz": "359c64bd021c0bbb3a9447df059e7b62614e7cc37f2b7aecdcebdd2b1e37a513",
+    "F0153.npz": "b4b24867d3d02a67bdf047390e98cdad4cba71acdcbc2e047d0f770b65132a3e",
+    "F0154.npz": "27e4215b3ecc3295d5cd164f28d866417137ed1b204a8230b20418b233c1a3c3",
+    "F0155.npz": "bcb549ca7f9eafedd39806e299ca809a5b5566256c11254d75a906e3985c106f",
+    "F0156.npz": "e15fcd15d1e4e2e4ec6965f5063bf89ccb51a7d56f7843ab0aeb696f3c2bb2f8",
+    "F0157.npz": "371bed2a5ed443305700ef3b5e512b7e0933e8b2cba1c76646327d2aab0da266",
+    "F0158.npz": "d5a3d2fafaf6c34970d00dd716b50cc31fa5ebe3734697f4b7673193ca0ddc1a",
+    "F0159.npz": "e97aabf11b7e4ede192cab2df797aa32da1a00c21e0e355a4613a131e08e6b28",
+    "F0160.npz": "ec0bf0e4e7a1b33204577493a35a892c913d23fe8c88af7db2bc415b945264ee",
+    "F0161.npz": "7f1c07af75184424408f1c685fb56552904adcc95a666e7cef86f95769011ccd",
+    "F0162.npz": "d86cf4bb263c42901407f749cfa105a061bc4c0e80a2571da07273849b297a4f",
+    "F0163.npz": "eac0f2bfd4dd3c3fb6186d798e00eb831b9d963b673da64f4960498251668365",
+    "F0164.npz": "f63c33ff1f32e121b61b817f7d06355051d6bbc335ec38e375e77ad9ca4fc4a2",
+    "F0165.npz": "f9c30009d3881b9c90d774be937930c6ba4bcf0e24119aee19f340760e9955d3",
+    "F0166.npz": "f984244554bfe1a5db6a514228b1069647343c162880083f0961c7fc5155f35c",
+    "F0167.npz": "9813c7f240715fac0706160850f69a703671ca0b720abd652787f3d4260b00da",
+    "F0168.npz": "c285eb63d74a08080e8b5687f79f66552f1105c18d5c2c37a2a2482e4cb428aa",
+    "F0169.npz": "e52c78f73753f798a45d54690f6507da237dbc3738bdcbd83707c166cedfdc2d",
+    "F0170.npz": "6b642fa87275c3ce6bb83588c96044ffbbf71718aa72b81b4b87c7601f0ac708",
+    "F0171.npz": "b6c03d87fb7d91a0a1a9dc69688e830f88d8d7147f1f995c72d30a2afd8652ee",
+    "F0172.npz": "54c3cda4c79d1270b6b81cc5afc335dd8366804b5790cf7a54816126ccf1bf21",
+    "F0173.npz": "1f9ad1d5c85530e0d7baf529c05a1e41422f94dc670b6de1bfad169916952d41",
+    "F0174.npz": "0fac408d507a73cb2b6c1ce7a3c87478304d6bf669baa1eaaf891d97f7752a63",
+    "F0175.npz": "988a0094d65e522f9562d2d4d144f09b7393b65161a0b99d3374695072fd7f85",
+    "F0176.npz": "79695f3d01aaab03e9c07dd97c32dfdd215466687d903563728d83c4ea9995a0",
+    "F0177.npz": "813e7aa434921dd16a1ceba4748073c32bddcc7c29d89b8a6ec71d2107c781bf",
+    "F0178.npz": "38aca233d40c307243111e1b0124c7fbe8eee9e1843052936483d0cf3d9c3380",
+    "F0179.npz": "24ac2cf464541113b2034a23d406f808403d942cf3d98dd4b070a96dda92ba65",
+    "F0180.npz": "9b77b245bd5401e6047902eeb7cc9c749cecd87d06b17b29406fee721aac750b",
+    "F0181.npz": "bf760d3480c7a9fb5ee0500fa7d8a459e0c1e5547cf3db55594a2e4660cea5b0",
+    "F0182.npz": "18c24f17bd751b0ce9ff513b21807ffd5047f24bd667f63a3025a9cc2b643342",
+    "F0183.npz": "cff141de34420c01def59ac46fcb2f4fe31ca8dba44e546ed91282fc022b8eee",
+    "F0184.npz": "1411bbef1b3a80e3d68ce670d5f9f5efdcd7cc25b058da8086e50c07970e22ed",
+    "F0185.npz": "0a5802a25d3d86c700af104a21e1a1566238ef92e3906a9f554aec32255da48a",
+    "F0186.npz": "e2dbd5b07f5e8394a31369d19fe48c31d5f94fa21ef195724746b3c9dea3fcc7",
+    "F0187.npz": "cf6fb0e5396fc121c55492f7f6998b16fe56e777dbf46efdb879acb7176162a5",
+    "F0188.npz": "c152919fb03f211d433e45590a212257e64e1b59c389c14d8e0b8235d69f3646",
+    "F0189.npz": "a82f59e805e648610d06f219519f50455ee25a850f0cea4cbcec9eef6ce64b39",
+    "F0190.npz": "2e0eec4c6d4e88a8fbd77e6d3245fdfaeccd78388abdac94fb317cb208339559",
+    "F0191.npz": "6bd5cc8d6fbfab832242e8f01d13ddc36d6bbd70d40bae26f48ebadae2e7fab7",
+    "F0192.npz": "4451bfcf2a9194401d378350ddc032a09622247a8df12d0e56c58380fe6361cd",
+    "F0193.npz": "c76194a21831b757713b4eb749d03379de99d34228b585282fa3394e0b3ab1a4",
+    "F0194.npz": "a5db56356b5705b00be3686ab55e2e6c0a7a0238284df9c5397a3c22d3b24829",
+    "F0195.npz": "7c61c8f434d8f791175332974f779fdb0a7aaf90457b69d8b45bdfe5e85c9e39",
+    "F0196.npz": "ee43a041150af461f3526db7ae0b1082409eec85e4e3545c46b7ff767fd32a9f",
+    "F0197.npz": "83cc4edd1a540f3c6bba07be0abf6604bf6b62508235dda14538d08c87c393ad",
+    "F0198.npz": "3748ebf3496354c7851e93aee6f4b52baa526ac220525f7968dea49f1edf28d9",
+    "F0199.npz": "e6bed52fd31d2c8cef2542142312e092129faab98c51702963d9edeae2045ce9",
+    "F0200.npz": "8da14089c7d78a1b273171fd2a370792f119c4cdb7a07ea10fdcd017152fddde",
+    "F0201.npz": "f6799265e4c4c4e15f510d7d44acf9af3e6ad7d918ec30af1c1c37a967075a77",
+    "F0202.npz": "1ae899d82381eafaff3e651dd21d748f864e8ad597612b408a1e9dcea8dddb03",
+    "F0203.npz": "5a7a8ede270f9dba38d6c1ae50c46d9e4c29585b4b2a0c833937694c62f8e4f4",
+    "F0204.npz": "1cb1fe03891828ea426d530c1dfeb2e13c687d2f8ad02d2373911d3f8fb5b247",
+    "F0205.npz": "cda0e1175e82525aa06336dcad5a334dbdf7021e9dadb5be28e4314d426e3033",
+    "F0206.npz": "a8b793a82ef1cda7a2e69e59075b7e18f1e1c337ee471436008b06b8107461f1",
+    "F0207.npz": "75977b0bcaa89a071368aabe62601d4f18c2468fe8505a444dccff1b10d893cc",
+    "F0208.npz": "51b9c34275e40479d079df5d631815a5ce8d5c8a98476ebd9d01dce78ccddc4c",
+    "F0209.npz": "88649d16b90590d16a73f99fe83beada5300a95797fd5dc460990a993069a05a",
+    "F0210.npz": "5bf0293232b403837b035449fe94f9e25bad91f694a725842c06dac8bf4af08b",
+    "F0211.npz": "4d61564b07c46a13e77b79b4ba93d1c81cbdadd6d8bf83646bcd0a8dfe90b830",
+    "F0212.npz": "82f329229161984b43cc778491bf82e1178f43fcd8047c283d968f0e60535397",
+    "F0213.npz": "213189907c0c2ac05108cbffbd765f47392757db8b8ad5fc48c1179e7067ebd8",
+    "F0214.npz": "31e086239cf805358429f2e7affe366a3a6374f045d85090c0438b27b7460596",
+    "F0215.npz": "fc9a17499b900ea3a6653fbf17d99b91d50361dc87be5609b1e789ca1c7319fe",
+    "F0216.npz": "f33f0221c7bb71cc06ebab0f67b2241f9b8c4c19a793d63b8aa35e09cff376f6",
+    "F0217.npz": "55e2bce4eaac48879ca844344c33510363a099e6fb1a0fe431a5e53ae107e22a",
+    "F0218.npz": "28c4ca5d133cf0bd7464d6df6d8bee9c9c7a80b337f30038e029440b81c81270",
+    "F0219.npz": "b9dabaf867d2703548a4caa269e25a0063f22986dfb296afdc00403385979737",
+    "F0220.npz": "20532317ff623e00f0e53255da1729ebc780dfc03c19736467083be02a005fb0",
+    "F0221.npz": "46c57ecaaf06cbd0e3c84ab0cc5e0dbcd95d1fa61ac42d91477960dac4cf5554",
+    "F0222.npz": "12b8721da219c167a150175c5491e9173efb4e053e8a48d91a3764c8b01ba39e",
+    "F0223.npz": "73e4a645f9ef3e875e9614fc9fd0467aa762e65a3b4b78a017cf1fc7a63def0b",
+    "F0224.npz": "4d4fec371c43aa758efa2317cd15b30ce2bca2fa85a548ea9549d2b333f54361",
+    "F0225.npz": "1d0a75efa4bae311531dcd52cf33791a26f698e23141a3444fd465a047a25fec",
+    "F0226.npz": "59f8cb1a286f96a9f963fbd1fd268ec36aad244f179c3621e46db4ce021da539",
+    "F0227.npz": "3c978d7d449b67cfb3e296c25ea62e37cf14402be4a00700886ad1909cd622fb",
+    "F0228.npz": "7f0f43c24f637608ffacf8f10acf51fe1356178b84c81959769e105aa02b72d5",
+    "F0229.npz": "af410a5be675701c79085d0cefa067a830bd65fc2b9fd482849daaf9a5e50fb8",
+    "F0230.npz": "a3b4dff2c256c8e483927289645983d487c8e5ac82047d7f79557e0c53f03964",
+    "F0231.npz": "fa0c62cdd8aeaba8b64b01bcc2ef2885843740603776a1e375157844284dd27a",
+    "F0232.npz": "65acf4b10ae1a0aa76594e22c4f143fec35420c48a439e8b46daef1a835c3593",
+    "F0233.npz": "9a494c1307710e9b3268584b1983db24cf3b27dcdea82d59624a2b34a63af28f",
+    "F0234.npz": "fbdd4593e21e6d55ab14ea2aeb507b35077fc60930800dfe9bea27bfce617d02",
+    "F0235.npz": "9c63bab5bf4d4197e4836cfb7c2a75ad8769871ab90d1b1bf9da99f062cc550d",
+    "F0236.npz": "81a8d18e225e9b1c26bfec6e074b093f9c4e091af03ec48890f208018b6266f3",
+    "F0237.npz": "97f62ec33dca66c7ebe62f7699ecf32af790a347ae4856df6e3b9fc8310a827e",
+    "F0238.npz": "ed65394d701568e6a6658fc133454b7f1ec10c3255bbb7929f50653f4f3202aa",
+    "F0239.npz": "f87d3f4ae755e3685499f46fb1356ea283964d4af0440e9f06c2e188853a8f83",
+    "F0240.npz": "cd2e02d65a891f217f58193a6a6f1ebea2d8f40f6859dee94c1cc08ea5b0e451",
+    "F0241.npz": "78345f01b290eec1b92c272b71b22a3c6256c14f3470ac36660c215ccf1a018d",
+    "F0242.npz": "cca5e4a452662b275b9981b0dfea8a6b9b388fca7b191bfd798f9e342b2cc025",
+    "F0243.npz": "c0dc73c411b734d2e16bff6e00bbdd677417207b61c046b556c5999d495069ea",
+    "F0244.npz": "3368d3e6b7ad340f5829bb2dbdae9197483637d720635c9ee685833d8b04f601",
+    "F0245.npz": "a1a82606652012eb38af2998c73eeea35d4d94b2630bbfaf04b3db47412a4206",
+    "F0246.npz": "515cf1251c58e0b9e9d108fdd67c7777b3d3d74f326b928b73493cb15d559d06",
+    "F0247.npz": "66cd242251ba0c7286e9ea073ca856b30fed516926603afbd750400ed49a2df2",
+    "F0248.npz": "b16db92c0d4d8228f62440946a4350d1401a74dac969cc1c9ff88c23adf16f58",
+    "F0249.npz": "4cc62e9dcbfa8c8c82b7b84718bdc57aecdea2dffcec0705b74db07608eecbc7",
+    "F0250.npz": "21a9926f8a8413a53a2df97cfd9086b91dd41219dd7e59c68ed523cd402c5d44",
+    "F0251.npz": "a94610a0cee39caa098f0f73ea2eb56407e831e3f8907e38f56bf8f1730d7df2",
+    "F0252.npz": "9f52e635e25efa04708f8425c7a6fd39d58b2156ac8d0d2662c1b1eddaf9b565",
+    "F0253.npz": "a830931e215d1c3295c857fd0454ea67963c452e6ce70adc4c78493157aa7e32",
+    "F0254.npz": "720c09d3755437feb4c5229e093ea02fb0764434df9ccbe0659ab20e4eb70436",
+    "F0255.npz": "9e33e79a1c5b69a1c68a6462a3e94980034ef0bf6ba738f62deb5f3cb26d00da",
+    "F0256.npz": "336e62f9863ae8c65610dd0721ca9c5101c99f9d4020333980ec64f804070d10",
+    "F0257.npz": "c756cfbf4921041d06437e2987362527683e0466dae786b3812dede09b9ce159",
+    "F0258.npz": "d36e1576f7332f179cc994cf9f911dd96c73e4f677911aba67ea130972871139",
+    "F0259.npz": "53f3fa45d9bed095d0d21a94330509b208703deca2b07087a91063a60a4c260b",
+    "F0260.npz": "f6b38c6ad32886a4cb71e38e4f7aae4e0203b396f4fa7bdd0550bb466b14f345",
+    "F0261.npz": "40cf2949a739cccd7e7e84abc4f1f6707686ae86875229977f02854d2b5516fa",
+    "F0262.npz": "69fff92833cca4e742d8184eb5141374ef4f3e29f51d1527b0451693cdcee663",
+    "F0263.npz": "b086d986002fb756ca3ca4a6c23cf838750f4a05828b6bd84e75efc008b24c0f",
+    "F0264.npz": "c72bdc3de45b5ba95e731f673d7925eaa3a9e4500507813fc984db76793389cd",
+    "F0265.npz": "63f19fad11a378b80bd4185bcebae900e308985886ed1df5ec20f5f37ebcac27",
+    "F0266.npz": "765e9968aa42e4ef452e989e3458eefc9f19b2722b0b170cc603a38c115c1adf",
+    "F0267.npz": "37175a387ff0057c3fa51a6d169c446a79da82a16148122de3580e8a9b12fe5e",
+    "F0268.npz": "e3caf485d4e7c80db098dc283a05853115a9f997db7f0cf090b87bf00320cca8",
+    "F0269.npz": "263605e40c081544ea81ae6153a71622890b9b923386c3e56111a492f0e28968",
+    "F0270.npz": "2596787df9164cb13b0cc516042cc21b006e86ae307f4402078ba608fb732a26",
+    "F0271.npz": "8723bbbcdc6b6b6c8b61cf9b8a685298744555364f94f06ec7fff6ef847bb83a",
+    "F0272.npz": "646e5f6d23fd7ff7bc7c11cff7c9794294ba2e8fe8ea81b12390a2a01092b20d",
+    "F0273.npz": "0d82e9a9ce2a6a06a11df07b0d67910d1582782a5610ab822e632765184c134e",
+    "F0274.npz": "f2afe15de4b1bcfcc2448dbdd3c45a07ad73f8c4b7b554e3a4ea6228e83d6a21",
+    "F0275.npz": "d4112627fafa4518ae4f056573e7284a9ceb76cad50ab784a08c4b90da9ec874",
+    "F0276.npz": "9d7c6116c84349581870b9ff2c5e67ea5953bc6b22c356bf67efc7c232003467",
+    "F0277.npz": "8551266500b72674208fc6bbab196af3c2963933428a3615b112a19b233cfdc9",
+    "F0278.npz": "340e30da01ac7f65062eb7345bce5b93d0b90d57d1b416bf3bfebbaf55691ca6",
+    "F0279.npz": "664407928abcc1c0d48f5aa3294bd894bf790cdd9425fc0918a8328467485a2c",
+    "F0280.npz": "baddf3bcff98f00e9476dcbfe0326c2400ef8828ffb57c5e2778867a4ef017dd",
+    "F0281.npz": "5b13bbb267f26f50678f532171e08cd093eb0180e1175a539c0a78ae6138ec64",
+    "F0282.npz": "f13b3a09070edf12253b34b3ea51ea69698c5a514b272ae031f4ebe2d3c8c73e",
+    "F0283.npz": "00fef6499da4a74c9a1e3bde52a6614bcfef8a3a1fb84e90fc6fabdb241627c3",
+    "F0284.npz": "8187cc59c0f3fddbdcb6b5abc93edc972a6f6385f56d58781a4785ee012075c9",
+    "F0285.npz": "4e80a5b553c4c6250fbbf7202738d172580d987a054f354356832e63d939510f",
+    "F0286.npz": "fb07141f52405891abb11097962ed478ed68db9a2a5517d13afcb951bc23a4e6",
+    "F0287.npz": "f2a2e1326aff2e13ea33817a2a3eddf0e42e3cf382bb92aabe638858c0239775",
+    "F0288.npz": "6d12e86d61ea42a2ff55ec0cf147ce6794f563460409c6812e10483b494cceaf",
+    "F0289.npz": "742c8b3f92e661213bcf3d93d6e7e2836ec2b6da14191f585ae375ca8f859576",
+    "F0290.npz": "aca94469a37ffa693f80b208780ec9da0ada8d1bf4493c7e3372357755ae0278",
+    "F0291.npz": "ab2fd201e98818ef86386801ad8d7041a3e212be54cafd3f44eead5679f6d619",
+    "F0292.npz": "64b7e515f46948dae817793d6f738328734dad8ce7ee0cbed290834299e1dee4",
+    "F0293.npz": "245ead5d526ffaae98745da1aa8923d0c48552b233d4a2d484d7df8a5fb80ed2",
+    "F0294.npz": "1a517156d70176ecf55c882e957c95191aaf2e732a3f7df75a4d07d319922ed8",
+    "F0295.npz": "36f89b92b911f6b6a4471a77609569a8819079da7f56bfc524a0bb6e4694186b",
+    "F0296.npz": "da8db2e76c941f1523fc614f02d493e23c075b5cff34154a9a3327f263a8e68d",
+    "F0297.npz": "318a06a2fe416825ec3b965c875ae4d72d573b0c8a5000f0ab80ef8c7e094de1",
+    "F0298.npz": "9595269ac94c3af498adcbbf27b9e2eb66c024978d2bdcb94e3441892e92e216",
+    "F0299.npz": "d4c1a4f1e1b453776a4d9516ec63b5b427417f82704d2d76260c9bfb636e2d8f",
+    "F0300.npz": "9f65be3f5650626297446f98d99d9071dd19f4a5e6f49822b52018333aa85156",
+    "F0301.npz": "c246f6872715e7bdc9321d753d0f3319ad1455a529cc04bd3e77af7996ef7a07",
+    "F0302.npz": "7f6f81235053ecd5b093e9045b4d2ac64982c258b280da93a794f77a9af7d45f",
+    "F0303.npz": "57eba025b92f1e2d34e33a4a4ed96229c6907e78c4a27e5710c4df13760cd8c7",
+    "F0304.npz": "93cbe3d1577299c91dfcef9397420e681158e9fcc83cee8ae53c7a10e5fd65f6",
+    "F0305.npz": "5665725239e93fb46675746cf6dedb0791f1e265821038dac34f4f9461f05384",
+    "F0306.npz": "7c814d9740942e7282d7039b3a4accf59d6098b0adc09b36f8c7c7bdce6bf3f6",
+    "F0307.npz": "1c9bf9ab871b123823d291a7a53adb62adba8db527fcb67abe180adea68c6583",
+    "F0308.npz": "400fdc76d29ff017aafb9ca3745fbcbf5b0ec3c8bddb6134cf278a326aced4e8",
+    "F0309.npz": "cff74d775a3c8bd8f393ceff538d5bbc9b8b733eb30c76c67639878548d0d1e2",
+    "F0310.npz": "ca0c5a683c2a6c8838c250ce85cf668811da1cdd4e4e5c315ea3278aadfaa070",
+    "F0311.npz": "cce40d1beb4a0849681c10ac7993c830e3ee10fb1e081211825de4b985e77af7",
+    "F0312.npz": "57810eb0d7e52a7ae1955eddf3fcbacd8ec8ac5ad07c2ff326abd0e8504e4d9d",
+    "F0313.npz": "0bf13b9cf97b4712953cff05c17a84d5dcb5917a922a19cad795d36813f250b1",
+    "F0314.npz": "8a2db129fe52de6f874e70287b8029f812f1a4b414a139d18b42a644093d514d",
+    "F0315.npz": "ca38eaed838748b0e326b8059bc43b9c4a1625ef10e19938f8e3aa0fa6521c27",
+    "F0316.npz": "1fd02b47ca97b44445dc4c500af7000c298e6f757e2575fa3a9011790c1e85cb",
+    "F0317.npz": "01b0563930064343e4efacebf938ab026982bca918c6fbf19e179a5daa25c36d",
+    "F0318.npz": "d59875a0ffd1d995d58cb7841c69ee244f45da5e9d3b6ca11652ed222f4a5573",
+    "F0319.npz": "574cf4509fae3eeffb9c098bb99f8604ac00d26adc97ef180e0a81883ca92b06",
+    "F0320.npz": "c6c4a2a5536a98f6d6f38816049fa8d126c3097ee92a10cd7dd7e5bc749e7216",
+    "F0321.npz": "752643f4cb7aa96e40c877adaffd0e94c114ac9dbda611ce687cfc6bc5cd6905",
+    "F0322.npz": "2ac68cc0e48ba22ccf63c7ed28d860a25de9e7c3c075e9ee608ace91c61eaa61",
+    "F0323.npz": "5794d96704029ba4ae2caced3d6ff1748f30b67ee979905f18f5b63003f428b0",
+    "F0324.npz": "0e00b9d64ef643770438c401b3b9b0a6e3d59384a71ea4d93ba83a46b0a6df33"
+  },
+  "glass_contact_lines": {
+    "max_shared_vertex_gap_m": 0.0,
+    "min_shared_vertices_per_wall": [
+      287,
+      287,
+      373,
+      369
+    ],
+    "min_glass_water_contact_edges_per_wall": [
+      286,
+      286,
+      372,
+      368
+    ]
+  },
+  "rendered_gauge_sha256": "934317248a84666f6b25a913dde7c4f9717b944dfa8725a02a64462b9411cf72",
+  "driving_contact_sha256": "972cf01a1624fe6630956ba8224ea624733497dd20ab46d1ee116caaa453e3e3",
+  "water_manifest_sha256": "0060f8cc09de65d94b2808e41a365345b33e3b815fdf287fc4ab5c6a6a050770",
+  "min_deformed_skin_grid_clearance": 0.0006500000578335092,
+  "scan_measurement": {
+    "vertices_per_bunny": 36349,
+    "frames_with_bunnies_over_tank": 321,
+    "tested_by_bunny": [
+      11668029,
+      10141357,
+      8614713,
+      7088055,
+      5561397
+    ],
+    "actual_marker_wet_surface_samples_by_bunny": [
+      6807591,
+      5562665,
+      4288158,
+      2132871,
+      15221
+    ],
+    "largest_occupancy_by_bunny": [
+      1.0000000000000004,
+      1.0000000000000004,
+      1.0000000000000004,
+      1.0000000000000004,
+      0.9996690385619065
+    ],
+    "worst_sample": {
+      "frame": 98,
+      "time": 4.083333333333333,
+      "bunny": 1,
+      "value": 1.0000000000000004,
+      "position": [
+        1.410140130798192,
+        -0.27683388637821654,
+        -0.6193072350952006
+      ]
+    }
+  },
+  "direct_rabbit_pressure_budget": [
+    {
+      "bunny": 1,
+      "mass_kg": 19.14374343894737,
+      "duration_after_impact_s": 12.083333333333334,
+      "weight_N": 187.80012313607372,
+      "sum_weight_impulse_Ns": 2269.2514878942243,
+      "sum_belly_normal_impulse_Ns": 142.8248662230015,
+      "vector_pressure_impulse_Ns": [
+        -20.669717639340888,
+        8.367826348116068,
+        2213.94626012363
+      ],
+      "summed_pressure_magnitude_Ns": 2248.188357123728,
+      "net_vertical_pressure_over_weight": 0.9756284272300223,
+      "summed_pressure_magnitude_over_belly_contact": 15.740874937095963,
+      "largest_frame_pressure_over_frame_weight": 2.922251715446062,
+      "upward_pressure_peak_Ns": 22.54876646399498,
+      "water_torque_impulse_Nms": [
+        3.3105756587283395,
+        -9.061817368399716,
+        0.37037353655614424
+      ],
+      "final_second_vertical_pressure_over_weight": 0.9997451627997027,
+      "final_second_water_force_mean_N": 187.75226467847824,
+      "final_second_peak_belly_normal_impulse_Ns": 0.0,
+      "final_second_floor_contact_steps": 0,
+      "sum_absolute_angular_impulse_Nms": 27.040101247483022,
+      "wet_video_intervals": 291,
+      "max_marker_penetration_m": 7.367008220171556e-05,
+      "peak_markers_deeper_than_one_mm": 0
+    },
+    {
+      "bunny": 2,
+      "mass_kg": 19.958263844372485,
+      "duration_after_impact_s": 10.458333333333334,
+      "weight_N": 195.7905683132941,
+      "sum_weight_impulse_Ns": 2047.643026943201,
+      "sum_belly_normal_impulse_Ns": 117.95441518832635,
+      "vector_pressure_impulse_Ns": [
+        194.04611677629873,
+        -9.08411572019395,
+        2024.3050512375485
+      ],
+      "summed_pressure_magnitude_Ns": 2063.2593261587513,
+      "net_vertical_pressure_over_weight": 0.9886025174317165,
+      "summed_pressure_magnitude_over_belly_contact": 17.492005897910186,
+      "largest_frame_pressure_over_frame_weight": 1.4806307839564883,
+      "upward_pressure_peak_Ns": 12.003414392471313,
+      "water_torque_impulse_Nms": [
+        3.3848367861746738,
+        -31.16921003995776,
+        -7.019776894498733
+      ],
+      "final_second_vertical_pressure_over_weight": 1.0905656411287294,
+      "final_second_water_force_mean_N": 213.5224666595459,
+      "final_second_peak_belly_normal_impulse_Ns": 0.0,
+      "final_second_floor_contact_steps": 0,
+      "sum_absolute_angular_impulse_Nms": 40.12421896110186,
+      "wet_video_intervals": 253,
+      "max_marker_penetration_m": 6.063781620468944e-05,
+      "peak_markers_deeper_than_one_mm": 0
+    },
+    {
+      "bunny": 3,
+      "mass_kg": 19.548175491270566,
+      "duration_after_impact_s": 8.708333333333332,
+      "weight_N": 191.76760156936427,
+      "sum_weight_impulse_Ns": 1669.9761969998804,
+      "sum_belly_normal_impulse_Ns": 60.42118638166819,
+      "vector_pressure_impulse_Ns": [
+        -0.5494857784506166,
+        -11.389849594721454,
+        1534.4688119663042
+      ],
+      "summed_pressure_magnitude_Ns": 1551.6278499557066,
+      "net_vertical_pressure_over_weight": 0.9188566967139916,
+      "summed_pressure_magnitude_over_belly_contact": 25.680195025539433,
+      "largest_frame_pressure_over_frame_weight": 1.3869197804901066,
+      "upward_pressure_peak_Ns": 10.997249007225037,
+      "water_torque_impulse_Nms": [
+        1.6013815782407619,
+        -0.1328574432809546,
+        2.196157379203214
+      ],
+      "final_second_vertical_pressure_over_weight": 0.998747518051225,
+      "final_second_water_force_mean_N": 191.52741611003876,
+      "final_second_peak_belly_normal_impulse_Ns": 0.0,
+      "final_second_floor_contact_steps": 0,
+      "sum_absolute_angular_impulse_Nms": 13.06334184342403,
+      "wet_video_intervals": 209,
+      "max_marker_penetration_m": 7.331770757446066e-05,
+      "peak_markers_deeper_than_one_mm": 0
+    },
+    {
+      "bunny": 4,
+      "mass_kg": 19.14374343894737,
+      "duration_after_impact_s": 7.041666666666667,
+      "weight_N": 187.80012313607372,
+      "sum_weight_impulse_Ns": 1322.425867083186,
+      "sum_belly_normal_impulse_Ns": 560.0250437983989,
+      "vector_pressure_impulse_Ns": [
+        -2.3266448663543997,
+        2.844734261470876,
+        786.4282370276305
+      ],
+      "summed_pressure_magnitude_Ns": 795.5923066023502,
+      "net_vertical_pressure_over_weight": 0.594686066419904,
+      "summed_pressure_magnitude_over_belly_contact": 1.4206370150988321,
+      "largest_frame_pressure_over_frame_weight": 1.5980931628203916,
+      "upward_pressure_peak_Ns": 12.499475598335266,
+      "water_torque_impulse_Nms": [
+        -0.18850952137819377,
+        -5.489751397826808,
+        -0.11081733842297581
+      ],
+      "final_second_vertical_pressure_over_weight": 1.01744259003163,
+      "final_second_water_force_mean_N": 191.07584369182587,
+      "final_second_peak_belly_normal_impulse_Ns": 0.0,
+      "final_second_floor_contact_steps": 0,
+      "sum_absolute_angular_impulse_Nms": 15.03490403063963,
+      "wet_video_intervals": 169,
+      "max_marker_penetration_m": 4.623657514457591e-05,
+      "peak_markers_deeper_than_one_mm": 0
+    },
+    {
+      "bunny": 5,
+      "mass_kg": 19.958263844372485,
+      "duration_after_impact_s": 5.0,
+      "weight_N": 195.7905683132941,
+      "sum_weight_impulse_Ns": 978.9528415664705,
+      "sum_belly_normal_impulse_Ns": 908.5830335374976,
+      "vector_pressure_impulse_Ns": [
+        22.47202348691644,
+        6.919367344784405,
+        60.66086928556615
+      ],
+      "summed_pressure_magnitude_Ns": 71.14774362285264,
+      "net_vertical_pressure_over_weight": 0.061965057671725755,
+      "summed_pressure_magnitude_over_belly_contact": 0.0783062648064695,
+      "largest_frame_pressure_over_frame_weight": 2.1836628219825354,
+      "upward_pressure_peak_Ns": 17.81401725485921,
+      "water_torque_impulse_Nms": [
+        2.6829283982315246,
+        -4.329599118875194,
+        -1.2227709240935383
+      ],
+      "final_second_vertical_pressure_over_weight": 0.03147598631676469,
+      "final_second_water_force_mean_N": 6.162701249180827,
+      "final_second_peak_belly_normal_impulse_Ns": 16.45215744381172,
+      "final_second_floor_contact_steps": 0,
+      "sum_absolute_angular_impulse_Nms": 6.434008993396889,
+      "wet_video_intervals": 120,
+      "max_marker_penetration_m": 0.0,
+      "peak_markers_deeper_than_one_mm": 0
+    }
+  ],
+  "direct_contact_note": "Water marker occupancy includes the finite kernel support around each wet solid. The moving scans block both marker transport and pressure-grid velocities. Pressure traction on each rabbit is measured separately from the elastic support impulses.",
+  "raw_flux_times": [
+    1.4583333333333333,
+    3.083333333333333,
+    4.833333333333333,
+    6.5,
+    8.541666666666666
+  ]
+}

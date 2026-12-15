@@ -1,0 +1,330 @@
+{
+  "rabbit": 3,
+  "contact_sha256": "972cf01a1624fe6630956ba8224ea624733497dd20ab46d1ee116caaa453e3e3",
+  "checked_vertices_per_frame": 36349,
+  "frames": [
+    {
+      "frame": 139,
+      "time_s": 5.791666666666667,
+      "maximum_scan_height_above_connected_water_m": 0.2717311356658219,
+      "vertices_exposed": 12617,
+      "worst_vertex": 7613,
+      "worst_vertex_xyz": [
+        1.858139669216395,
+        -0.419358486181818,
+        -0.061242390254545184
+      ],
+      "water_z_at_worst_vertex": -0.3329735259203671,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "027f92e87d2b2c83803609749643e94969b61bffc901fd44a9b7e98a1a0fee99",
+      "marker_density_sha256": "2d53add920aa2874dc91c463377f77b24558f0540b6c380cb654b7a983ae19a8"
+    },
+    {
+      "frame": 140,
+      "time_s": 5.833333333333333,
+      "maximum_scan_height_above_connected_water_m": 0.1816639861684204,
+      "vertices_exposed": 10468,
+      "worst_vertex": 4357,
+      "worst_vertex_xyz": [
+        1.7993718192960537,
+        -0.2672817106049314,
+        -0.02822000079875056
+      ],
+      "water_z_at_worst_vertex": -0.20988398696717095,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "0a6e19f23eafa467d045a53506b17bfef95c4b9a1cbad026ed9a8b3c579920e0",
+      "marker_density_sha256": "e01e7bdf246d427e6a450af5704947d89e90f7e12340a9498ef02acc1644cf08"
+    },
+    {
+      "frame": 141,
+      "time_s": 5.875,
+      "maximum_scan_height_above_connected_water_m": 0.16672102792279314,
+      "vertices_exposed": 9011,
+      "worst_vertex": 4749,
+      "worst_vertex_xyz": [
+        1.7984321671702943,
+        -0.2267853766619576,
+        -0.05159989304630924
+      ],
+      "water_z_at_worst_vertex": -0.21832092096910238,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "c2df1e582465327cb7faf566d2c4351bd3c08c8f0a2a7151193185dc6f6e9019",
+      "marker_density_sha256": "bfda42f3a63d23a820d83d84ff314a013038c7d79596878067a62236796496e4"
+    },
+    {
+      "frame": 142,
+      "time_s": 5.916666666666667,
+      "maximum_scan_height_above_connected_water_m": 0.15851042377563032,
+      "vertices_exposed": 7842,
+      "worst_vertex": 4742,
+      "worst_vertex_xyz": [
+        1.799300344873466,
+        -0.2022401788025872,
+        -0.06856556020794671
+      ],
+      "water_z_at_worst_vertex": -0.22707598398357703,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "7ec3bd1cc4dbd3f02674e2b344b64b51c3e98d9f8754edae3fac18892f6ae0f9",
+      "marker_density_sha256": "986f5106d0f6f2b5a19c85b3e7297c6eb939696a57f75d85aef720f088e92c7d"
+    },
+    {
+      "frame": 143,
+      "time_s": 5.958333333333333,
+      "maximum_scan_height_above_connected_water_m": 0.15209186215091333,
+      "vertices_exposed": 6866,
+      "worst_vertex": 10762,
+      "worst_vertex_xyz": [
+        1.8754524186013102,
+        -0.21819447684228538,
+        -0.0410007163422135
+      ],
+      "water_z_at_worst_vertex": -0.19309257849312683,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "b10ebeb18f97a7193ce698b128b410324acd06c7716c634bd7e1cddcc6634a69",
+      "marker_density_sha256": "a71a4bd459966ef4182d9bb0ef68a66061b120abc55d73a23b3c0c558832675a"
+    },
+    {
+      "frame": 144,
+      "time_s": 6.0,
+      "maximum_scan_height_above_connected_water_m": 0.14628523977278168,
+      "vertices_exposed": 5870,
+      "worst_vertex": 4362,
+      "worst_vertex_xyz": [
+        1.8919909551945024,
+        -0.19235727875122563,
+        -0.041765956395885956
+      ],
+      "water_z_at_worst_vertex": -0.18805119616866764,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "64e0261d4b940593c61b5ab884006d078f34685ec2de5fc0224a4976515a9881",
+      "marker_density_sha256": "207844c2f9846f919475fda9e0a738bbd42260c147cc3840fa788986b0076f7c"
+    },
+    {
+      "frame": 145,
+      "time_s": 6.041666666666667,
+      "maximum_scan_height_above_connected_water_m": 0.14172106484649016,
+      "vertices_exposed": 5521,
+      "worst_vertex": 10641,
+      "worst_vertex_xyz": [
+        1.9178148565574793,
+        -0.17994301398225696,
+        -0.04095449440811366
+      ],
+      "water_z_at_worst_vertex": -0.18267555925460383,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "49dbaf7c5ef72df8ac22015cf791571490c6d336f1ce2a303b346d998d5b1628",
+      "marker_density_sha256": "760484f85663c92bd681dbbe5b3816d327f1a89341adfddddc054086ef34be91"
+    },
+    {
+      "frame": 146,
+      "time_s": 6.083333333333333,
+      "maximum_scan_height_above_connected_water_m": 0.1494179916376276,
+      "vertices_exposed": 4984,
+      "worst_vertex": 10163,
+      "worst_vertex_xyz": [
+        1.9357064353603155,
+        -0.1814170115929394,
+        -0.032743789958531055
+      ],
+      "water_z_at_worst_vertex": -0.18216178159615865,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "7f7103f4cf7d390e392aa1397c0f903c58aef5e82c93bb2a22414a08c9b61b4a",
+      "marker_density_sha256": "b777b69bc9a0363f0ec7f26480b90087ed009c3c2499b87e974619478e91e42f"
+    },
+    {
+      "frame": 147,
+      "time_s": 6.125,
+      "maximum_scan_height_above_connected_water_m": 0.13472839510333942,
+      "vertices_exposed": 4966,
+      "worst_vertex": 9810,
+      "worst_vertex_xyz": [
+        1.9373701056830772,
+        -0.17333672532032585,
+        -0.02623850394918495
+      ],
+      "water_z_at_worst_vertex": -0.16096689905252437,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "c6b588d184b6c936ad6ec6ad7c0662a21981206781f39f4f39a608564d52b525",
+      "marker_density_sha256": "27e744b3125166016b75bb946ac8ffcd509c54fcedf27c60bfe3b9782981b868"
+    },
+    {
+      "frame": 148,
+      "time_s": 6.166666666666667,
+      "maximum_scan_height_above_connected_water_m": 0.12917761258352395,
+      "vertices_exposed": 4444,
+      "worst_vertex": 8608,
+      "worst_vertex_xyz": [
+        1.9761751667008198,
+        -0.22151495758829504,
+        -0.013483214774265617
+      ],
+      "water_z_at_worst_vertex": -0.14266082735778957,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "7f0add9eac8643499461b9002abf341958b8c212a81d6b48f98a7523fe54c0b5",
+      "marker_density_sha256": "e53be2759a50235f54adf31405dcc8a09e5c21c49be3ba59f389174e4a79041c"
+    },
+    {
+      "frame": 149,
+      "time_s": 6.208333333333333,
+      "maximum_scan_height_above_connected_water_m": 0.12823397850317814,
+      "vertices_exposed": 4186,
+      "worst_vertex": 8393,
+      "worst_vertex_xyz": [
+        1.9794848259798739,
+        -0.20904484509564797,
+        -0.002307022802389841
+      ],
+      "water_z_at_worst_vertex": -0.13054100130556798,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "ba288de4bbc47825f3a9bd6b2d5cf925b95ffaf67b4743e87410f34a15e591ab",
+      "marker_density_sha256": "ea2a313882a4cc381d9bc86a4c0806751ce4392e99558c10d5b2483c47c7e747"
+    },
+    {
+      "frame": 150,
+      "time_s": 6.25,
+      "maximum_scan_height_above_connected_water_m": 0.12891138298894117,
+      "vertices_exposed": 3960,
+      "worst_vertex": 8176,
+      "worst_vertex_xyz": [
+        1.980166336943955,
+        -0.19316271829025816,
+        0.00999970181391513
+      ],
+      "water_z_at_worst_vertex": -0.11891168117502605,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "63c78734588773f146ee3565b46b53534bfb306e9b6b4f85d11f05a7fc99bcab",
+      "marker_density_sha256": "222d559601fee7228fd0a50775378b69d088f16775b2f21b7809029f2711fb98"
+    },
+    {
+      "frame": 151,
+      "time_s": 6.291666666666667,
+      "maximum_scan_height_above_connected_water_m": 0.12710886136406646,
+      "vertices_exposed": 3788,
+      "worst_vertex": 8290,
+      "worst_vertex_xyz": [
+        2.008334050458765,
+        -0.18218651111154416,
+        0.014623280481294326
+      ],
+      "water_z_at_worst_vertex": -0.11248558088277213,
+      "optical_density_above_worst_vertex": [
+        4.642005468903447e-05,
+        6.229202498612669e-05,
+        7.816399528322025e-05,
+        9.52318217825587e-05,
+        9.52318217825587e-05,
+        9.52318217825587e-05,
+        4.881176709352423e-05
+      ],
+      "raw_surface_sha256": "a10d1f5e3b474d86dd5f2fae828fcb634044d5f8c09f5afa92c5fa3dac038f4e",
+      "marker_density_sha256": "76477c7c564ef311cd95b91ebbdb36675c4e8752fd9e43c329ef8657d24914f1"
+    }
+  ],
+  "surface": "Raw optical reconstruction of the 3D marker field with solid-ghost extension, before optical hole cutting. Only triangles in its largest connected tank-surface component are used. Per-vertex vertical rays intersect all overlapping triangles; detached drops are excluded. Positive signed distance denotes exposure. Values within the 0.03 m reconstruction spacing are subgrid estimates.",
+  "density_probe_offsets_m": [
+    0.0,
+    0.005,
+    0.01,
+    0.02,
+    0.03,
+    0.045,
+    0.06
+  ],
+  "deepest_signed_exposure_m": 0.12710886136406646
+}

@@ -1,0 +1,3314 @@
+{
+  "frame_0000.png": {
+    "digest": "5106aaf556e92985c4fd144ba0ed46089099344632c3ddeec359d7bdb5b6ac3e",
+    "png_sha256": "0b8e905eb533a0b312ee01a917a1b5e0d9e11b68f0633355d3b7c6de19249ef6",
+    "frame": 0,
+    "water": "F0000.npz",
+    "water_sha256": "72a218818219847d313ca7ea8631800831540100cc0515aabca66cd92875b95c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0004.png": {
+    "digest": "dbd775db58a5981fb06cfc60736428cff7350bb14a18c30d64a4218121088912",
+    "png_sha256": "b7b1a02af279d0d3ab4c9f21fb41d2c2ebc57046696182e0595c43263c804c44",
+    "frame": 4,
+    "water": "F0004.npz",
+    "water_sha256": "72a218818219847d313ca7ea8631800831540100cc0515aabca66cd92875b95c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0008.png": {
+    "digest": "e869f1d375a513464f31bf6602d8f04526740c57b43d40675b03efe044ee98c3",
+    "png_sha256": "8d4cf61fdea7e6da772239d7ef495ff726c0b7bfee0aac290b971f6282ea5b98",
+    "frame": 8,
+    "water": "F0008.npz",
+    "water_sha256": "72a218818219847d313ca7ea8631800831540100cc0515aabca66cd92875b95c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0012.png": {
+    "digest": "75f29a3c36ec2c3ce821a2b0d299ca3390cf750e1bcf414f3de08938aabdb7f9",
+    "png_sha256": "ddee2087ed928c5485e68e2495d79b4429f039ddc9a2b87799af9621931347f2",
+    "frame": 12,
+    "water": "F0012.npz",
+    "water_sha256": "72a218818219847d313ca7ea8631800831540100cc0515aabca66cd92875b95c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0016.png": {
+    "digest": "ffbddf5c45f2d14b5c358ef7820c6b90638bd04f0cfde9688d7ce118f831c630",
+    "png_sha256": "3df8b93c8b1ee518cb29a89a7573364f588d29c25f574da1aaf5e787b4fa4328",
+    "frame": 16,
+    "water": "F0016.npz",
+    "water_sha256": "72a218818219847d313ca7ea8631800831540100cc0515aabca66cd92875b95c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0020.png": {
+    "digest": "4b5d3a25aa9550a610dc6ad8be41de181003d7dc53e0833a1442db685477c1bd",
+    "png_sha256": "39748cb02335c5cae0c38a7528defcc1749c83719ae39d7708aebbbb2d358f43",
+    "frame": 20,
+    "water": "F0020.npz",
+    "water_sha256": "09574625f8017dff7eee0bc1959edf60d0ab565e1f31d0d44fc3736e0d52136d",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0024.png": {
+    "digest": "5b9cc19e33fd359705acdd5d2f0d351d8c9ace06fffff6e0b79a77ee6a4a458b",
+    "png_sha256": "915d681827c2199827af9994754d9398549b7f94d6660de53e83b0ac80782c6c",
+    "frame": 24,
+    "water": "F0024.npz",
+    "water_sha256": "faebae13e0aa7151575f918b8679f6f613871b3843a3a1605e8912fb8b91aede",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0028.png": {
+    "digest": "99d47610edeb9ad3900c7ad2b4bdae0426f0c193d7cfa036a791b2669f6ccaa0",
+    "png_sha256": "40754d8e8c558c7d6b182cd99c1d9b42d74e5abc0bd4b484ede7826e33207b47",
+    "frame": 28,
+    "water": "F0028.npz",
+    "water_sha256": "e1156f38de01aa51e3ac0327d383071e33c8f6fb18fe6ade4c1d3fdad5a6de99",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0032.png": {
+    "digest": "f42a9360f0770e1db2e5ad4e124e14dfe2a4e717f62fdf047f9edc3ba051fb4a",
+    "png_sha256": "01ba219c233031b0d2eee76d3eca2d54d9fb2dac3ba84ac315134a871defe1cf",
+    "frame": 32,
+    "water": "F0032.npz",
+    "water_sha256": "1ae15729ad7810f95f404ac1854c1b5c7c544bd6153aa48acad65f48358cd20b",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0036.png": {
+    "digest": "7657e5378014374d0ee1ff3ee1c956c4e17b2c4842494dcd31ad774a8df039a7",
+    "png_sha256": "5e97950b7993b3ae4e9a030bf8fc41c1ae6ac0a6daabcb2aee474834b5fc0251",
+    "frame": 36,
+    "water": "F0036.npz",
+    "water_sha256": "5d7634dd5e3d739c020d16b6abeb0494b80f55c3112d0f2fe21e851f69144192",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0040.png": {
+    "digest": "3d5d86b1f32dbb75bede452fb18cfbb4b3222ce885740a59d0a08a01a3b3d59a",
+    "png_sha256": "01068610cd8e8fb558eaa04eb038dac7c44dc9998425da0e6f705f787b1a8ff3",
+    "frame": 40,
+    "water": "F0040.npz",
+    "water_sha256": "b69a25f8a0481ee539f7b50888ceb58ee210fa28351693c9a86c0b8d44adb053",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0044.png": {
+    "digest": "6d8d2ff75feb689b5ec787d030da6b99a264c03b8cf649ef95b9175aa901fdc2",
+    "png_sha256": "d93bad25d56e94519e5bd31a5346af9360d7bd8306c1df331a6b4f48a42d248f",
+    "frame": 44,
+    "water": "F0044.npz",
+    "water_sha256": "ac59684348558af88f562f6c216cf7ac8697db67b222d4365d13a95908591865",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0048.png": {
+    "digest": "bbc9bc4dc186f2956af1d62af214327dc96dafad0f93695983cd7531288587f7",
+    "png_sha256": "db0ead8e79614e0b945718b1abf7f3f8daae0052f2c7d760f56dc8a086cd3a02",
+    "frame": 48,
+    "water": "F0048.npz",
+    "water_sha256": "91e5d7750c267d34d22736636d405a6ee8db4dee696a4d956936a88b7b342085",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0052.png": {
+    "digest": "4c7a0b5f45958268043ce5bf9f35cb88d6268371274265f5eacb618158337f40",
+    "png_sha256": "5ec2cac8ffa1ba34e0317cebba5cbede71a2eae59e0b3e6261e931d78c0b54d8",
+    "frame": 52,
+    "water": "F0052.npz",
+    "water_sha256": "1aabfb42892349042805ce0523337cf49d8b5f9f479cce912aba3c9c0297e130",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0056.png": {
+    "digest": "9a26011be44c427e4e85d9bf16c79e74e953f9b0b64436045217806d189c9eb9",
+    "png_sha256": "820d726659b03264e4eeb2c317e06dd967e78ef0888c196249e15eeca29583d7",
+    "frame": 56,
+    "water": "F0056.npz",
+    "water_sha256": "ae5dce4e022d604b0605f1228828af05c9ef413dcff3643e37dedebf867ac05e",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0060.png": {
+    "digest": "9d12330698cf89943fc1011b509243126c951ab821f6296d83056876c5d20701",
+    "png_sha256": "af2bd055811b2c91490e0534f1b5fe9169f780a3266491432f83be61f7912751",
+    "frame": 60,
+    "water": "F0060.npz",
+    "water_sha256": "b78c0e5817848b818ee449d4ab52540c7446acd4b78a5fb1824638e25c9c6a40",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0064.png": {
+    "digest": "882f9dc9770deec33e384af4c6c973c6a8e0d6f4bb972c1c29cf5c9866edb535",
+    "png_sha256": "c530bed4420f95b14840477a591c5e714017eaf5c0e93f92455997e5b94d3061",
+    "frame": 64,
+    "water": "F0064.npz",
+    "water_sha256": "4073bb86271a50b245a292760bc3ae0084dbd00955440469756e12490e2778fe",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0068.png": {
+    "digest": "35b42e5d398264117f57e79abdfbc3e2488d99a67ffaff778c2605f21f4dc44c",
+    "png_sha256": "fa20a6f60ee072a746b7012bce3750b884f9e091f3d039b5c519b50491c9e9ba",
+    "frame": 68,
+    "water": "F0068.npz",
+    "water_sha256": "ed71e4c3b65cc958364bdcf864739245dee20c1eef1605f804c57f286d321207",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0072.png": {
+    "digest": "21479460ae372ea706f4784319ce5ee90e2ed9976f3fdad8592bc741963fa7d1",
+    "png_sha256": "9cbe45ac1246e4470c34162c4e0752c13eaeef5d1ed0bc23cd509a053e96dd19",
+    "frame": 72,
+    "water": "F0072.npz",
+    "water_sha256": "500e6acb8d73b74d0240cb843053e3135247818b86629f6fe42fc544f32225f3",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0076.png": {
+    "digest": "786483b9d94e766eb3c46ac3318ca35322b726c4138986c487d066a851c2a3da",
+    "png_sha256": "2aeb7574811319089d6854a8654364915eafb7133c282aae33770b11a5dc52cf",
+    "frame": 76,
+    "water": "F0076.npz",
+    "water_sha256": "97c884913a82746b737ef88c0cde0b518bc38b214d6ac579dabbe7e737777feb",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0080.png": {
+    "digest": "4022e58d04c1a252ca1c8c7d606984dbea06ce5d584a8c26d75f498985e70b25",
+    "png_sha256": "2c3f9b7ed4d17981754fbf0ecd76b374108d9deb3a7c5138805cf8d892a293c7",
+    "frame": 80,
+    "water": "F0080.npz",
+    "water_sha256": "4b0667f4a299ed238e641198fd1fbdec48b1e72dd19cba2b96f89e80759f0027",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0084.png": {
+    "digest": "d87dd989a3593dfd18c91d1b16d9aec2099af48c86ed94a68fc9d7e768704d13",
+    "png_sha256": "434b7f6889fd6d35dfe788e6d4f32bc8a08be52624d0c41b12098a100b3ee164",
+    "frame": 84,
+    "water": "F0084.npz",
+    "water_sha256": "2e3f90c510424a360a1dd7790b473d5d2ec8f2362afaa3dfd6bb23c0e994c520",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0088.png": {
+    "digest": "e3c1d3d9a17f5e323dbf5dd80e66c5aff2b955535b517a544b80e59c78bf07a5",
+    "png_sha256": "14696ba4deb4796830c76729397733679d75034cd26828ea614dfa2039b544f6",
+    "frame": 88,
+    "water": "F0088.npz",
+    "water_sha256": "801ad7c43c17bdf7f7bce44d1fb60ecdf7ee4d284f4c00edef79fe39557b70de",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0092.png": {
+    "digest": "6ba4ad549c23ee8b92b9d08bdd51b67c22b991628e3c2777fdf57c4ab6ca039d",
+    "png_sha256": "c0b0b40035cce21df0e019be10021395421298b3f11448646baf63488123ef9f",
+    "frame": 92,
+    "water": "F0092.npz",
+    "water_sha256": "27c29a1430e6f4ba7f4697fc2fa58187f7712c208c67bef2f134b5132fd98e88",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0096.png": {
+    "digest": "08f70edabdfe12272c1adab7cee986cae0cdaf6874bcbb89dda8bebe82f04bd5",
+    "png_sha256": "2662102b12bc8b5881b0c52d7ee5d430fba9a5f9025a5789acf31726d73e67e9",
+    "frame": 96,
+    "water": "F0096.npz",
+    "water_sha256": "fc1dc909b95dc4490fda5c7a6a3923fe39b6615b404c3d7cb57a0f227384e807",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0100.png": {
+    "digest": "4c322c7ff80067e168691b5610eb18dcf4296f5507594cd8b0b0e5201bdfbb19",
+    "png_sha256": "2a61bcede909a6fa31aee3fa2dfef6a392e63e896e73fc539b8c12c7e2c63c1f",
+    "frame": 100,
+    "water": "F0100.npz",
+    "water_sha256": "23897cd0b2dd4274af25c0b7e9c76e18b130306162856fe121053b6797944bed",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0104.png": {
+    "digest": "bb4aa28823b8790c021203d2e74ea86902047ba36886ed75c516c9277afa748e",
+    "png_sha256": "98cb2298770ac234c1d49cc6f61d61efbe2d869805b920b8693531d3d7f4647c",
+    "frame": 104,
+    "water": "F0104.npz",
+    "water_sha256": "4fd52a833a66097509a6a9987cd5d866a457b32af5b58c853b54595ea14c3be9",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0108.png": {
+    "digest": "c5d73bde261b70c8fc5343bd730ba899da2caed223146d421ea45db878cb269f",
+    "png_sha256": "e8cba324a161af43c63e1f678dd25e45f22f7fb8e70f55dafa5403bd4554564f",
+    "frame": 108,
+    "water": "F0108.npz",
+    "water_sha256": "db1e3ea9e69fbf030ef8ad574358e9616e5335922644628ea5a4b801f3e6cddb",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0112.png": {
+    "digest": "4d3ee766c1af201fb00c46be485e71b907713d32ba1d880bb0e80bf9cc0451e4",
+    "png_sha256": "96a22dee947ef8d148ad62937780c8c8ee8b9e5eede95fd1638c4374fe41cd6a",
+    "frame": 112,
+    "water": "F0112.npz",
+    "water_sha256": "f0b675725046854dd6917aab04c4fc238c736a1460a0f67029ffd436a58101de",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0116.png": {
+    "digest": "1c7043db0a6b78cba3112ce7b9c2ee51c48bfa628d027a2f3f84a3043a7211c4",
+    "png_sha256": "db9937eb4539c9d1ce6bb5f4404530cd84a36a6c043d24bbde20a16f97913e97",
+    "frame": 116,
+    "water": "F0116.npz",
+    "water_sha256": "2d3e4e0baec77f29249de8f7f4f96e6b6eb806f5b2a458f0538fa5939534ba3a",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0120.png": {
+    "digest": "e89a88cc9c5c7667beb8cb591f0b987580cf70dbe352fd6aba261f63504e4b90",
+    "png_sha256": "d149e1f028e270d68f5df3fad3244bae9527f0a990d2bb00165d39f1919cc998",
+    "frame": 120,
+    "water": "F0120.npz",
+    "water_sha256": "eba8d4b52c44d67cabe703ba719c537f8a20c6d54a83e57f28378f1c67a5002e",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0124.png": {
+    "digest": "17dea2f96ca7f96bfe40b357c818ae0d5855da74cf315998fb0c51d1507f93b2",
+    "png_sha256": "95d2165734e593fe1e0718cd1b63cde04912427551daf6bd97b9dcf8b2418df7",
+    "frame": 124,
+    "water": "F0124.npz",
+    "water_sha256": "cb7ca5fbe3a149a90996d5ced2ea6e7d744c8a155c55e15d646aed354181ee88",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0128.png": {
+    "digest": "c8123a47413125115a46db2008a376c506b8460f6696c7fbdb6639f447843d9c",
+    "png_sha256": "1c7b7ec3aaf9da0100320830f47ff0cf1e10a87c85f6e245236a6c66e88287a5",
+    "frame": 128,
+    "water": "F0128.npz",
+    "water_sha256": "a8e862417379a5d6846eea3b7044461e1b7707ccf6c1989fa1cbe57175f7c711",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0132.png": {
+    "digest": "bf28f6a2112a3d7ad858b7bde5809c92495ea6e29cf937758a690611433d104f",
+    "png_sha256": "e00f32176e9957d3a829cac0e32adf75ee9425c050ad77f23735dffbbff1683e",
+    "frame": 132,
+    "water": "F0132.npz",
+    "water_sha256": "ec5514b29da28c26e9197e85b9073e2229d0a0b111264750f542e5961602f670",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0136.png": {
+    "digest": "abce63cfef099c7442693c622c54d8eeda0a600784483c494d4bca12c6f90902",
+    "png_sha256": "98cdd33a0a9d7ad90802a8597cba8b548f6dbd0047c63b9764df5cc53377ee5f",
+    "frame": 136,
+    "water": "F0136.npz",
+    "water_sha256": "5794b8784fffbdf5fa000fc3108f2ed2132f775a00fc89b6797950217133af2a",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0140.png": {
+    "digest": "5e5120010df12308157fd2db8e903c30adf1b31baebcad2ad684e316eac37ec6",
+    "png_sha256": "81b93a841e633a1a9a4be8f04e988dcaa282d8033f6405ba9a8e8462d3663768",
+    "frame": 140,
+    "water": "F0140.npz",
+    "water_sha256": "4132cbd418b009194f9f359156e3b50302c71efd1e4981b118f69731bc99a3ca",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0001.png": {
+    "digest": "cf1eb4ebfac0122d33ad3107077fe358ef6c73fefd53b2dd73995e1f69fddd1e",
+    "png_sha256": "b180cafee8369b3e28393f5490d786e0db94405cf1ac445656564b40ff001a7e",
+    "frame": 1,
+    "water": "F0001.npz",
+    "water_sha256": "72a218818219847d313ca7ea8631800831540100cc0515aabca66cd92875b95c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0005.png": {
+    "digest": "3fe44dce9657b594fb9a6b6fa96eb6f3978a8b7f7727e9c4cfa075ac1371063c",
+    "png_sha256": "37360910dcaa8314bb014cab9e6b4de0554b2958f79a9e1f94fa049f4f31e3bd",
+    "frame": 5,
+    "water": "F0005.npz",
+    "water_sha256": "72a218818219847d313ca7ea8631800831540100cc0515aabca66cd92875b95c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0009.png": {
+    "digest": "4ae3d673d5ff29c8042d55d2d88a26734452669c9b7408a7d45c1dfc34441d40",
+    "png_sha256": "bdae5f5140ff45dfaef85c9d9407e534a082b031d4b1ea05d88c484e3734ff87",
+    "frame": 9,
+    "water": "F0009.npz",
+    "water_sha256": "72a218818219847d313ca7ea8631800831540100cc0515aabca66cd92875b95c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0013.png": {
+    "digest": "b9a6fdbfe53773008dde5344648a77143466257200b4b3b59061bc36e2c43c81",
+    "png_sha256": "0ee2d498b758bdeb2521a16942d2568c3eb0040fbcd3535761aed71db088f61e",
+    "frame": 13,
+    "water": "F0013.npz",
+    "water_sha256": "72a218818219847d313ca7ea8631800831540100cc0515aabca66cd92875b95c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0017.png": {
+    "digest": "d6defa0bfbe1d6ca1d3e8d5af9941366f78dba47b74ec9e063a303667e720921",
+    "png_sha256": "8224d35407df8facb725bc73a21e970d5431fa8f103f290e712b4417c61b91d1",
+    "frame": 17,
+    "water": "F0017.npz",
+    "water_sha256": "72a218818219847d313ca7ea8631800831540100cc0515aabca66cd92875b95c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0021.png": {
+    "digest": "2bd639e93b7d81138bbc99ff5fc1b12ee018bbc785c02d4faa560dbf3aab5824",
+    "png_sha256": "2e9fde0ac6569cc7ae01f7f9430422ad9f27c1fdadcb8edcb712095cef8f54d6",
+    "frame": 21,
+    "water": "F0021.npz",
+    "water_sha256": "503a53e2df429f988dde359ad7820064935d4b79a1f74c302871cfe66a8ae478",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0025.png": {
+    "digest": "34106bde2ca4845975dbb99a2308e15697777d65ebcd313c2d077b2797652d0f",
+    "png_sha256": "e4f5de76770d5b649eb07ebb9dffc2e1de65c11d093c8f02cd22c704cdb55965",
+    "frame": 25,
+    "water": "F0025.npz",
+    "water_sha256": "d28e58353a170e84abd2246530505775a1fd2b3f3f83554a2379a7961280aa55",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0029.png": {
+    "digest": "2b1fabe828361e4f34998855a6578704bf128060a41dd84b798c80fc705d82e9",
+    "png_sha256": "3e60396946f9f50d68d96616ba0f290ea7307d8927bfdf15f7038fca06bbad35",
+    "frame": 29,
+    "water": "F0029.npz",
+    "water_sha256": "9ed934d44204a55d1160dec32ff59056e19e9617dcd49348851655507aabfba3",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0033.png": {
+    "digest": "6e5668e9bf50bd69cbe32b02278ae15a31e19899cd0e2e54d5ed92041a0e3064",
+    "png_sha256": "690048d36f97905fa84c42124d5bcf4951c804d39f884da3ccfe32ba5e77442d",
+    "frame": 33,
+    "water": "F0033.npz",
+    "water_sha256": "fd6bd169cb0ddcd8ca795a08429da014cbad39db93a7324120ecd9cc2ad62b6c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0037.png": {
+    "digest": "6a3c39aeb1ba2fdcd85c04801a38f41210f4267b9bf76bf481a8d9776f125acd",
+    "png_sha256": "bc6029da7f8a844f9527976cb8f1bfbc476f0cac98adbb79a39b990298b0b3ec",
+    "frame": 37,
+    "water": "F0037.npz",
+    "water_sha256": "5c14ef0a53d904ee8a1cff0613cb31ea36ef0033905ae5c72404d6680fa562de",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0041.png": {
+    "digest": "7427b4838dacd9d10da2f76393e9f981d10ff7c4e8ffce454d81e9b626e8349d",
+    "png_sha256": "37f8ede6bf85d38f093c633b3b5d88717e56341901f22aedb861bb4150a85a9d",
+    "frame": 41,
+    "water": "F0041.npz",
+    "water_sha256": "c54c4cf8d3a9f57b5853b4c935bbe01faca7878d56eb743795b432fee4aa5862",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0045.png": {
+    "digest": "6f774414eb284e4beb0d96dda8bea7f6e345f318dbefbf157638830fc5f0b99e",
+    "png_sha256": "979f1137e644138f87999ab35361b7aa5ac02e84605b836aea23593da83bedf0",
+    "frame": 45,
+    "water": "F0045.npz",
+    "water_sha256": "477554a3cc1a906a16a2aec4abd4ca763ec7656bfcbdd9bec66887cdb28f3528",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0049.png": {
+    "digest": "e5540daa0856676ac68e0f38a97678fcf86c55c4a4a31ed322717f4d4499ed43",
+    "png_sha256": "e60abb0ecfbf0208f60e12e3f9d324bb4825a984b4930855bb50adde4bc60994",
+    "frame": 49,
+    "water": "F0049.npz",
+    "water_sha256": "ce35168f2dbb061fae0eeabc0499ba2e337f093044387a53aafcb6616435c172",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0053.png": {
+    "digest": "f038110d6d1afd322bca8b1735632751a8d78ffa58b52d35a09786a464951d0d",
+    "png_sha256": "b4a3e2eac37c73afbd191233a694799cc135bdeefd1a07d72390a9722130aee3",
+    "frame": 53,
+    "water": "F0053.npz",
+    "water_sha256": "fe6cfc0b2a08268b3621f55949eb2e091722eccc556fda65f6b6d1b6a3ba4047",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0057.png": {
+    "digest": "892a2f37d2191d717035127ce63c97fe5ec7c8e9bfede265a2ff5d03cd72f689",
+    "png_sha256": "e0a347d066c6a343cc589ec90178d89bbb32bec62da7b8bba950214893d5ea26",
+    "frame": 57,
+    "water": "F0057.npz",
+    "water_sha256": "6534f037ae7cf004992f09ec21cc01d5501c8986c0a58a13a2b4d2ee97200579",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0061.png": {
+    "digest": "cd51bd745873e28e7d0ba0280a3e889676820f4b6c9b406a5ce08017c93604b1",
+    "png_sha256": "2147ea2e82e4075909c4c32fed949288a2937519c4d5f0181265de9b916543d4",
+    "frame": 61,
+    "water": "F0061.npz",
+    "water_sha256": "d7a590c6934fcc0d1691c6b4c447485d38b03fd35388ecba3fb4c6ac6f71b780",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0065.png": {
+    "digest": "cc3456baf6155a567707185eb6673de76265487e29c190f69f8cc543f59cb4c4",
+    "png_sha256": "2f5ef94bb50d52447f785ebe54b0fafddffe8fdb277ca368d0c576c39d651639",
+    "frame": 65,
+    "water": "F0065.npz",
+    "water_sha256": "7034be7b2c9076608d833935d0cd47e7d951f8a46a285450fe3161c141527e23",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0069.png": {
+    "digest": "3045149a7f6180b888c9f4a1cda89d05b1aa41942a3d5df684aea9c67b9429c6",
+    "png_sha256": "dcb8119b7d110c74111cc148be4926799fb1f1891f1655ea2899883208040b4d",
+    "frame": 69,
+    "water": "F0069.npz",
+    "water_sha256": "8fb74d41ab03dda1fc825777481d5f99e3b6a655604bf22a375315b336eeeaf2",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0073.png": {
+    "digest": "d45ed3b4ca5a0716f3e6ea3df860738689b7f6f4a226d2fd8bfc86707599eae1",
+    "png_sha256": "16030afb47539059ed3f6f5c206caaf06041bdca187535162284d6020bfca2d5",
+    "frame": 73,
+    "water": "F0073.npz",
+    "water_sha256": "52dde70b68b806cc51af3a621f1ab7b3dc1136be5a9ba4e912ee4f97782e2c66",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0077.png": {
+    "digest": "8a8d6e488cd0f4bf05dad3738de82e5744b45029c2d6e4d03be427453eb0f610",
+    "png_sha256": "330c4c474432e98ea5662c34901180ce2e4867d11e8965ff132c47e8bca5c7eb",
+    "frame": 77,
+    "water": "F0077.npz",
+    "water_sha256": "93bcd8ff0308f0003d25ce945c58cbdfcf577a8746daf8d92066a45f145f26a4",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0081.png": {
+    "digest": "a79ce6459c53a4e4e30d7413f7cdbeb075204171077c51c1fef9d66ba7341fc4",
+    "png_sha256": "03d5611bb04d5db40b04dc9e18f5e9eb3bb2b1f3f044551399dfdaa05e1edb98",
+    "frame": 81,
+    "water": "F0081.npz",
+    "water_sha256": "6582de2741d5feca09c55ccfc9b5add860a2bf3a00a83e10c862f95009998874",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0085.png": {
+    "digest": "98ee8ff0eb1f1cbaf8fa19776278207bc28fa45b559890f3a3f947f4d1b300da",
+    "png_sha256": "10271b383f052df1c46bb86413fc6ff6fab42961f559d5fb56a767ebeee972d5",
+    "frame": 85,
+    "water": "F0085.npz",
+    "water_sha256": "618cf5d8843bada01b1c6f7af8c3b49d98d0e63419b329d75c1e02e2e8883cd1",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0089.png": {
+    "digest": "e85535351570b3ae967fada70bb16c7427d17e709fd5e3f88999d1d1865685a7",
+    "png_sha256": "b33a9b704fdfe96da3fed951b8a3944622d87e65737337489f32f372e8818225",
+    "frame": 89,
+    "water": "F0089.npz",
+    "water_sha256": "abd028fe8ac42671beaeae55333ad2de24288203e5ffb63b4d1ec8bef2c4bafe",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0093.png": {
+    "digest": "55648c88d7976bbd25ebd3b841d07778dea29aab0123987e301d51aabbe2b111",
+    "png_sha256": "5cfe8fe73b175885acc669c6f645037130681a2dc64e1d81553a95d3f824a9e6",
+    "frame": 93,
+    "water": "F0093.npz",
+    "water_sha256": "1a95c751e72cc91f9e2dc0a12968d84850976d67f954e7393e5db5beceaea041",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0097.png": {
+    "digest": "49e11e4ed2a9722fb94fbea44875f817558e0d0fbdc0fb7d9e5657b018a8a80a",
+    "png_sha256": "06a5ced0dbf97a192e043f92ee2829853e3b842c725b78c1421e9893225fc05f",
+    "frame": 97,
+    "water": "F0097.npz",
+    "water_sha256": "f206af61a73ea60f024d59a956a40e3207f960e5d0845f731b519d83bb4c5d4e",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0101.png": {
+    "digest": "893aac2c0b6e596c9d167b82007b519f456d695ef843975d183c9753861fd570",
+    "png_sha256": "fda86f55b3df044a5da96393ab883b5c4302bdf1f7320c0d3f232cea743ff962",
+    "frame": 101,
+    "water": "F0101.npz",
+    "water_sha256": "e89a4481fddf6282509b1432812706cc4a2af328389e3e7b04f5dc19f2ca51ff",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0105.png": {
+    "digest": "21d0840adf8e9eb347bf9e1bc9a2bd980d4d572f8ac093a5a25b2a083e27d542",
+    "png_sha256": "d7ad4440e4b6431769e01d893d667c37be4e909c341f4840033647c8bad6e419",
+    "frame": 105,
+    "water": "F0105.npz",
+    "water_sha256": "99bb5fcab0fb9ffa757b4280dbb228ee9e3388b16c170892cafbd93bd31373eb",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0109.png": {
+    "digest": "0e4346b680a24d99d1f7033ec073cb769c187a7b8501987e334b99fb58005348",
+    "png_sha256": "0c157f6de1bc8679d41e80d18d667b11e24d1d8720082f292857a90c10e4487d",
+    "frame": 109,
+    "water": "F0109.npz",
+    "water_sha256": "a18d90bcf034fe746f17e76e400626425a9e34107c972857d4d1169a50a6934d",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0113.png": {
+    "digest": "fe8481580a26dec8ca7fe5162834d8712bd175a20bea57af44f35991234bf5bc",
+    "png_sha256": "21d0572982e5cc9bc9992df032757de8c601d3050688b3fb25aa4fe701450272",
+    "frame": 113,
+    "water": "F0113.npz",
+    "water_sha256": "6b12284e66b4a42cb93b1db8faff9c57c52fdc40522e84624ee17a3f5147fa47",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0117.png": {
+    "digest": "390623951baeb690284443631037f4d33561cb228a1d3a9ae517b3e43fe5b19a",
+    "png_sha256": "875637d5b2fdd387779036f4cb3cb08f9fe4d0e7ba897d9802b16be1c7267bfa",
+    "frame": 117,
+    "water": "F0117.npz",
+    "water_sha256": "84084625c0393369c4d7c09ffb8074ab6c9001a7949596fbe692aa51807944dc",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0121.png": {
+    "digest": "e9655002258bcb022226ae68ec1519a6eaf07e2199edac696e7d17357ca3d807",
+    "png_sha256": "cdf1d6cfce4babdcad383475fdbd23c4ec93efabba5bf5b455046b9d73ce5107",
+    "frame": 121,
+    "water": "F0121.npz",
+    "water_sha256": "a4cc2a4d920210436c92975875a7f527b055ead9fc7e3dbe84b5689c1d942da3",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0125.png": {
+    "digest": "479deaaa13344a68c576c38f6165c3505162271e9d82183547c1ec8719b31cc4",
+    "png_sha256": "ab02fb4ea7f26b53c4300e758636de41140e7871cbb6cb877c8888238f63581a",
+    "frame": 125,
+    "water": "F0125.npz",
+    "water_sha256": "a6b50b9b9aa356a0112f41aa9633dedbb5120a04b8794969512446df331f7d14",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0129.png": {
+    "digest": "f1ac29d9b2f93800b5c842900d6a12982e2a49da0e70c39450f26a51b246a34f",
+    "png_sha256": "b79259f5c95f7a01e79aa45edfb737b2f9fb86268cc47f0dcf7e6d242bd236da",
+    "frame": 129,
+    "water": "F0129.npz",
+    "water_sha256": "d509d6be68abb89074ed76efdfe5b3cd95ec37234b8713ebfe29aad627fd6910",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0133.png": {
+    "digest": "1ad17cf9a8631730ca1a99b5e97ac726e5c23b5b20ce75827e5a94c7a944b8de",
+    "png_sha256": "6c1cc0f3ac12c8bac8036356b02ee63035e97265d9c5d744e31f555ce2613e1c",
+    "frame": 133,
+    "water": "F0133.npz",
+    "water_sha256": "bd7dc6e3d79486444d7a241616dda6827a7c6a49d12a342648df109f941dab92",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0137.png": {
+    "digest": "504ea9009e85ab9cfb9ab208ea65d8810f7b68785715c029df1b929359da2e4b",
+    "png_sha256": "ded64b89649ee64a8d4a3a062680754a6da0bd01f571b0b673b033b1ff184a2b",
+    "frame": 137,
+    "water": "F0137.npz",
+    "water_sha256": "410c70d45af384a48157bb448ce689d297817c00534bdf53945899dfdd2c0799",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0141.png": {
+    "digest": "341792fccca88d8d797becbbe2b6711b8337bfa4db896ff003bc27fb3efd422b",
+    "png_sha256": "8d6fc735be8871332e4ae7e9793b79845aae126ef0c5368ae360dd596e85fe54",
+    "frame": 141,
+    "water": "F0141.npz",
+    "water_sha256": "ebefc97435028d0e511cb2695f065cf9ccc42928d30ade76e4bc0a050a986ea3",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0002.png": {
+    "digest": "46b091b8575f1eca14a510d1a69247b6cc72bb823a0530cb53d24a72dd71f94a",
+    "png_sha256": "eb67467c32859209df3a66afe3d24b7dd20d6e9466c142b3923fc64ef0471890",
+    "frame": 2,
+    "water": "F0002.npz",
+    "water_sha256": "72a218818219847d313ca7ea8631800831540100cc0515aabca66cd92875b95c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0006.png": {
+    "digest": "140cbd79de94e9e3b664d25925a6e3f6b83f2197b6be077497806edf11f4925c",
+    "png_sha256": "d78a26206bfdea93e40b4599c4fe90f1dfe8548f3acfb153e30ddeb8d3595466",
+    "frame": 6,
+    "water": "F0006.npz",
+    "water_sha256": "72a218818219847d313ca7ea8631800831540100cc0515aabca66cd92875b95c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0010.png": {
+    "digest": "f2f713cb8934b02ae4f2d40a7f0388d2e67bca2a41011319ad1cb308ad465cda",
+    "png_sha256": "2a4d61e27d621e0ebf9ceec7b10a6370a7a502e0142b7fbcf99f14e8e1a3737e",
+    "frame": 10,
+    "water": "F0010.npz",
+    "water_sha256": "72a218818219847d313ca7ea8631800831540100cc0515aabca66cd92875b95c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0014.png": {
+    "digest": "71362265d4e4e2e2169db5f6d5f284b3c35f55c42ef183e40133a72bc24e362b",
+    "png_sha256": "dda911624b6ab52111a4d93171d35055833ab82ee13b94de4ba6356661c3df85",
+    "frame": 14,
+    "water": "F0014.npz",
+    "water_sha256": "72a218818219847d313ca7ea8631800831540100cc0515aabca66cd92875b95c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0018.png": {
+    "digest": "4468328102cbe9a66db9a8604779d77174dbca90a6c97119963d93272dffaab4",
+    "png_sha256": "022808aa8b56e9765d79a382f785b1b357f36538fb1b2803355845797c662666",
+    "frame": 18,
+    "water": "F0018.npz",
+    "water_sha256": "72a218818219847d313ca7ea8631800831540100cc0515aabca66cd92875b95c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0022.png": {
+    "digest": "e127502c433e3251e0fa431f9babc1384252e446a67915f7b9a24270c55134af",
+    "png_sha256": "dde2fe7ff7c80b0d761c2f6b26c5b7476b5d4cdb03ca464a9510ad4f66c989d5",
+    "frame": 22,
+    "water": "F0022.npz",
+    "water_sha256": "5858ec4cfe1a754363ae03b2824284142e992e3ada68ba499fb5c15fc5901ee7",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0026.png": {
+    "digest": "0a6a5695da61685e80186c0044848ce8787290c4d99ad10f3d13dcac36d846ab",
+    "png_sha256": "8ad526ecacd54f28d3d0de5f498f2bec7f55d874aaccef0ad241a88639e44e3c",
+    "frame": 26,
+    "water": "F0026.npz",
+    "water_sha256": "8172422f3f5be9e45fc5da123911e6fc804890f7a2a5d4ef15e51717f881e873",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0030.png": {
+    "digest": "2515e979e9a9f7f3f1678b5a15d378ede823f795abd4978230d732298c52a1ad",
+    "png_sha256": "2a493b8cb446cb8a2688fa9737e436fe30dd90b67630f6535456a308743c215c",
+    "frame": 30,
+    "water": "F0030.npz",
+    "water_sha256": "d4e23c996a074f254ca7b48c8fc1288aad696e1caf99b2da27cba3c6c5a3de34",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0034.png": {
+    "digest": "85fd22737de130986ebc9f592287dd3c47cc76bde6abdcf16436627780b8876c",
+    "png_sha256": "a71807d5db76f0fbf23adc9bf31eb3baa013a9c9fe9b40d5f48bf79bb1258d5e",
+    "frame": 34,
+    "water": "F0034.npz",
+    "water_sha256": "00c8c6d29bc2469e66836275b37ae55121ebb73cf88de585a7b08fc48e985a07",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0038.png": {
+    "digest": "8e56417e0fc80234d02ec14c9c4e314c15df6d22eac626522c14e3dd039755e7",
+    "png_sha256": "25321560048815065b6953df7413a9a87838b2e56009a3da7476c5e4858ef947",
+    "frame": 38,
+    "water": "F0038.npz",
+    "water_sha256": "5c588ca35d668e9e7b8f31cd59001f9ce1c7a4e6c3da799262e72c32f97aef5d",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0042.png": {
+    "digest": "df3a2adcc6f1334826f6323757738fe102205b004f8509e3c45f5d5c906f4e1c",
+    "png_sha256": "fc95ba6b927d34387f584deadd654613eb3aa7770fb5bee4c8e8fb8105b16424",
+    "frame": 42,
+    "water": "F0042.npz",
+    "water_sha256": "fae5c65fcc462f3387c12b950fb44ef84a42d8d978d76f1fabc13c44c33c73ae",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0046.png": {
+    "digest": "3ef1fe898c97fbf4d9ab4fc6d421979a24d88ef3513e69a291c4014061c60f89",
+    "png_sha256": "df7ae337427511b66384e91abcb3246f1d521e753f7d3ceb4bc1794fc7d245f5",
+    "frame": 46,
+    "water": "F0046.npz",
+    "water_sha256": "7e0ce48e3c51962b2cd0f6a748470962efa751abe009b7920123d59b82dbf9cc",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0050.png": {
+    "digest": "018b10e5c5525a98574ee6dc0c77f9d7136df28adffcf7cb9512bc3fa7d69595",
+    "png_sha256": "4d0654a265aaffa03fbfa32e288d3ac9fdecc3578297938d98ba98c2c5b2980e",
+    "frame": 50,
+    "water": "F0050.npz",
+    "water_sha256": "71fd2405aa71484cd58ef6addaf52520c1adfe0d30676697161904b81ee9a223",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0054.png": {
+    "digest": "60a6f3b931320db60ac7726d1ee9a0e02b3f517a7115d44cabeba5d26a373a04",
+    "png_sha256": "6bf1ecc4421057bf1b4abad08033093fef65cc04abdc25b388b702ea9cd17db2",
+    "frame": 54,
+    "water": "F0054.npz",
+    "water_sha256": "6210c85b4428c8b24487ec1e0bc05bf23eb0e9c7a4a1750b642954210ed3ed9c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0058.png": {
+    "digest": "76c3bf4d068efb4d30e0e31f53f4d2ef12fa027f740c9091a6713b61fa4b219b",
+    "png_sha256": "a0ab452836c6b452a6f527db0894bdc5651a537f5bfdddd867168cf33509c9fe",
+    "frame": 58,
+    "water": "F0058.npz",
+    "water_sha256": "ec8d049fd3d3e2272b01bafc119dda0bf14ac8bcc13b7b7f8d643c79a28b1f53",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0062.png": {
+    "digest": "14a415d8f7a64db0a6b7837fd2308b7e31834dc53e8471c95e955e7e35976abb",
+    "png_sha256": "0d5b7d4ffc27d5ab1c22059462b5c78f6e762b1e1d78e54560340eeb9f70aff6",
+    "frame": 62,
+    "water": "F0062.npz",
+    "water_sha256": "0ee904bffb12eccf10b904d9fcde9483f981f3eb1b7664aa4908d620c377971b",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0066.png": {
+    "digest": "16a272770d828e03979e1d99e0e16aad91c857eb3c6f07bbcdf4ae9721bd79a4",
+    "png_sha256": "03d2842fa59ece6850fbababdefb92590881d05c860ccaacf950d1ff3a8f8a69",
+    "frame": 66,
+    "water": "F0066.npz",
+    "water_sha256": "995a35c14060432bbeb11dc6324ec5c93662d5b1919574fc4eb8764b520ac68e",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0070.png": {
+    "digest": "a7cbb44002fe9191fcbb8c3e24d597641f896f8e8263d23c37dda1c6c8a8b217",
+    "png_sha256": "e31ec57bb781f5026df8b5886d766fd7e78d684a649c9deaf17c8c7fd9e1617a",
+    "frame": 70,
+    "water": "F0070.npz",
+    "water_sha256": "97f14ec2cf2bd8a333a6e146fc9dff5b23f166782c5d76bd918edd5c35e929cd",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0074.png": {
+    "digest": "41cc0068b6ff35aa51012e8eaf2c20e2c8a3ab1a62c18323c853df9619068e56",
+    "png_sha256": "19c2460cecae9c804c02eff4e2a1a4128d2acffc8aecd2232660d77258d4e125",
+    "frame": 74,
+    "water": "F0074.npz",
+    "water_sha256": "703b11a3c853a1921e7fdd7af1b79f7640d84e2bc8d7516028589ed66ba80416",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0078.png": {
+    "digest": "c9a3cf0a88b08c75bf214c130af4d17533b1321585299c69c76cf2f0a3917389",
+    "png_sha256": "8b70a028467b5d8e063d5261c7df44d384b0fdc93db13f7513008a01bc75a080",
+    "frame": 78,
+    "water": "F0078.npz",
+    "water_sha256": "5bba748028fcf957dd28cb16d70a74732687f89e5d98d5c4196e7cb796a9729a",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0082.png": {
+    "digest": "e7ca19cc52f069488339f2e1d7fe643aef339d9d38be7f9beacfe48a2d66efa3",
+    "png_sha256": "f76f6c1b009f2d8e95ac916949c7ca45d384f11443abc674ddd4c4af2523eb3d",
+    "frame": 82,
+    "water": "F0082.npz",
+    "water_sha256": "af3988959be29cde55537d6946821df857c289b0a1b41d62dd999f2b574eace3",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0086.png": {
+    "digest": "1906eaa44817b5f331b5d6fd020353201cbae7bbf02bdbd7c4fb4d2ba36431e8",
+    "png_sha256": "2feb055388dbf4625dd96fc7a1f1bccd819b17c97c6b7afb544c5306d6efea8c",
+    "frame": 86,
+    "water": "F0086.npz",
+    "water_sha256": "2f5dfb9f14f1726f565b03fe4fe7538ef07302e86530662a67abe0396cc386b9",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0090.png": {
+    "digest": "7ecb4cf8d62d1d3e07930ae0b9d5bfc48d5fb09989a904baec0a2e3f73717929",
+    "png_sha256": "3956d5cc3a9d679d0f98a28f042bca07866bf3535e63fe98ce78b17ac66b21c6",
+    "frame": 90,
+    "water": "F0090.npz",
+    "water_sha256": "c761ec5fddc6ec917411070f372b91da95123d77c748059602363ab952e67b5a",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0094.png": {
+    "digest": "ed2131899b4e263f98b8618c041fd86b0cf40228c7fa9c64e7fb4a0edd9f1546",
+    "png_sha256": "dd10c77d4c6fc82135120489bc84472f1ebc3b4fa490707b74cae22061766298",
+    "frame": 94,
+    "water": "F0094.npz",
+    "water_sha256": "32a328f428d1eee02c68a65f7e3d6b346914ec1a262537f932566c5d517ee567",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0098.png": {
+    "digest": "0beec88215fcfaf2a8b8c2d7a4801ee664f766586e0bfb73b821bb2ed4ab2518",
+    "png_sha256": "ab03253c19c7201f814af633ec2c46af8de9c880f922d949dac78da91c45aefb",
+    "frame": 98,
+    "water": "F0098.npz",
+    "water_sha256": "2c1e2a3f3c8c5134361b82cbf8bffa770c2722c298143ea16b2aa3ad6b02cdfb",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0102.png": {
+    "digest": "2fc42dc96a2f4f9a7a369700705cf5602d6139f744dc3d07c76b14b927911e23",
+    "png_sha256": "fd24064a574d9a4df4295d5ccca988c49145a59784dff8bf776660d3dbb6b5a4",
+    "frame": 102,
+    "water": "F0102.npz",
+    "water_sha256": "627483b7a5cb8e60c8e4bcda4e44c8ad1b647c1ec2424c477e2f857a6106e232",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0106.png": {
+    "digest": "289b12b6e7c894b9ca19e5985babb941d367f14594b2b79ebb2b4a6096725e36",
+    "png_sha256": "8dc0b3775519e7bfb57b7758f91d340ea4bc45b688391c4c47058d4e71d55da6",
+    "frame": 106,
+    "water": "F0106.npz",
+    "water_sha256": "24ee309dd02e78aee2c6c5fa83b59f2a6d721bc8e3c783246fef4c116be30682",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0110.png": {
+    "digest": "ff18c564428d62a9a373a581325b6d61b2773fbfe9ae7ec391f63ee92afa0fcf",
+    "png_sha256": "cc6ee7d61a8cac5d2537a4622de3092de276ce13e9942a948045d44b9ba3766f",
+    "frame": 110,
+    "water": "F0110.npz",
+    "water_sha256": "1e2e8939c97deab5e369cda414decda224716e1d9b04dba5145238b5a5bd885f",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0114.png": {
+    "digest": "19328521c05f28e86c1830eb27146887e20e156d13a14556fb11792561a19505",
+    "png_sha256": "357e21ae605cbd5ec2880cf16f01877fceb86ca22eb08a85baf8f7c4fd27ccd2",
+    "frame": 114,
+    "water": "F0114.npz",
+    "water_sha256": "41c21fa9402f2ca501a74bce6ad0439483dba57c4ccdaef9cc2c8ecbd11b3c3e",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0118.png": {
+    "digest": "2f3f715e2033f9c0c4be156ffdca185e73035ab92e76f1ebdbc012dd7358a180",
+    "png_sha256": "ddd0333abc8ecbffe1ab468dab3be5c8ef5915a6e4c6c007095dc9cc8eceb4ef",
+    "frame": 118,
+    "water": "F0118.npz",
+    "water_sha256": "a6bf1507baff4e9e42f347e21fcf4392bfaef0af5f1e5049cdecdbdd17b9471b",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0122.png": {
+    "digest": "41437a331d9faf8b24f63fdd9a6aa733e2ce3531f5b153d8a852da2158bad95e",
+    "png_sha256": "38a0fc4c8e3a51470a1b40f185dec73c6d2405b2896097adc471b0ae7ab899a1",
+    "frame": 122,
+    "water": "F0122.npz",
+    "water_sha256": "97812b74c47398f0b9a8b03aafcb1d8c3e67b2c627585b0c1d4974b90920c0fb",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0126.png": {
+    "digest": "e763163ec735bdaccc6ae96a7a144f0b667207dca50ac8d4c7fc7d3fc8bd839c",
+    "png_sha256": "67600662e6406f9023064c3df5d1fca03ac31df437f5ef4f6e0546d56318d1bc",
+    "frame": 126,
+    "water": "F0126.npz",
+    "water_sha256": "a6a581e480b3d801820d04370ada401e787ff045ad22102235678779ae696f9a",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0130.png": {
+    "digest": "e813a6a1c1c2ab6fbd234df9e9e59d46d621968212ded8abc8ebad5e792ec707",
+    "png_sha256": "ee5a7eabe9cfa334ab183d9a3bcc485eec5d2ff9eaf2e9ff94f43b3789f7506f",
+    "frame": 130,
+    "water": "F0130.npz",
+    "water_sha256": "4e46daa1ae8dfeb19710508107b841274e6e2209dab065c3a7f4639af092d8e7",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0134.png": {
+    "digest": "4a1f8585bf1e607b9d8b375ab8bfdea028569052056a66f07033ee47e941bc5d",
+    "png_sha256": "db7ac8d509f944aa1e314e463386b098886ba5896792447c8e0f4317e8953d65",
+    "frame": 134,
+    "water": "F0134.npz",
+    "water_sha256": "311b73092d657ca814177c8c95f9b4ad0e1cfa0da996df72e80d71129765f539",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0138.png": {
+    "digest": "89051ba47b70b25c1034222f4a0b813e21139e22999b83f04a91dcda2bff2770",
+    "png_sha256": "4314326fa7ce252584df3e399167f0c899237b6d8dc4f7e53047ff8058ced200",
+    "frame": 138,
+    "water": "F0138.npz",
+    "water_sha256": "6d7db7bde5f9a9f3c82298e0470696c3d85412f1775ca137aefe125ec790cc5f",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0142.png": {
+    "digest": "dc302b59c43ba7e9ed8c0240823c17b6b325f0c2196664a45147260cfff27a6c",
+    "png_sha256": "0ac60d406a1ddd1b501daceeb05be2bb1f4efc3259b257a49bdc9b294557e32c",
+    "frame": 142,
+    "water": "F0142.npz",
+    "water_sha256": "149511fdd4dee0c419cd9c2b4e5e97a5854a740649c70c2d0a7ce4b0f5aa3fdc",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0003.png": {
+    "digest": "9a49c6b28ede02d91b2877fd37e20abd164c57b3f693177dc67e9425c01f5317",
+    "png_sha256": "e6acfd20e83eb9b205ad6b6484660166a2d3ea49b0e6e748d32e787408177bab",
+    "frame": 3,
+    "water": "F0003.npz",
+    "water_sha256": "72a218818219847d313ca7ea8631800831540100cc0515aabca66cd92875b95c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0007.png": {
+    "digest": "06b6c0ea2e3f2ada3b5684e2a5c4eb0438dd9fd2df972435297b4b0aa560d360",
+    "png_sha256": "56fe149372953a4bb1dece1eb84026a5a1166de8e1547c5fd7a585a9e1da530e",
+    "frame": 7,
+    "water": "F0007.npz",
+    "water_sha256": "72a218818219847d313ca7ea8631800831540100cc0515aabca66cd92875b95c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0011.png": {
+    "digest": "494acfd3de4f5d819e8c5e0385e16f2de5f1373690c0154d3570ae06ec9d111c",
+    "png_sha256": "9fb3a058c12e8ed9b10af35ee276761eb31c415b53d2bde27d5cf1b3882e0d76",
+    "frame": 11,
+    "water": "F0011.npz",
+    "water_sha256": "72a218818219847d313ca7ea8631800831540100cc0515aabca66cd92875b95c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0015.png": {
+    "digest": "f2dcf9a18a1adef35683f6495985802993743802ac856ac6a4744fa327c95824",
+    "png_sha256": "4ebc9186347e72e7ea97ce211050c0cbd5431aec71fc88806093c417c793deb3",
+    "frame": 15,
+    "water": "F0015.npz",
+    "water_sha256": "72a218818219847d313ca7ea8631800831540100cc0515aabca66cd92875b95c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0019.png": {
+    "digest": "631bd53667097af6afcb4321c49d4515b2140553a60bed83245bbbca88d33b24",
+    "png_sha256": "979c6c6e9c55814a83c331587c68cd0f71ce1ce37d7da6cc6165d8871d9c244e",
+    "frame": 19,
+    "water": "F0019.npz",
+    "water_sha256": "60ff96c50281da18c6b77a482b5072e9ffdd2ed4434fa0940eb9c01d5545c0a9",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0023.png": {
+    "digest": "135bbe8b020300d2d64ba3ef7b8cb12c9cc9c271bcc71163acee5449afe82720",
+    "png_sha256": "104f1db97de5c2ff78ca47ccf99859708e9dd66637a0e0f8aa367411d0f2e686",
+    "frame": 23,
+    "water": "F0023.npz",
+    "water_sha256": "f4e8647857b70a518ed5f602291e7f35cb279a74c98cc92a53db40b7f6945f35",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0027.png": {
+    "digest": "10650961b1d9166800f2aeb32a3cecf4def412f2a1dd3406235362a72949fd87",
+    "png_sha256": "a352964fd2a719bfb1432a9abf13b92a508f2a3ef110207ac76940d3142b4a02",
+    "frame": 27,
+    "water": "F0027.npz",
+    "water_sha256": "68dba2e4542257803f39504625913e00c06a02030e21e4d9b4b1091149da84b4",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0031.png": {
+    "digest": "faf5f5a3082d5114b737e091f64cf3c3d90a4caa04312fe0cc242dea41611c1c",
+    "png_sha256": "6fc1bb768816a591c9c64c2f14e236f538272083d2a7a111f7c3445a13fb7998",
+    "frame": 31,
+    "water": "F0031.npz",
+    "water_sha256": "19a92fc06087b67768eab143f79ddcad372c07c4879fed0e08b47e2cd7577cd5",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0035.png": {
+    "digest": "242ba27cb7577b1343972cfe8de82e4947d22e383e143445cbadccf9fd25ff32",
+    "png_sha256": "a9406ac92206cf212b357a62a60a85d1d2fc63625383d8612c0f448875cfb84a",
+    "frame": 35,
+    "water": "F0035.npz",
+    "water_sha256": "535a152c222369202c539d33bbdce024c3921c157b26a6f39ed0fc5e50cf41d9",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0039.png": {
+    "digest": "238146bf60c96414b657c66fe4405b77b918b6780b3cf1bd3c9595ffb590c954",
+    "png_sha256": "7693ca84c688a992b28276bcd8e8748c3d299e8770227b4ff2f0b07de9ee6993",
+    "frame": 39,
+    "water": "F0039.npz",
+    "water_sha256": "6813abd0b23b1578343c6ebc644d97b2f3ed6d0a98cc979d4a78d839c5a80644",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0043.png": {
+    "digest": "55271c6e983f9ab07c6942d7c39a82f5a7b243af39a78ca1a5c57d11293a23d9",
+    "png_sha256": "7206d2bf85e144ee0e2e215ba6da6bfc457976f7e8c86af9325e9423a8f3af45",
+    "frame": 43,
+    "water": "F0043.npz",
+    "water_sha256": "e88395c9811f55208bc040912cf186c988ca7b72612f9c2ff6eb162a9b612f4c",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0047.png": {
+    "digest": "3782455548ab7d0059044ea3cc7b347fa6f1dbee2a0dfbeba9a0bdadf354dda0",
+    "png_sha256": "50e01e74600a859b1fd1903b7aec1226cb2f70ded1831a98586a4be45bc349dd",
+    "frame": 47,
+    "water": "F0047.npz",
+    "water_sha256": "e8d4caa64bd1416de295163639ba213d9d225aafa0ade25cdabf58a59e3fdd65",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0051.png": {
+    "digest": "83bbcef5115c079101aadbbb52e77fc2d2812e4bac964b741e053c0d5f88d8ec",
+    "png_sha256": "a442721e132c7c8cc6e8780b1aa7b9fbd83dde5fafd8f153a83942295f06e1c1",
+    "frame": 51,
+    "water": "F0051.npz",
+    "water_sha256": "6eed959de870d5cb4f8e59cf139ad97c829613b0edc4df8d0b8bc97db62e5a6a",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0055.png": {
+    "digest": "773d4a07b432e50a8b958479e76d74d2a56c0a0b8a13891c0b7fc04ed7d68dc8",
+    "png_sha256": "cff013a42b539cb4c46c6f36f43106f2d287fa3460be13f34035ee5991aacc72",
+    "frame": 55,
+    "water": "F0055.npz",
+    "water_sha256": "02d26930ddfee507b28ae4c8006eacac731397d59efc182ef8a411db42091260",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0059.png": {
+    "digest": "667bd88553ce62e81a48a3b9726200613de2b72805a83d6881f2bcf152e4fedf",
+    "png_sha256": "3697298438aefd291627dd1fe6d5089886d656c2ec5c1a31f0051b9543bf3a17",
+    "frame": 59,
+    "water": "F0059.npz",
+    "water_sha256": "6e2b9c911b5bddbf76fc46f0b99b9586a0ad0f0897f5bb9415ea2ec0f5749a15",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0063.png": {
+    "digest": "c10b127c8bbac5308400ded405b2834b3ade1f051505b7ae04ef28842304c4ca",
+    "png_sha256": "127e19da272ac31dba91a42bb704f038e1acfba8f1ce1f9594ea9165354931e3",
+    "frame": 63,
+    "water": "F0063.npz",
+    "water_sha256": "43223642d56c47255ed5c1d6f09821bf9893385f2d75321972e197b60619b0db",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0067.png": {
+    "digest": "01ddc5c7970caca252dd88f1941949b56160429e2f3f6bf833b57f594e22da09",
+    "png_sha256": "41c975f4aeec775ddff76f3569ecaed6ced6a8002721e3509d92ea0b59c1072a",
+    "frame": 67,
+    "water": "F0067.npz",
+    "water_sha256": "a1f2b54aad1a8b2dd042842b50a8c6bb5f070655b1c72b4dba044651f5695b2b",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0071.png": {
+    "digest": "53d75d09cb4da0ee87eb64f2820e83b2ead08ca94cd60f878b16d75d572c8262",
+    "png_sha256": "572cdb3c6edc9dfa3565983e5492a34eff983239701608b9844ba0c281ee48df",
+    "frame": 71,
+    "water": "F0071.npz",
+    "water_sha256": "5571add32d37bfc92651dc6e69cac7479d7b4fe12a6e51c62ea23686f3c93402",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0075.png": {
+    "digest": "36c3b08567bc8051e2d7a5ae7d8d35ced29b666d427c23c3d4b4d48eac711779",
+    "png_sha256": "aaff94c5c3c3e317d6b872dd9788fe58e4c9d68856b0bc3ba625e3698ebdad2f",
+    "frame": 75,
+    "water": "F0075.npz",
+    "water_sha256": "bdabb437777e30ba82782209a6cbf9171c56cb3a033d00d10fcd3d0a66553fe7",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0079.png": {
+    "digest": "8551fff0af36d4343c63fff6b853d24a94880ef7389054207b7fbfdc868e2df0",
+    "png_sha256": "8c816fd52266af61c31f89682177e5220e366babdba335445c81bd86e6c91b03",
+    "frame": 79,
+    "water": "F0079.npz",
+    "water_sha256": "4c0c314abe2ddd2f255093fab17a410a06fdc2b52768cb6c6ec01697d4c5d189",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0083.png": {
+    "digest": "bf6ed9e7131560d3a276abcf071ae4271c3b243a4fd92bfc589fa63e255a95e0",
+    "png_sha256": "2d386e49cc6051df341bb72f55df6fb9b1c1ebef4a63c3c9cdf7b79d645110fa",
+    "frame": 83,
+    "water": "F0083.npz",
+    "water_sha256": "53c2e7930d0457535f0399ee1e1d4cb21bda6031a0b6807ed8d580898970b783",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0087.png": {
+    "digest": "4aca8a97910de19f91f8586b290bb05711793abd0b51292072b45b655847d95d",
+    "png_sha256": "3cd49ef651bd17023be00f6282edc0dd79bcd2830a738097e104aff76e3a6458",
+    "frame": 87,
+    "water": "F0087.npz",
+    "water_sha256": "93cfff6b9906c1b49a4b831168dcdc046ddc7482a2eaeade8a7877ac829d4beb",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0091.png": {
+    "digest": "2ccdb4eee596a3572da9ffc9cb27224c05e9529bb925f938efb5e873cdc790b7",
+    "png_sha256": "ec99d7725964fbb2dbde214d366d5f1186c83435a17c95164c4e8fd709588db6",
+    "frame": 91,
+    "water": "F0091.npz",
+    "water_sha256": "780b4293fd471e78cdfdb2d950fba18346308deb2a5b001482f525fe64a74388",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0095.png": {
+    "digest": "ec72b17b078bc1e7abff5393b68a8423f1a25b6f4e5abf64a9482350f7cb5efa",
+    "png_sha256": "952205a502fe6fa2af731dfb54df233ab0f6f655993d7ef810bb75c12250d864",
+    "frame": 95,
+    "water": "F0095.npz",
+    "water_sha256": "b121ad7643381a4582a7cc1c7d367a6c66ab8b030f6c20cba4d40ba35f83f12d",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0099.png": {
+    "digest": "41314472330e086d2946c230c17df92cd6314ba6c3a9c79f8688b52f81957edc",
+    "png_sha256": "2142471cfe14896b8d400b6d1e17d2b6823df1f64b8ccaaeb4710899cc82b105",
+    "frame": 99,
+    "water": "F0099.npz",
+    "water_sha256": "c19b7f99372f6b1932db32907cbe6e44e1e21e1b1c00feebf08499ab4d39398b",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0103.png": {
+    "digest": "2e645576d2d652546e56cb9010b581a961054f0a19b7fcb9a0b118b06f4d1e0d",
+    "png_sha256": "6271475a6fcbb6ce1d1513319859f18e3d01ba4c69752686f654d0ae2b70a330",
+    "frame": 103,
+    "water": "F0103.npz",
+    "water_sha256": "40ce48f99c1bd80d69d76596e39a2af4ffd0fcb519862ce227f23968a6ebda1a",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0107.png": {
+    "digest": "2b18ff0f6f14ac925f0d2f4eaa5356ed3f827e46c338400718ee96cab32c2284",
+    "png_sha256": "1b67aff306898afdba7390d1ae0173b2a0259c684702846e75b24c1e208edef7",
+    "frame": 107,
+    "water": "F0107.npz",
+    "water_sha256": "f65cb6cb9557a3f694216c8963af6fd8a8d575d08133de46e3caa36f31ef1626",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0111.png": {
+    "digest": "ed10ff4722a69ecacc25e62cb00800ed90889e97e25534914e75a7f1c06c98a1",
+    "png_sha256": "900f482ffaa40cc04ae6471254191ff293039bcdd223f61c37256e2f44a3e186",
+    "frame": 111,
+    "water": "F0111.npz",
+    "water_sha256": "2c76171fc84baf6f1da71b0218fc2ef534781c3f1f31479a1c5a87ff605a90b2",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0115.png": {
+    "digest": "51574f6539f154c9e3385cb0e4e5795c94d5ff0710af96c0253701cfea721570",
+    "png_sha256": "266616e46ee08015ea310866938faa89a776df18a10a7e78393f2dffcb265c5a",
+    "frame": 115,
+    "water": "F0115.npz",
+    "water_sha256": "2564840a3002d8422999ad1518544bfccde901942ac8021cc3a65f37172a1c89",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0119.png": {
+    "digest": "3b32699fa0b17e6f0d504d7845d7f885421fd04a2c36cb4529cfaae85e39b66e",
+    "png_sha256": "b4930d8d2536de2a9e89dbee074eb7f5873595d5eb07f0ce6de385bd0864622c",
+    "frame": 119,
+    "water": "F0119.npz",
+    "water_sha256": "57615159cdc2cb7b38984bd4d9596ac1bc95fa14d4804998347d5d66d7689cc0",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0123.png": {
+    "digest": "cbad9d60c0f1fbdf5acf5cef8567060b2712615c75bbfaa177d4f334ca23f9e8",
+    "png_sha256": "278819d0b7b31bf0d426bd6e359aa414330fda13a4352ffb6b23185006f82803",
+    "frame": 123,
+    "water": "F0123.npz",
+    "water_sha256": "dece10800f3a9f2d74a415fba9f56a60a2a235ecf2280f42364a5c89f041b7ee",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0127.png": {
+    "digest": "8138169e131b2271ffca4f17a782aa7ea6a962b9496f549ba7e87914fce1fa91",
+    "png_sha256": "1df68f77706b38f65b2f1044dd685ebc590812019c538616b44fbc2556590c30",
+    "frame": 127,
+    "water": "F0127.npz",
+    "water_sha256": "1d89a1fe85988501ba6a5f4ee1a4c758cce446db49c32231684a0e6d944f2c23",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0131.png": {
+    "digest": "c8a4f96a46d895587785bd2591fc4961fd3e5d900842339822efa54b1ec3be8b",
+    "png_sha256": "5fe35cb634cad62199814ca9da946779f0ff4aa5b5ed630e1342f3d3df4b17e1",
+    "frame": 131,
+    "water": "F0131.npz",
+    "water_sha256": "2bb480fef5501ed9398c43ac1ed82ee2af76943ba24fbbe1237747da135cc807",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0135.png": {
+    "digest": "b72dff9fed99091c336dadddf251930170136729ead9f62ce6ab2df30925d6b9",
+    "png_sha256": "fe468315613c1ae7b173b59e47cffd1333329819b35493d96244e6d050174f88",
+    "frame": 135,
+    "water": "F0135.npz",
+    "water_sha256": "79768c4bb558edd5d28ee428ca94118e4c3736528ea109e8520dc929be4b168f",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0139.png": {
+    "digest": "b01af3393d8f3596818a11ceb84fbe8d7a58b07fb84b9d1a4638c3fb9f13b675",
+    "png_sha256": "3473ae7efbdff1e287561adff5d265d986c5eeaa7bf50df98587d570600c9c16",
+    "frame": 139,
+    "water": "F0139.npz",
+    "water_sha256": "c80cfb85f890ae8ceb7ed5d120b9e4f944758c9f0474d9b19020e3574a6cf4d8",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  },
+  "frame_0143.png": {
+    "digest": "62e1882a625be5ca09468c5f3b3f120b1f3352ba0a55a21f8c89e0391d4e7930",
+    "png_sha256": "8cfbb9a1f0eab95b5dae2d69984093b03380344a2fd8df80a619b886a33483d8",
+    "frame": 143,
+    "water": "F0143.npz",
+    "water_sha256": "2cfb330d2d7ce9884d5c8a6baa608d2eb67dcb55c374f62682711de33941ad05",
+    "renderer": "Cycles",
+    "denoiser": "OPENIMAGEDENOISE_GPU",
+    "samples": 40,
+    "cast_shadow": true,
+    "water_upper_24cm_diagnostic": false,
+    "camera": [
+      -0.28624564,
+      0.04467776,
+      22.0
+    ],
+    "focus": [
+      -0.28624564,
+      0.04467776,
+      0.0
+    ],
+    "lens": 79.2
+  }
+}

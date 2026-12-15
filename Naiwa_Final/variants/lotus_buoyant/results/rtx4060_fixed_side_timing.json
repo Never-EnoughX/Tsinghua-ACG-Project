@@ -1,0 +1,34 @@
+{
+  "camera_id": "fixed_side_ff978ad8faebc799de836511392c161f4ba18cbdabcd9c3c4982fd10f6a75c94",
+  "hardware": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "backend": "OptiX",
+  "width": 1280,
+  "height": 720,
+  "samples": 40,
+  "denoiser": "OPENIMAGEDENOISE_GPU",
+  "frames": [
+    34,
+    70,
+    143
+  ],
+  "cumulative_saved_seconds": [
+    12.328,
+    16.078,
+    19.563
+  ],
+  "warm_frame_seconds": [
+    3.75,
+    3.485
+  ],
+  "mean_warm_seconds": 3.6175,
+  "power_snapshot": {
+    "pstate": "P0",
+    "watts": 54.5,
+    "graphics_clock_MHz": 2175
+  },
+  "sha256": [
+    "740deafc5bb8f2db9ab568e11799030fb23593f7bfe19950f09c2b891a60c733",
+    "fa21587efcea879843cf704ccaf92c9a986a2fb11331c37492aff30109f16fe2",
+    "8f92ac7fd781dcbfdb053e124b901657a71c63e5de1d003a9a7a43b65d03ca6e"
+  ]
+}

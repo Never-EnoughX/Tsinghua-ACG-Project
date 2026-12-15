@@ -1,0 +1,2229 @@
+{
+  "raster": [
+    1920,
+    1080
+  ],
+  "production_pose": "B",
+  "projected_coords": "x right, y down, before glass and fluid refraction",
+  "sampling": "20x20 evenly spaced pinhole rays per projected scan bounding box; sample counts exclude rays missing the chosen rabbit. Rim is an independent count of rays through its top glass surface.",
+  "sources": {
+    "cache/contact.npz": "972cf01a1624fe6630956ba8224ea624733497dd20ab46d1ee116caaa453e3e3",
+    "cache/lotus.npz": "834478fc609081a40b8ab7b7b4105aed4e35774b6b98e4f2b97ff92960139dff",
+    "cache/scan_closed.npz": "6c7bc3eb3efeac8f0fea5e1d1999ac8270ae133123ed77dc5f4d63a6f5dab387",
+    "cache/entry_water/body_coupled.npz": "805453270dcdb38158da0f5703c2fd0ab3d0788990be46cfdb3adfbe79fa812e",
+    "../../assets/naiwa/Naiwa.obj": "bbe1a3074d1970b7ecbff85cdae54d0bbfde8e00f8adcc72ae6e6b7a4a1aa76d"
+  },
+  "cameras": {
+    "A": {
+      "pose": [
+        [
+          2.74631,
+          6.59304,
+          4.44571
+        ],
+        [
+          0.95316,
+          -0.09909,
+          0.44571
+        ],
+        60.0
+      ],
+      "events": [
+        {
+          "rabbit": 1,
+          "frame": 10,
+          "width_height_px": [
+            153.1,
+            241.6
+          ],
+          "projected_bounds_px": [
+            1745.2,
+            -141.4,
+            1898.3,
+            100.3
+          ],
+          "frog_bounds_px": [
+            777.3,
+            254.1,
+            1538.7,
+            1046.3
+          ],
+          "leaf_exit_px": [
+            1321.3,
+            271.8
+          ],
+          "probe_counts": {
+            "samples": 259,
+            "clear": 259,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 125,
+            "clear_on_screen": 125
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 0.483,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 24,
+          "width_height_px": [
+            228.1,
+            169.4
+          ],
+          "projected_bounds_px": [
+            1330.5,
+            131.3,
+            1558.6,
+            300.7
+          ],
+          "frog_bounds_px": [
+            775.3,
+            279.6,
+            1535.5,
+            1039.6
+          ],
+          "leaf_exit_px": [
+            1324.4,
+            298.0
+          ],
+          "probe_counts": {
+            "samples": 206,
+            "clear": 206,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 206,
+            "clear_on_screen": 206
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 27,
+          "width_height_px": [
+            202.4,
+            175.5
+          ],
+          "projected_bounds_px": [
+            1234.8,
+            161.7,
+            1437.1,
+            337.2
+          ],
+          "frog_bounds_px": [
+            777.1,
+            283.7,
+            1534.7,
+            1049.9
+          ],
+          "leaf_exit_px": [
+            1324.6,
+            295.0
+          ],
+          "probe_counts": {
+            "samples": 218,
+            "clear": 218,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 218,
+            "clear_on_screen": 218
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 34,
+          "width_height_px": [
+            187.5,
+            197.8
+          ],
+          "projected_bounds_px": [
+            976.3,
+            363.1,
+            1163.8,
+            560.9
+          ],
+          "frog_bounds_px": [
+            778.0,
+            279.2,
+            1533.9,
+            1079.5
+          ],
+          "leaf_exit_px": [
+            1321.4,
+            268.9
+          ],
+          "probe_counts": {
+            "samples": 220,
+            "clear": 220,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 220,
+            "clear_on_screen": 220
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 38,
+          "width_height_px": [
+            165.8,
+            202.2
+          ],
+          "projected_bounds_px": [
+            912.2,
+            420.1,
+            1078.0,
+            622.2
+          ],
+          "frog_bounds_px": [
+            772.3,
+            269.7,
+            1533.1,
+            1093.6
+          ],
+          "leaf_exit_px": [
+            1319.5,
+            267.6
+          ],
+          "probe_counts": {
+            "samples": 237,
+            "clear": 237,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 237,
+            "clear_on_screen": 237
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 51,
+          "width_height_px": [
+            165.2,
+            174.3
+          ],
+          "projected_bounds_px": [
+            759.9,
+            560.3,
+            925.1,
+            734.6
+          ],
+          "frog_bounds_px": [
+            751.5,
+            237.5,
+            1527.9,
+            1086.2
+          ],
+          "leaf_exit_px": [
+            1320.1,
+            269.4
+          ],
+          "probe_counts": {
+            "samples": 274,
+            "clear": 274,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 274,
+            "clear_on_screen": 274
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 68,
+          "width_height_px": [
+            171.6,
+            232.0
+          ],
+          "projected_bounds_px": [
+            619.6,
+            646.1,
+            791.2,
+            878.1
+          ],
+          "frog_bounds_px": [
+            755.5,
+            258.9,
+            1526.8,
+            1054.6
+          ],
+          "leaf_exit_px": [
+            1322.2,
+            295.3
+          ],
+          "probe_counts": {
+            "samples": 225,
+            "clear": 225,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 225,
+            "clear_on_screen": 225
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 81,
+          "width_height_px": [
+            200.9,
+            201.3
+          ],
+          "projected_bounds_px": [
+            603.0,
+            654.5,
+            803.9,
+            855.8
+          ],
+          "frog_bounds_px": [
+            770.5,
+            287.6,
+            1528.7,
+            1073.6
+          ],
+          "leaf_exit_px": [
+            1319.9,
+            268.4
+          ],
+          "probe_counts": {
+            "samples": 212,
+            "clear": 212,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 212,
+            "clear_on_screen": 212
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 98,
+          "width_height_px": [
+            202.8,
+            162.8
+          ],
+          "projected_bounds_px": [
+            639.1,
+            730.9,
+            842.0,
+            893.7
+          ],
+          "frog_bounds_px": [
+            768.9,
+            267.6,
+            1530.7,
+            1061.8
+          ],
+          "leaf_exit_px": [
+            1323.0,
+            274.4
+          ],
+          "probe_counts": {
+            "samples": 267,
+            "clear": 264,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 3,
+            "rim": 0,
+            "on_screen": 267,
+            "clear_on_screen": 264
+          },
+          "clear_fraction": 0.989,
+          "in_frame_clear_fraction": 0.989,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 110,
+          "width_height_px": [
+            179.6,
+            218.1
+          ],
+          "projected_bounds_px": [
+            625.8,
+            686.8,
+            805.4,
+            904.9
+          ],
+          "frog_bounds_px": [
+            761.4,
+            260.0,
+            1529.7,
+            1070.9
+          ],
+          "leaf_exit_px": [
+            1327.6,
+            303.0
+          ],
+          "probe_counts": {
+            "samples": 195,
+            "clear": 195,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 195,
+            "clear_on_screen": 195
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 4,
+          "frame": 198,
+          "width_height_px": [
+            159.4,
+            207.6
+          ],
+          "projected_bounds_px": [
+            1004.7,
+            330.6,
+            1164.2,
+            538.3
+          ],
+          "frog_bounds_px": [
+            750.9,
+            268.1,
+            1519.1,
+            1080.3
+          ],
+          "leaf_exit_px": [
+            1318.2,
+            268.3
+          ],
+          "probe_counts": {
+            "samples": 220,
+            "clear": 220,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 220,
+            "clear_on_screen": 220
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 4,
+          "frame": 199,
+          "width_height_px": [
+            154.0,
+            210.6
+          ],
+          "projected_bounds_px": [
+            1004.2,
+            334.9,
+            1158.2,
+            545.5
+          ],
+          "frog_bounds_px": [
+            750.8,
+            268.2,
+            1519.0,
+            1080.5
+          ],
+          "leaf_exit_px": [
+            1317.6,
+            261.5
+          ],
+          "probe_counts": {
+            "samples": 223,
+            "clear": 223,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 223,
+            "clear_on_screen": 223
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 5,
+          "frame": 199,
+          "width_height_px": [
+            230.7,
+            165.6
+          ],
+          "projected_bounds_px": [
+            1061.8,
+            188.1,
+            1292.6,
+            353.7
+          ],
+          "frog_bounds_px": [
+            750.8,
+            268.2,
+            1519.0,
+            1080.5
+          ],
+          "leaf_exit_px": [
+            1317.6,
+            261.5
+          ],
+          "probe_counts": {
+            "samples": 211,
+            "clear": 211,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 211,
+            "clear_on_screen": 211
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 4,
+          "frame": 208,
+          "width_height_px": [
+            151.9,
+            233.8
+          ],
+          "projected_bounds_px": [
+            896.9,
+            352.5,
+            1048.8,
+            586.3
+          ],
+          "frog_bounds_px": [
+            745.0,
+            272.1,
+            1515.4,
+            1081.7
+          ],
+          "leaf_exit_px": [
+            1319.1,
+            268.2
+          ],
+          "probe_counts": {
+            "samples": 212,
+            "clear": 212,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 212,
+            "clear_on_screen": 212
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 4,
+          "frame": 232,
+          "width_height_px": [
+            235.0,
+            153.9
+          ],
+          "projected_bounds_px": [
+            648.6,
+            561.7,
+            883.5,
+            715.6
+          ],
+          "frog_bounds_px": [
+            745.6,
+            277.4,
+            1513.3,
+            1078.8
+          ],
+          "leaf_exit_px": [
+            1320.0,
+            269.2
+          ],
+          "probe_counts": {
+            "samples": 239,
+            "clear": 239,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 239,
+            "clear_on_screen": 239
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 4,
+          "frame": 237,
+          "width_height_px": [
+            180.0,
+            155.8
+          ],
+          "projected_bounds_px": [
+            638.4,
+            680.5,
+            818.4,
+            836.2
+          ],
+          "frog_bounds_px": [
+            746.1,
+            277.9,
+            1512.9,
+            1079.0
+          ],
+          "leaf_exit_px": [
+            1320.0,
+            269.2
+          ],
+          "probe_counts": {
+            "samples": 231,
+            "clear": 231,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 231,
+            "clear_on_screen": 231
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 4,
+          "frame": 247,
+          "width_height_px": [
+            162.2,
+            177.0
+          ],
+          "projected_bounds_px": [
+            627.9,
+            755.1,
+            790.0,
+            932.1
+          ],
+          "frog_bounds_px": [
+            747.8,
+            281.5,
+            1512.7,
+            1081.3
+          ],
+          "leaf_exit_px": [
+            1320.0,
+            269.2
+          ],
+          "probe_counts": {
+            "samples": 275,
+            "clear": 275,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 275,
+            "clear_on_screen": 275
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 4,
+          "frame": 260,
+          "width_height_px": [
+            156.2,
+            241.1
+          ],
+          "projected_bounds_px": [
+            616.5,
+            714.6,
+            772.7,
+            955.7
+          ],
+          "frog_bounds_px": [
+            747.3,
+            283.5,
+            1512.3,
+            1088.6
+          ],
+          "leaf_exit_px": [
+            1320.0,
+            269.2
+          ],
+          "probe_counts": {
+            "samples": 195,
+            "clear": 195,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 195,
+            "clear_on_screen": 195
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        }
+      ],
+      "entry_framing": {
+        "first_frame_with_a_mesh_vertex_in_view": 12,
+        "first_frame_showing_complete_body": 21,
+        "sampled_frog_bounds_px": {
+          "0": [
+            373.1,
+            -1521.7,
+            1100.5,
+            -566.8
+          ],
+          "6": [
+            474.5,
+            -1335.2,
+            1205.1,
+            -413.0
+          ],
+          "12": [
+            580.7,
+            -843.5,
+            1286.6,
+            14.4
+          ],
+          "18": [
+            684.4,
+            -243.9,
+            1340.3,
+            611.9
+          ],
+          "24": [
+            735.1,
+            311.9,
+            1405.2,
+            1211.0
+          ],
+          "34": [
+            740.6,
+            363.1,
+            1448.1,
+            1253.7
+          ],
+          "72": [
+            768.2,
+            225.8,
+            1534.8,
+            1068.7
+          ],
+          "143": [
+            785.2,
+            269.2,
+            1532.9,
+            1071.3
+          ]
+        }
+      }
+    },
+    "B": {
+      "pose": [
+        [
+          3.98813,
+          4.98318,
+          5.7286
+        ],
+        [
+          0.92615,
+          -0.11281,
+          0.37556
+        ],
+        54.5
+      ],
+      "events": [
+        {
+          "rabbit": 1,
+          "frame": 10,
+          "width_height_px": [
+            148.3,
+            231.9
+          ],
+          "projected_bounds_px": [
+            1575.4,
+            -207.9,
+            1723.7,
+            23.9
+          ],
+          "frog_bounds_px": [
+            646.6,
+            130.5,
+            1472.3,
+            950.9
+          ],
+          "leaf_exit_px": [
+            1233.9,
+            228.0
+          ],
+          "probe_counts": {
+            "samples": 253,
+            "clear": 253,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 24,
+            "clear_on_screen": 24
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 0.095,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 24,
+          "width_height_px": [
+            219.0,
+            158.2
+          ],
+          "projected_bounds_px": [
+            1231.9,
+            89.7,
+            1450.9,
+            247.9
+          ],
+          "frog_bounds_px": [
+            644.8,
+            151.7,
+            1469.6,
+            945.5
+          ],
+          "leaf_exit_px": [
+            1235.7,
+            248.2
+          ],
+          "probe_counts": {
+            "samples": 217,
+            "clear": 217,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 217,
+            "clear_on_screen": 217
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 27,
+          "width_height_px": [
+            201.2,
+            159.5
+          ],
+          "projected_bounds_px": [
+            1154.0,
+            136.9,
+            1355.2,
+            296.4
+          ],
+          "frog_bounds_px": [
+            646.5,
+            155.1,
+            1469.2,
+            952.8
+          ],
+          "leaf_exit_px": [
+            1235.3,
+            245.2
+          ],
+          "probe_counts": {
+            "samples": 222,
+            "clear": 222,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 222,
+            "clear_on_screen": 222
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 34,
+          "width_height_px": [
+            201.5,
+            190.3
+          ],
+          "projected_bounds_px": [
+            940.6,
+            345.4,
+            1142.1,
+            535.7
+          ],
+          "frog_bounds_px": [
+            648.2,
+            151.7,
+            1467.3,
+            974.4
+          ],
+          "leaf_exit_px": [
+            1234.5,
+            226.0
+          ],
+          "probe_counts": {
+            "samples": 208,
+            "clear": 208,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 208,
+            "clear_on_screen": 208
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 38,
+          "width_height_px": [
+            189.8,
+            179.6
+          ],
+          "projected_bounds_px": [
+            889.8,
+            417.3,
+            1079.6,
+            596.9
+          ],
+          "frog_bounds_px": [
+            644.1,
+            143.6,
+            1463.9,
+            985.6
+          ],
+          "leaf_exit_px": [
+            1232.2,
+            224.6
+          ],
+          "probe_counts": {
+            "samples": 205,
+            "clear": 205,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 205,
+            "clear_on_screen": 205
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 51,
+          "width_height_px": [
+            173.8,
+            178.0
+          ],
+          "projected_bounds_px": [
+            777.2,
+            543.6,
+            951.0,
+            721.6
+          ],
+          "frog_bounds_px": [
+            627.0,
+            116.0,
+            1456.8,
+            983.8
+          ],
+          "leaf_exit_px": [
+            1232.9,
+            226.2
+          ],
+          "probe_counts": {
+            "samples": 245,
+            "clear": 245,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 245,
+            "clear_on_screen": 245
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 68,
+          "width_height_px": [
+            151.3,
+            220.3
+          ],
+          "projected_bounds_px": [
+            678.8,
+            641.7,
+            830.1,
+            862.0
+          ],
+          "frog_bounds_px": [
+            629.1,
+            135.0,
+            1461.0,
+            959.8
+          ],
+          "leaf_exit_px": [
+            1234.3,
+            246.7
+          ],
+          "probe_counts": {
+            "samples": 220,
+            "clear": 220,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 220,
+            "clear_on_screen": 220
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 81,
+          "width_height_px": [
+            162.4,
+            209.0
+          ],
+          "projected_bounds_px": [
+            661.7,
+            640.4,
+            824.1,
+            849.4
+          ],
+          "frog_bounds_px": [
+            642.0,
+            159.9,
+            1466.4,
+            970.8
+          ],
+          "leaf_exit_px": [
+            1232.9,
+            225.6
+          ],
+          "probe_counts": {
+            "samples": 219,
+            "clear": 219,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 219,
+            "clear_on_screen": 219
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 98,
+          "width_height_px": [
+            168.1,
+            149.3
+          ],
+          "projected_bounds_px": [
+            686.3,
+            717.0,
+            854.4,
+            866.4
+          ],
+          "frog_bounds_px": [
+            640.0,
+            143.1,
+            1467.8,
+            962.4
+          ],
+          "leaf_exit_px": [
+            1235.1,
+            229.6
+          ],
+          "probe_counts": {
+            "samples": 269,
+            "clear": 243,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 26,
+            "rim": 0,
+            "on_screen": 269,
+            "clear_on_screen": 243
+          },
+          "clear_fraction": 0.903,
+          "in_frame_clear_fraction": 0.903,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 110,
+          "width_height_px": [
+            160.5,
+            187.7
+          ],
+          "projected_bounds_px": [
+            658.8,
+            674.0,
+            819.3,
+            861.7
+          ],
+          "frog_bounds_px": [
+            634.2,
+            135.8,
+            1463.3,
+            970.2
+          ],
+          "leaf_exit_px": [
+            1239.7,
+            252.9
+          ],
+          "probe_counts": {
+            "samples": 201,
+            "clear": 201,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 201,
+            "clear_on_screen": 201
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 4,
+          "frame": 198,
+          "width_height_px": [
+            145.1,
+            197.7
+          ],
+          "projected_bounds_px": [
+            979.0,
+            307.8,
+            1124.2,
+            505.6
+          ],
+          "frog_bounds_px": [
+            625.4,
+            143.4,
+            1452.4,
+            979.3
+          ],
+          "leaf_exit_px": [
+            1229.8,
+            224.4
+          ],
+          "probe_counts": {
+            "samples": 221,
+            "clear": 221,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 221,
+            "clear_on_screen": 221
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 4,
+          "frame": 199,
+          "width_height_px": [
+            140.9,
+            198.0
+          ],
+          "projected_bounds_px": [
+            979.5,
+            313.5,
+            1120.4,
+            511.6
+          ],
+          "frog_bounds_px": [
+            625.3,
+            143.6,
+            1452.4,
+            979.5
+          ],
+          "leaf_exit_px": [
+            1230.0,
+            219.4
+          ],
+          "probe_counts": {
+            "samples": 234,
+            "clear": 234,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 234,
+            "clear_on_screen": 234
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 5,
+          "frame": 199,
+          "width_height_px": [
+            224.3,
+            158.5
+          ],
+          "projected_bounds_px": [
+            994.2,
+            167.9,
+            1218.5,
+            326.4
+          ],
+          "frog_bounds_px": [
+            625.3,
+            143.6,
+            1452.4,
+            979.5
+          ],
+          "leaf_exit_px": [
+            1230.0,
+            219.4
+          ],
+          "probe_counts": {
+            "samples": 216,
+            "clear": 216,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 216,
+            "clear_on_screen": 216
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 4,
+          "frame": 208,
+          "width_height_px": [
+            151.3,
+            210.3
+          ],
+          "projected_bounds_px": [
+            875.7,
+            353.2,
+            1026.9,
+            563.5
+          ],
+          "frog_bounds_px": [
+            620.8,
+            147.3,
+            1450.4,
+            981.1
+          ],
+          "leaf_exit_px": [
+            1231.8,
+            225.2
+          ],
+          "probe_counts": {
+            "samples": 207,
+            "clear": 207,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 207,
+            "clear_on_screen": 207
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 4,
+          "frame": 232,
+          "width_height_px": [
+            223.5,
+            151.5
+          ],
+          "projected_bounds_px": [
+            679.2,
+            566.6,
+            902.7,
+            718.0
+          ],
+          "frog_bounds_px": [
+            621.0,
+            152.6,
+            1450.4,
+            979.0
+          ],
+          "leaf_exit_px": [
+            1232.9,
+            226.1
+          ],
+          "probe_counts": {
+            "samples": 237,
+            "clear": 237,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 237,
+            "clear_on_screen": 237
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 4,
+          "frame": 237,
+          "width_height_px": [
+            185.8,
+            134.0
+          ],
+          "projected_bounds_px": [
+            664.8,
+            676.9,
+            850.6,
+            810.9
+          ],
+          "frog_bounds_px": [
+            621.2,
+            153.1,
+            1450.2,
+            979.1
+          ],
+          "leaf_exit_px": [
+            1232.8,
+            226.1
+          ],
+          "probe_counts": {
+            "samples": 230,
+            "clear": 230,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 230,
+            "clear_on_screen": 230
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 4,
+          "frame": 247,
+          "width_height_px": [
+            160.3,
+            178.5
+          ],
+          "projected_bounds_px": [
+            663.9,
+            723.6,
+            824.1,
+            902.2
+          ],
+          "frog_bounds_px": [
+            622.6,
+            156.4,
+            1450.5,
+            980.6
+          ],
+          "leaf_exit_px": [
+            1232.8,
+            226.1
+          ],
+          "probe_counts": {
+            "samples": 253,
+            "clear": 253,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 253,
+            "clear_on_screen": 253
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 4,
+          "frame": 260,
+          "width_height_px": [
+            153.4,
+            207.1
+          ],
+          "projected_bounds_px": [
+            657.4,
+            712.8,
+            810.8,
+            919.8
+          ],
+          "frog_bounds_px": [
+            622.5,
+            158.0,
+            1449.5,
+            986.0
+          ],
+          "leaf_exit_px": [
+            1232.8,
+            226.1
+          ],
+          "probe_counts": {
+            "samples": 179,
+            "clear": 179,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 179,
+            "clear_on_screen": 179
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        }
+      ],
+      "entry_framing": {
+        "first_frame_with_a_mesh_vertex_in_view": 10,
+        "first_frame_showing_complete_body": 21,
+        "sampled_frog_bounds_px": {
+          "0": [
+            198.6,
+            -1404.7,
+            1185.9,
+            -305.6
+          ],
+          "6": [
+            305.4,
+            -1248.8,
+            1280.1,
+            -186.8
+          ],
+          "12": [
+            433.5,
+            -826.7,
+            1335.1,
+            163.3
+          ],
+          "18": [
+            559.9,
+            -268.4,
+            1351.6,
+            657.3
+          ],
+          "24": [
+            625.1,
+            201.2,
+            1358.9,
+            1095.0
+          ],
+          "34": [
+            629.0,
+            234.7,
+            1380.5,
+            1116.5
+          ],
+          "72": [
+            639.2,
+            106.2,
+            1461.4,
+            970.1
+          ],
+          "143": [
+            653.8,
+            147.6,
+            1470.6,
+            968.6
+          ]
+        }
+      }
+    },
+    "C": {
+      "pose": [
+        [
+          5.53307,
+          2.97933,
+          6.00703
+        ],
+        [
+          0.87235,
+          -0.04738,
+          0.25231
+        ],
+        48.0
+      ],
+      "events": [
+        {
+          "rabbit": 1,
+          "frame": 10,
+          "width_height_px": [
+            146.0,
+            199.9
+          ],
+          "projected_bounds_px": [
+            1250.9,
+            -284.0,
+            1396.9,
+            -84.1
+          ],
+          "frog_bounds_px": [
+            489.7,
+            122.9,
+            1448.0,
+            749.5
+          ],
+          "leaf_exit_px": [
+            1068.3,
+            179.5
+          ],
+          "probe_counts": {
+            "samples": 222,
+            "clear": 222,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 0,
+            "clear_on_screen": 0
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 0.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 24,
+          "width_height_px": [
+            199.8,
+            145.4
+          ],
+          "projected_bounds_px": [
+            1048.8,
+            26.3,
+            1248.6,
+            171.7
+          ],
+          "frog_bounds_px": [
+            488.3,
+            142.5,
+            1444.9,
+            752.1
+          ],
+          "leaf_exit_px": [
+            1069.0,
+            195.9
+          ],
+          "probe_counts": {
+            "samples": 207,
+            "clear": 207,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 207,
+            "clear_on_screen": 207
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 27,
+          "width_height_px": [
+            192.8,
+            154.3
+          ],
+          "projected_bounds_px": [
+            1005.1,
+            89.8,
+            1197.9,
+            244.1
+          ],
+          "frog_bounds_px": [
+            489.6,
+            145.4,
+            1444.3,
+            756.1
+          ],
+          "leaf_exit_px": [
+            1067.7,
+            193.5
+          ],
+          "probe_counts": {
+            "samples": 210,
+            "clear": 210,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 210,
+            "clear_on_screen": 210
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 34,
+          "width_height_px": [
+            200.7,
+            156.3
+          ],
+          "projected_bounds_px": [
+            879.1,
+            319.5,
+            1079.8,
+            475.9
+          ],
+          "frog_bounds_px": [
+            492.4,
+            141.7,
+            1442.8,
+            767.6
+          ],
+          "leaf_exit_px": [
+            1069.2,
+            177.7
+          ],
+          "probe_counts": {
+            "samples": 215,
+            "clear": 215,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 215,
+            "clear_on_screen": 215
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 38,
+          "width_height_px": [
+            200.6,
+            140.9
+          ],
+          "projected_bounds_px": [
+            852.7,
+            405.4,
+            1053.3,
+            546.3
+          ],
+          "frog_bounds_px": [
+            491.0,
+            135.2,
+            1440.9,
+            777.1
+          ],
+          "leaf_exit_px": [
+            1066.6,
+            177.0
+          ],
+          "probe_counts": {
+            "samples": 204,
+            "clear": 204,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 204,
+            "clear_on_screen": 204
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 51,
+          "width_height_px": [
+            170.2,
+            154.5
+          ],
+          "projected_bounds_px": [
+            802.4,
+            543.0,
+            972.6,
+            697.4
+          ],
+          "frog_bounds_px": [
+            481.3,
+            115.6,
+            1438.8,
+            777.6
+          ],
+          "leaf_exit_px": [
+            1067.5,
+            178.2
+          ],
+          "probe_counts": {
+            "samples": 245,
+            "clear": 245,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 245,
+            "clear_on_screen": 245
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 68,
+          "width_height_px": [
+            142.5,
+            204.3
+          ],
+          "projected_bounds_px": [
+            740.3,
+            657.6,
+            882.7,
+            862.0
+          ],
+          "frog_bounds_px": [
+            480.2,
+            131.5,
+            1441.5,
+            764.0
+          ],
+          "leaf_exit_px": [
+            1068.6,
+            195.1
+          ],
+          "probe_counts": {
+            "samples": 185,
+            "clear": 185,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 185,
+            "clear_on_screen": 185
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 81,
+          "width_height_px": [
+            153.0,
+            194.1
+          ],
+          "projected_bounds_px": [
+            729.7,
+            659.4,
+            882.7,
+            853.5
+          ],
+          "frog_bounds_px": [
+            488.7,
+            150.7,
+            1442.8,
+            768.3
+          ],
+          "leaf_exit_px": [
+            1067.8,
+            177.7
+          ],
+          "probe_counts": {
+            "samples": 205,
+            "clear": 205,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 205,
+            "clear_on_screen": 205
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 98,
+          "width_height_px": [
+            122.2,
+            149.9
+          ],
+          "projected_bounds_px": [
+            751.5,
+            715.5,
+            873.7,
+            865.3
+          ],
+          "frog_bounds_px": [
+            486.4,
+            135.9,
+            1444.3,
+            760.4
+          ],
+          "leaf_exit_px": [
+            1068.7,
+            180.5
+          ],
+          "probe_counts": {
+            "samples": 268,
+            "clear": 209,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 59,
+            "rim": 0,
+            "on_screen": 268,
+            "clear_on_screen": 209
+          },
+          "clear_fraction": 0.78,
+          "in_frame_clear_fraction": 0.78,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 1,
+          "frame": 110,
+          "width_height_px": [
+            137.1,
+            149.5
+          ],
+          "projected_bounds_px": [
+            712.8,
+            693.6,
+            849.8,
+            843.1
+          ],
+          "frog_bounds_px": [
+            483.8,
+            130.9,
+            1441.6,
+            767.6
+          ],
+          "leaf_exit_px": [
+            1073.8,
+            198.9
+          ],
+          "probe_counts": {
+            "samples": 235,
+            "clear": 235,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 235,
+            "clear_on_screen": 235
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 4,
+          "frame": 198,
+          "width_height_px": [
+            133.0,
+            182.7
+          ],
+          "projected_bounds_px": [
+            914.8,
+            289.6,
+            1047.7,
+            472.2
+          ],
+          "frog_bounds_px": [
+            478.2,
+            139.8,
+            1434.8,
+            778.6
+          ],
+          "leaf_exit_px": [
+            1063.3,
+            177.4
+          ],
+          "probe_counts": {
+            "samples": 233,
+            "clear": 233,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 233,
+            "clear_on_screen": 233
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 4,
+          "frame": 199,
+          "width_height_px": [
+            135.2,
+            183.9
+          ],
+          "projected_bounds_px": [
+            910.8,
+            295.8,
+            1046.0,
+            479.7
+          ],
+          "frog_bounds_px": [
+            478.2,
+            139.9,
+            1434.8,
+            778.7
+          ],
+          "leaf_exit_px": [
+            1064.1,
+            173.2
+          ],
+          "probe_counts": {
+            "samples": 227,
+            "clear": 227,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 227,
+            "clear_on_screen": 227
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 5,
+          "frame": 199,
+          "width_height_px": [
+            207.9,
+            150.4
+          ],
+          "projected_bounds_px": [
+            881.4,
+            145.6,
+            1089.3,
+            296.0
+          ],
+          "frog_bounds_px": [
+            478.2,
+            139.9,
+            1434.8,
+            778.7
+          ],
+          "leaf_exit_px": [
+            1064.1,
+            173.2
+          ],
+          "probe_counts": {
+            "samples": 204,
+            "clear": 204,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 204,
+            "clear_on_screen": 204
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 4,
+          "frame": 208,
+          "width_height_px": [
+            140.7,
+            181.1
+          ],
+          "projected_bounds_px": [
+            837.0,
+            358.1,
+            977.7,
+            539.2
+          ],
+          "frog_bounds_px": [
+            475.9,
+            144.5,
+            1433.9,
+            782.2
+          ],
+          "leaf_exit_px": [
+            1066.4,
+            177.6
+          ],
+          "probe_counts": {
+            "samples": 219,
+            "clear": 219,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 219,
+            "clear_on_screen": 219
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 4,
+          "frame": 232,
+          "width_height_px": [
+            195.5,
+            162.8
+          ],
+          "projected_bounds_px": [
+            724.6,
+            579.9,
+            920.2,
+            742.8
+          ],
+          "frog_bounds_px": [
+            475.4,
+            149.1,
+            1434.0,
+            780.9
+          ],
+          "leaf_exit_px": [
+            1067.5,
+            178.1
+          ],
+          "probe_counts": {
+            "samples": 217,
+            "clear": 217,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 217,
+            "clear_on_screen": 217
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 4,
+          "frame": 237,
+          "width_height_px": [
+            176.8,
+            123.3
+          ],
+          "projected_bounds_px": [
+            721.2,
+            684.5,
+            898.0,
+            807.8
+          ],
+          "frog_bounds_px": [
+            475.4,
+            149.4,
+            1433.9,
+            780.8
+          ],
+          "leaf_exit_px": [
+            1067.5,
+            178.1
+          ],
+          "probe_counts": {
+            "samples": 223,
+            "clear": 223,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 223,
+            "clear_on_screen": 223
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 4,
+          "frame": 247,
+          "width_height_px": [
+            161.6,
+            161.6
+          ],
+          "projected_bounds_px": [
+            731.1,
+            724.0,
+            892.7,
+            885.6
+          ],
+          "frog_bounds_px": [
+            476.3,
+            151.9,
+            1433.9,
+            781.3
+          ],
+          "leaf_exit_px": [
+            1067.5,
+            178.1
+          ],
+          "probe_counts": {
+            "samples": 228,
+            "clear": 228,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 228,
+            "clear_on_screen": 228
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        },
+        {
+          "rabbit": 4,
+          "frame": 260,
+          "width_height_px": [
+            159.7,
+            160.4
+          ],
+          "projected_bounds_px": [
+            726.5,
+            731.1,
+            886.2,
+            891.5
+          ],
+          "frog_bounds_px": [
+            476.8,
+            153.4,
+            1433.1,
+            785.1
+          ],
+          "leaf_exit_px": [
+            1067.5,
+            178.1
+          ],
+          "probe_counts": {
+            "samples": 181,
+            "clear": 181,
+            "leaf": 0,
+            "frog": 0,
+            "rabbit": 0,
+            "rim": 0,
+            "on_screen": 181,
+            "clear_on_screen": 181
+          },
+          "clear_fraction": 1.0,
+          "in_frame_clear_fraction": 1.0,
+          "foreground_glass_rim_fraction": 0.0
+        }
+      ],
+      "entry_framing": {
+        "first_frame_with_a_mesh_vertex_in_view": 8,
+        "first_frame_showing_complete_body": 20,
+        "sampled_frog_bounds_px": {
+          "0": [
+            50.4,
+            -1199.9,
+            1454.1,
+            -131.7
+          ],
+          "6": [
+            149.4,
+            -1058.1,
+            1480.6,
+            -50.0
+          ],
+          "12": [
+            284.1,
+            -666.5,
+            1459.4,
+            231.9
+          ],
+          "18": [
+            422.1,
+            -167.6,
+            1411.6,
+            603.3
+          ],
+          "24": [
+            498.9,
+            223.8,
+            1374.9,
+            909.6
+          ],
+          "34": [
+            500.1,
+            240.0,
+            1384.0,
+            917.9
+          ],
+          "72": [
+            485.6,
+            102.7,
+            1441.9,
+            765.8
+          ],
+          "143": [
+            495.2,
+            138.9,
+            1446.1,
+            762.4
+          ]
+        }
+      }
+    }
+  }
+}

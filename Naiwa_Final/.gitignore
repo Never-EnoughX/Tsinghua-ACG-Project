@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+.taichi-cache/
+.film-work/
+.render_frames/
+replay/
+*.blend1
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk

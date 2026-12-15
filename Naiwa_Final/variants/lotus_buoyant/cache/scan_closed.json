@@ -1,0 +1,35 @@
+{
+  "source_vertices": 35947,
+  "source_triangles": 69451,
+  "closed_vertices": 36349,
+  "closed_triangles": 70468,
+  "boundaries": [
+    {
+      "boundary_edges": 22,
+      "new_vertices": 12,
+      "patch_triangles": 44
+    },
+    {
+      "boundary_edges": 42,
+      "new_vertices": 25,
+      "patch_triangles": 90
+    },
+    {
+      "boundary_edges": 39,
+      "new_vertices": 106,
+      "patch_triangles": 249
+    },
+    {
+      "boundary_edges": 40,
+      "new_vertices": 100,
+      "patch_triangles": 238
+    },
+    {
+      "boundary_edges": 80,
+      "new_vertices": 159,
+      "patch_triangles": 396
+    }
+  ],
+  "boundaries_after": 0,
+  "original_coordinates_max_error": 0.0
+}

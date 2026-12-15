@@ -1,0 +1,18 @@
+{
+  "source": "Naiwa.obj",
+  "sha256": "bbe1a3074d1970b7ecbff85cdae54d0bbfde8e00f8adcc72ae6e6b7a4a1aa76d",
+  "shape": [
+    93,
+    145,
+    65
+  ],
+  "spacing": 0.024,
+  "vertices": 123436,
+  "polygons": 153136,
+  "surface_area": 11.129896528063014,
+  "volume_grid": 2.0854609920000002,
+  "low_y_leg_voxels": 6230,
+  "surface_ray_intersections": 11824,
+  "columns_with_secondary_x_winding": 0,
+  "method": "Exact nearest distance to original surface via triangle BVH; oriented ray crossings for sign with a transverse check on ambiguous columns; trilinear query grid in belly-up local XYZ."
+}
