@@ -2,6 +2,7 @@
 import numpy as np
 import taichi as ti
 from lotus_geometry import topology,stem_rest
+from stable_sums import fixed,UNIT
 
 @ti.func
 def clamp01(t):
@@ -49,8 +50,9 @@ class PlantContact:
         n=self.nleaf+self.ns
         self.xyz=ti.Vector.field(3,ti.f32,shape=n)
         self.previous=ti.Vector.field(3,ti.f32,shape=n)
-        self.fluid_delta=ti.Vector.field(3,ti.f32,shape=())
-        self.nodeJ=ti.Vector.field(3,ti.f32,shape=n)
+        dtype=ti.i64 if sim.stable else ti.f32
+        self.fluid_delta=ti.Vector.field(3,dtype,shape=())
+        self.nodeJ=ti.Vector.field(3,dtype,shape=n)
         self.minheight=ti.field(ti.f32,shape=())
         self.bins=ti.field(ti.i32,shape=self.grid)
         self.table=ti.field(ti.i32,shape=(*self.grid,self.capacity))
@@ -154,16 +156,26 @@ class PlantContact:
                 if gap<.00003:end+=(.00003-gap)*nn
                 self.sim.p[i]=end;self.sim.v[i]=v
                 J=self.mass*(v-old_v)
-                ti.atomic_add(self.fluid_delta[None],J)
-                for j in ti.static(range(3)):ti.atomic_add(self.nodeJ[ids[j]],-bary[j]*J)
+                if ti.static(self.sim.stable):
+                    if ti.abs(J).max()<=64.:
+                        ti.atomic_add(self.fluid_delta[None],fixed(J))
+                        for j in ti.static(range(3)):ti.atomic_add(self.nodeJ[ids[j]],fixed(-bary[j]*J))
+                    else:self.sim.reductions.error[None]=1
+                else:
+                    ti.atomic_add(self.fluid_delta[None],J)
+                    for j in ti.static(range(3)):ti.atomic_add(self.nodeJ[ids[j]],-bary[j]*J)
                 ti.atomic_add(self.hits[ti.cast(part>=self.nt,ti.i32)],1)
 
     def collide(self,new,dt):
         def merge(p):return np.ascontiguousarray(np.vstack((p['vertices'],p['stem'])),dtype=np.float32)
         self.previous.from_numpy(merge(self.old_xyz));self.xyz.from_numpy(merge(new));self.old_xyz=new
         self.bins.fill(0);self.overflow.fill(0);self.minheight.fill(1000.)
-        self.hits.fill(0);self.nodeJ.fill(0.);self.fluid_delta.fill(0.)
+        self.hits.fill(0);self.nodeJ.fill(0);self.fluid_delta.fill(0)
         self.scatter_shapes();self.resolve(dt)
         if self.overflow[None]:raise ValueError('Plant swept collision bins need more capacity')
         impulses=self.nodeJ.to_numpy()
-        return impulses[:self.nleaf],impulses[self.nleaf:],self.hits.to_numpy(),self.fluid_delta.to_numpy()
+        fluid=self.fluid_delta.to_numpy()
+        if self.sim.stable:
+            impulses=(impulses*UNIT).astype(np.float32)
+            fluid=(fluid*UNIT).astype(np.float32)
+        return impulses[:self.nleaf],impulses[self.nleaf:],self.hits.to_numpy(),fluid

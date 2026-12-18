@@ -7,6 +7,7 @@ import numpy as np
 import bunny_contact as base
 from bunny_contact import HERE, DEPARTURE, G, TARGETS, Belly, matrix, quat_product, spin
 from tank_bounds import HALF_X,HALF_Y,BOTTOM,RIM_HEIGHT
+from contact_guard import nearest_torso_sample, visible_scan, submerged_vertices
 
 REGIONS = ('hindquarters', 'forepaws_chest', 'ventral_base', 'left_flank', 'right_flank', 'head_ears')
 TISSUE_PITCH=.055
@@ -21,6 +22,8 @@ RATE_GAIN=7.
 RATE_TIME=.16
 MODE_INERTIA_SCALE=2.5
 ROLLING_SCALE=.74
+CONTACT_SKIN=.0015
+SCAN_CLEARANCE=.0012
 
 
 def anatomical_regions(p):
@@ -97,6 +100,12 @@ class ElasticSkin(Belly):
     def local_field(self):
         return (self.Bx@self.d@self.By.T)*self.weight
 
+    def support_ceiling(self):
+        """Conservative upper bound of the live bilinear collision surface."""
+        if not hasattr(self,'basis_bound'):
+            self.basis_bound=np.max(np.abs(self.grid_basis),axis=(0,1))
+        return float(np.max(self.grid[:,:,0])+self.basis_bound@np.abs(self.q)+CONTACT_SKIN)
+
     def step(self,dt):
         if RATE_GAIN:
             a=np.exp(-dt/RATE_TIME)
@@ -169,20 +178,53 @@ class Figurine(base.Toy):
         self.L+=cross(arm,j)
         self.omega=self.inv_world@self.L
 
-    def contact(self,body,belly,t):
+    def contact(self,body,belly,t,support_tree=None,step_dt=None,support_method='bvh'):
+        if support_tree is not None and (step_dt is None or not 0. < step_dt < np.inf):
+            raise ValueError('Exact support requires the positive rigid-body substep duration')
         p,q=body.pose();R=matrix(q)
         center=(self.p-p)@R
-        if not self.active or not -.24<center[2]<1.12 or np.any(abs(center[:2]-[0.,.10])>[1.03,.86]):
+        if not self.active or center[2]<=-.24 or np.any(abs(center[:2]-[0.,.10])>[1.03,.86]):
+            return 0.,1.
+        # Sweep the *posed scan* down to its bounding sphere, including ears
+        # and feet when tilted. A fixed origin-height gate misses first impact.
+        if (self.center-p)@R[:,2]-self.reach>belly.support_ceiling():
             return 0.,1.
         points=self.points(p,R)
+        # The same indexed surface must contribute normal impulses and
+        # positional constraints. This is especially important when a narrow
+        # part of the scan rolls between sparse contact samples.
+        resting=False
+        exact=False
+        if support_tree is not None:
+            # A closest vertex is a persistent contact only if the relative
+            # footprint travels less than the contact skin in a step. Adding
+            # a sticking point while rolling can spuriously brake a tumble.
+            drift=self.v-body.velocity-cross(body.omega,self.center-body.center_of_mass)
+            tangent=drift-(drift@R[:,2])*R[:,2]
+            speed=np.linalg.norm(tangent)+self.radius*np.linalg.norm(self.omega-body.omega)
+            resting=speed*step_dt < CONTACT_SKIN-SCAN_CLEARANCE
+            from support_search import SurfaceBounds
+            height=belly.grid[:,:,0]+np.einsum('ijk,k->ij',belly.grid_basis,belly.q)
+            surface=SurfaceBounds(height,belly.origin,belly.dx,make_tiles=support_method=='bvh')
+            transform=self.rot.T@R
+            depth,idx,_,_,_=support_tree.query(surface,transform,center,max(.75,center[2]),support_method)
+            if idx>=0 and -.095<=depth<CONTACT_SKIN:
+                points=np.vstack((points,center+support_tree.points[idx]@transform))
+                exact=True
         f,corners,inside=belly.geometry(points[:,:2]);coeff=np.r_[1.,belly.q]
         gap=np.where(inside,points[:,2]-f@coeff,np.inf)
         k=int(np.argmin(gap));minimum=float(gap[k])
-        if minimum>.0015 or minimum<-.095:
+        if minimum>=CONTACT_SKIN or minimum<-.095:
             return 0.,minimum
         # Up to five spatially separated feet, haunches or flank points may
         # carry load simultaneously; the scan is sampled over its entire surface.
-        candidates=np.flatnonzero(gap < .0015)
+        candidates=np.flatnonzero(gap < CONTACT_SKIN)
+        # A single travelling extremum is a kinetic contact. It receives
+        # normal and sliding impulses, without a broad sticking patch that
+        # would prevent rolling. The existing multi-point footprint carries
+        # static friction and the finite-area rolling moment.
+        sliding_tip=exact and not resting and len(candidates)==1
+        friction=.48 if sliding_tip else 1.45
         candidates=candidates[np.argsort(gap[candidates])]
         chosen=[]
         for i in candidates:
@@ -229,6 +271,8 @@ class Figurine(base.Toy):
         indentation=max(0.,-float(np.min(np.sum(belly.d.ravel()[ids]*weights,axis=1))))
         patch=ROLLING_SCALE*min(.149,.021+1.25*np.sqrt(self.radius*indentation)
                   +.110*max(vcontact/(vcontact+.70),approach_spin/(approach_spin+3.0)))
+        if sliding_tip:
+            patch=min(patch,belly.dx)
         for sweep in range(8):
             order=range(len(chosen)) if sweep%2==0 else reversed(range(len(chosen)))
             for i in order:
@@ -241,7 +285,7 @@ class Figurine(base.Toy):
                     d=vt/speed
                     target=tangent_impulses[i]-vt/stiffness(i,d)
                     magnitude=np.linalg.norm(target)
-                    target*=min(1.,1.45*new/max(magnitude,1.e-12))
+                    target*=min(1.,friction*new/max(magnitude,1.e-12))
                     apply(i,target-tangent_impulses[i]);tangent_impulses[i]=target
             # Solve the finite-footprint rolling torque together with sticking.
             # A point constraint solved in isolation spuriously converts all
@@ -313,7 +357,8 @@ class RigidSimulation:
         with np.load(HERE/'cache/scan_closed.npz') as closed:
             belly.scan=closed['vertices']
             self.center,self.tensor=scan_moments(belly.scan,closed['faces'])
-        self.sites=scan_sites(belly.scan)
+        from contact_guard import surface
+        self.sites=scan_sites(belly.scan[surface()[0]])
         self.regions=anatomical_regions(belly.scan)
         with np.load(HERE/'cache/bunny_fluid_skin.npz') as cache:
             inside=np.argwhere(cache['sdf']<0)
@@ -377,15 +422,25 @@ class RigidSimulation:
                 toy.L+=dt*np.cross(arms,force).sum(axis=0);toy.omega=toy.inv_world@toy.L
         if toy.center[2]>BOTTOM+reach and abs(toy.center[0])<HALF_X-reach and abs(toy.center[1])<HALF_Y-reach:
             return
-        points=toy.hull@R.T+toy.p
+        self.glass_contacts(toy)
+
+    def glass_contacts(self,toy,residual_only=False):
+        # Re-test after a pair or body position correction as well. A reduced
+        # hull can miss fine extremes of the ears near the glass.
+        reach=toy.reach+.005
+        if not toy.active or toy.center[2]>RIM_HEIGHT+reach:return
+        if toy.center[2]>BOTTOM+reach and abs(toy.center[0])<HALF_X-reach and abs(toy.center[1])<HALF_Y-reach:return
+        points=visible_scan(toy)@toy.rot.T+toy.p
+        sides=submerged_vertices(points,RIM_HEIGHT)
         for k,(direction,height) in enumerate(((np.array([0,0,1.]),BOTTOM),
                 (np.array([1.,0,0]),-HALF_X),(np.array([-1.,0,0]),-HALF_X),
                 (np.array([0,1.,0]),-HALF_Y),(np.array([0,-1.,0]),-HALF_Y))):
-            consider=points if k==0 else points[points[:,2]<RIM_HEIGHT]
+            consider=points if k==0 else sides
             if not len(consider):continue
             if k and toy.center@direction<height-.10:continue
             distance=consider@direction-height
             kmin=np.argmin(distance);gap=distance[kmin]
+            if residual_only and gap>=0.:continue
             if gap>.0007:continue
             if k==0:
                 self.floor_support(toy,consider,distance)
@@ -399,7 +454,10 @@ class RigidSimulation:
                 d=tangent/speed;ax=cross(arm,d)
                 impulse-=min(.55*J,speed/(1/toy.mass+ax@toy.inv_world@ax))*d
             toy.impulse(impulse,arm)
-            toy.center+=max(0.,.0001-gap)*n;toy.refresh()
+            correction=max(0.,.0001-gap)*n
+            toy.center+=correction;toy.refresh()
+            if sides is not points:sides+=correction
+            points+=correction
             toy.boundary_touches[k]+=1
 
     @staticmethod
@@ -448,8 +506,10 @@ class RigidSimulation:
         uv=(relative[:2]-belly.origin)/belly.dx
         ind=np.clip(uv.astype(int),0,np.array(belly.weight.shape)-1)
         if relative[2]>.19 and belly.weight[tuple(ind)]>.17:return
-        world=toy.sites@toy.rot.T+toy.p;local=(world-p)@Rf
         grid=self.side_sdf;origin=self.side_origin;dx=self.side_dx
+        site=nearest_torso_sample(toy,Rf,p,grid,origin,dx,.003)
+        if site is None:return
+        world=(site@toy.rot.T+toy.p)[None,:];local=(world-p)@Rf
         cells=(local-origin)/dx
         eligible=np.all((cells>=0)&(cells<np.array(grid.shape)-1),axis=1)
         if not eligible.any():return
@@ -563,7 +623,14 @@ class RigidSimulation:
                 'bunny_inertia':np.array([t.inertia for t in self.rigid]),
                 'bunny_displacement_m3':base.unit_scan_volume()*base.RADII**3,
                 'bunny_mean_density_kg_m3':np.array([t.mass for t in self.rigid])/(base.unit_scan_volume()*base.RADII**3)}
-        # Reconstruct the posed collision boundary on the rendered full scan.
+        if self.live_water:
+            # Coupled runs project constraints at the physical substep
+            # before saving positions. Never apply an output-time offset.
+            if np.any(data['bunny_surface_offset']):
+                raise ValueError('Live body pose differs from the final mechanical boundary')
+            data['rabbit_sub_surface_offset']=np.zeros_like(data['rabbit_sub_pos'])
+            return data
+        # Earlier standalone trials reconstructed the posed collision boundary on the full scan.
         # The pressure solver and artist mesh must see the same projection
         # and surface velocity between display samples. The original integrated
         # COM can always be recovered by subtracting this saved offset.
@@ -583,8 +650,13 @@ class RigidSimulation:
         summary['model']='Six-DOF uniform molded scanned shell, tensor integrated over original triangles, inertial world angular momentum, unilateral multipoint contact and Coulomb friction, paired contact torque, rolling resistance at a finite compressed footprint, damped cubic-spline tissue on the six-mode elastic membrane, and floating-body reactions.'
         summary['bunny_displacement_m3']=data['bunny_displacement_m3'].tolist()
         summary['bunny_mean_density_kg_m3']=data['bunny_mean_density_kg_m3'].tolist()
-        summary['initial_spin_world_rad_s']=INITIAL_SPIN.tolist()
-        summary['scene_landing_reference_xy']=TARGETS.tolist()
+        if self.live_water:
+            summary.pop('initial_spin_world_rad_s',None)
+            summary.pop('scene_landing_reference_xy',None)
+            summary['release_model']='Gravity release from rest above a moving blade. See lotus_contact_events for measured launch and departure data.'
+        else:
+            summary['initial_spin_world_rad_s']=INITIAL_SPIN.tolist()
+            summary['scene_landing_reference_xy']=TARGETS.tolist()
         summary['tissue']={'node_pitch':TISSUE_PITCH,'node_mass':TISSUE_MASS,'foundation':TISSUE_K,
                            'cubic_foundation':TISSUE_CUBIC,'damping':TISSUE_DAMP,'tension':TISSUE_TENSION,
                            'maxwell_stiffness_ratio':RATE_GAIN,'stress_relaxation_seconds':RATE_TIME,
@@ -608,11 +680,21 @@ class RigidSimulation:
             e['final_support_longitudinal_fraction']=float(data['support_span'][-1,j,3])
             e['final_body_quaternion_wxyz']=data['bunny_quat'][-1,j].tolist()
             flight=(data['time']>=DEPARTURE[j]+1/base.FPS)&(data['time']<e['first_contact']-.5/base.FPS)
-            if flight.any():
+            if self.live_water:
+                # The interval from release to belly contact includes
+                # external impulses from the blade. Free intervals are
+                # classified by summarize_lotus_contact from the load log.
+                e.pop('free_flight_angular_momentum_max_deviation',None)
+                e.pop('max_render_correction',None)
+                e['peak_sampled_constraint_projection_m']=float(data['skin_lift'][:,j].max())
+                e['end_world_center']=data['bunny_com'][-1,j].tolist()
+            elif flight.any():
                 L=data['bunny_angular_momentum'][flight,j]
                 e['free_flight_angular_momentum_max_deviation']=float(np.max(np.linalg.norm(L-L[0],axis=1)))
             e['tank_contact_microsteps']=data['tank_contact_steps'][-1,j].tolist()
-            e['final_clearance_per_region']=dict(zip(REGIONS,data['region_clearance'][-1,j].tolist()))
+            # No projection onto the belly exists for off-body regions.
+            e['final_clearance_per_region']={name:float(value) if np.isfinite(value) else None
+                                              for name,value in zip(REGIONS,near)}
 
 
 direction_id=np.arange(64)

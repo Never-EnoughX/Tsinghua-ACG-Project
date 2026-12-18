@@ -77,6 +77,8 @@ def finish_optics(src,dest):
             except OSError:shutil.copyfile(source,other)
             row['file']=target
     (dest/'manifest.json').write_text(json.dumps(ready,indent=2),encoding='utf8')
+    subprocess.run([blender,'-b','--factory-startup','--python-exit-code','1','-P',
+                    str(HERE/'refine_entry_contact.py'),'--','--cache',str(dest)],check=True)
     keys=('lotus.npz','manifest.json','plant_restart.npz','body_coupled.npz','plant_exchange.npz')
     stamp={name:hashlib.sha256((dest/name).read_bytes()).hexdigest() for name in keys}
     (dest/'lotus_ready.json').write_text(json.dumps(stamp,indent=2),encoding='utf8')

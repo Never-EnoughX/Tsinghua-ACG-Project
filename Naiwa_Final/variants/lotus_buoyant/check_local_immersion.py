@@ -31,6 +31,12 @@ def upper_water(xyz, faces, probes):
     lo,hi=tri[:,:,:2].min(1),tri[:,:,:2].max(1)
     bins=np.floor(probes[:,:2]/.045).astype(int)
     cells,inv=np.unique(bins,axis=0,return_inverse=True)
+    # Cull once against the union of all requested bins. The per-bin test
+    # remains exactly the same, including triangles crossing a cell edge.
+    low=.045*cells.min(axis=0)
+    high=.045*cells.max(axis=0)+.045
+    keep=np.all((hi>=low)&(lo<=high),axis=1)
+    tri,lo,hi=tri[keep],lo[keep],hi[keep]
     level=np.full(len(probes),-np.inf)
     for i,cell in enumerate(cells):
         ids=np.flatnonzero(inv==i); cmin=.045*cell;cmax=cmin+.045
@@ -58,6 +64,8 @@ def main(track,raw,rabbit,first,last,output):
     with np.load(HERE/'cache/scan_closed.npz') as f:vertices=f['vertices'].astype(float)
     with np.load(track) as f:
         p=f['bunny_pos'][:,rabbit-1];q=f['bunny_quat'][:,rabbit-1];r=float(f['bunny_radius'][rabbit-1]);times=f['time']
+        if not 0<=first<=last<len(times) or not np.all(f['bunny_visible'][first:last+1,rabbit-1]):
+            raise ValueError('Select a nonempty range of visible poses')
     rows=[]
     for i in range(first,last+1):
         wp=vertices@matrix(q[i]).T*r+p[i]

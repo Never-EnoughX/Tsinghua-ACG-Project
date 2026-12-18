@@ -46,8 +46,8 @@
       "faces": 4512,
       "frames": 325,
       "face_and_uv_sha256": "ce3d322aefaad9f56b3ff360f0a51da0253629b724304b4d89352b12ba89db39",
-      "minimum_area_ratio": 0.9619574887564633,
-      "maximum_first_edge_ratio": 1.0340381634107825,
+      "minimum_area_ratio": 0.9619584155198238,
+      "maximum_first_edge_ratio": 1.03890704991998,
       "samples": [
         {
           "frame": 0,
@@ -66,8 +66,8 @@
         },
         {
           "frame": 29,
-          "min_area_ratio": 0.9983403087165407,
-          "max_edge_ratio": 1.004699166946933
+          "min_area_ratio": 0.9983274330044332,
+          "max_edge_ratio": 1.005505752824413
         },
         {
           "frame": 324,
@@ -76,10 +76,10 @@
         }
       ],
       "reversed_face_samples": 0,
-      "min_cosine_in_material_frame": 0.9955070120913629,
-      "min_edge_ratio": 0.9571979293135414,
-      "max_edge_ratio": 1.0327951997863682,
-      "file_sha256": "834478fc609081a40b8ab7b7b4105aed4e35774b6b98e4f2b97ff92960139dff"
+      "min_cosine_in_material_frame": 0.9955072449174511,
+      "min_edge_ratio": 0.9571986253811489,
+      "max_edge_ratio": 1.0412279812151897,
+      "file_sha256": "de25295d5385721a191d4ad2a24806e486f4d08b4dab951032272b0cc76d54f9"
     }
   ],
   "join": {

@@ -1,0 +1,394 @@
+{
+  "scope": "Identical full-resolution 3D glass tank, floating frog frozen for one 1/192s step at the start of the rabbit shot; FP32, exact 52 iterations, same marker positions, velocities and pressure. I/O, JIT, rendering and mechanical CPU work excluded. Stage profile collected separately. Particle comparisons use every 61st marker; all gauge and pressure cells are compared.",
+  "algorithm": "Classify solid/free-surface neighbors and cache the pressure diagonal once per physical step. Clear exterior pressure buffers once. All 52 Jacobi sweeps then accumulate neighboring floating point pressures in the original order, with the same boundary conditions.",
+  "archive_labels": {
+    "dense": "reference six neighbor reclassifications per pressure cell per sweep",
+    "blocks": "production cached stencil and zeroed nonfluid buffers"
+  },
+  "runs": {
+    "cpu1": {
+      "backend": "cpu1",
+      "threads": 1,
+      "device": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+      "taichi": [
+        1,
+        7,
+        4
+      ],
+      "platform": "Windows-10-10.0.26200-SP0",
+      "checkpoint_sha256": "6eeb5bafe662eb44441c2e444faf5836e0773e153befb59bad7628985eae2a33",
+      "markers": 2983160,
+      "shape": [
+        122,
+        94,
+        150
+      ],
+      "dt": 0.005208333333333333,
+      "dtype": "float32",
+      "pressure_iterations": 52,
+      "stage_order": [
+        "particle_to_grid",
+        "grid_forces",
+        "pressure_52",
+        "projection",
+        "grid_to_particle"
+      ],
+      "measurements": {
+        "dense": {
+          "warmup": 1,
+          "seconds": [
+            1.7951151002198458,
+            1.8228114997036755,
+            1.9454100001603365,
+            1.7784007000736892,
+            1.8220366002060473
+          ],
+          "median": 1.8220366002060473,
+          "profile_seconds": {
+            "particle_to_grid": 0.911597799975425,
+            "grid_forces": 0.05092420009896159,
+            "pressure_52": 0.49558759992942214,
+            "projection": 0.021575999911874533,
+            "grid_to_particle": 0.3858460998162627
+          }
+        },
+        "blocks": {
+          "warmup": 1,
+          "seconds": [
+            1.8014924000017345,
+            1.978629000019282,
+            1.7051897998899221,
+            1.8391448999755085,
+            1.888770299963653
+          ],
+          "median": 1.8391448999755085,
+          "profile_seconds": {
+            "particle_to_grid": 0.9756293999962509,
+            "grid_forces": 0.058749299962073565,
+            "pressure_52": 0.5619108001701534,
+            "projection": 0.022037799935787916,
+            "grid_to_particle": 0.3342637000605464
+          }
+        }
+      }
+    },
+    "cpuN": {
+      "backend": "cpuN",
+      "threads": 12,
+      "device": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+      "taichi": [
+        1,
+        7,
+        4
+      ],
+      "platform": "Windows-10-10.0.26200-SP0",
+      "checkpoint_sha256": "6eeb5bafe662eb44441c2e444faf5836e0773e153befb59bad7628985eae2a33",
+      "markers": 2983160,
+      "shape": [
+        122,
+        94,
+        150
+      ],
+      "dt": 0.005208333333333333,
+      "dtype": "float32",
+      "pressure_iterations": 52,
+      "stage_order": [
+        "particle_to_grid",
+        "grid_forces",
+        "pressure_52",
+        "projection",
+        "grid_to_particle"
+      ],
+      "measurements": {
+        "dense": {
+          "warmup": 1,
+          "seconds": [
+            0.3265117001719773,
+            0.3275586999952793,
+            0.33683939976617694,
+            0.3281237999908626,
+            0.33788419980555773
+          ],
+          "median": 0.3281237999908626,
+          "profile_seconds": {
+            "particle_to_grid": 0.14128939993679523,
+            "grid_forces": 0.010340299922972918,
+            "pressure_52": 0.11535899993032217,
+            "projection": 0.004937500227242708,
+            "grid_to_particle": 0.05378479976207018
+          }
+        },
+        "blocks": {
+          "warmup": 1,
+          "seconds": [
+            0.3229827000759542,
+            0.3233161997050047,
+            0.35669100005179644,
+            0.32658859994262457,
+            0.3551167002879083
+          ],
+          "median": 0.32658859994262457,
+          "profile_seconds": {
+            "particle_to_grid": 0.1543180998414755,
+            "grid_forces": 0.010003400035202503,
+            "pressure_52": 0.10425669979304075,
+            "projection": 0.004700600169599056,
+            "grid_to_particle": 0.05684079974889755
+          }
+        }
+      }
+    },
+    "cuda": {
+      "backend": "cuda",
+      "threads": null,
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "taichi": [
+        1,
+        7,
+        4
+      ],
+      "platform": "Windows-10-10.0.26200-SP0",
+      "checkpoint_sha256": "6eeb5bafe662eb44441c2e444faf5836e0773e153befb59bad7628985eae2a33",
+      "markers": 2983160,
+      "shape": [
+        122,
+        94,
+        150
+      ],
+      "dt": 0.005208333333333333,
+      "dtype": "float32",
+      "pressure_iterations": 52,
+      "stage_order": [
+        "particle_to_grid",
+        "grid_forces",
+        "pressure_52",
+        "projection",
+        "grid_to_particle"
+      ],
+      "measurements": {
+        "dense": {
+          "warmup": 1,
+          "seconds": [
+            0.19518599985167384,
+            0.19207590026780963,
+            0.18639579974114895,
+            0.18342729983851314,
+            0.19603730039671063
+          ],
+          "median": 0.19207590026780963,
+          "profile_seconds": {
+            "particle_to_grid": 0.06309180008247495,
+            "grid_forces": 0.0192370000295341,
+            "pressure_52": 0.0721383998170495,
+            "projection": 0.0032504997216165066,
+            "grid_to_particle": 0.030820099636912346
+          }
+        },
+        "blocks": {
+          "warmup": 1,
+          "seconds": [
+            0.1704694996587932,
+            0.17620210023596883,
+            0.1623243996873498,
+            0.17164770001545548,
+            0.17685709986835718
+          ],
+          "median": 0.17164770001545548,
+          "profile_seconds": {
+            "particle_to_grid": 0.06387660000473261,
+            "grid_forces": 0.018748499918729067,
+            "pressure_52": 0.06108700018376112,
+            "projection": 0.005237500183284283,
+            "grid_to_particle": 0.031304999720305204
+          }
+        }
+      }
+    }
+  },
+  "errors": {
+    "cpu1_dense vs cpu1_dense": {
+      "p": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      },
+      "v": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      },
+      "pressure": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      },
+      "height": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      }
+    },
+    "cpu1_blocks vs cpu1_dense": {
+      "p": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      },
+      "v": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      },
+      "pressure": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      },
+      "height": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      }
+    },
+    "cpuN_dense vs cpuN_dense": {
+      "p": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      },
+      "v": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      },
+      "pressure": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      },
+      "height": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      }
+    },
+    "cpuN_dense vs cpu1_dense": {
+      "p": {
+        "max_abs": 2.384185791015625e-07,
+        "rmse": 2.7394969229224475e-09
+      },
+      "v": {
+        "max_abs": 4.470348358154297e-07,
+        "rmse": 3.417373909210549e-08
+      },
+      "pressure": {
+        "max_abs": 9.5367431640625e-07,
+        "rmse": 3.094894514772175e-08
+      },
+      "height": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      }
+    },
+    "cpuN_blocks vs cpuN_dense": {
+      "p": {
+        "max_abs": 2.384185791015625e-07,
+        "rmse": 1.361975620488737e-09
+      },
+      "v": {
+        "max_abs": 4.1350722312927246e-07,
+        "rmse": 1.7070272267547907e-08
+      },
+      "pressure": {
+        "max_abs": 7.152557373046875e-07,
+        "rmse": 1.4831803874627787e-08
+      },
+      "height": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      }
+    },
+    "cpuN_blocks vs cpu1_dense": {
+      "p": {
+        "max_abs": 2.384185791015625e-07,
+        "rmse": 2.8415330841912657e-09
+      },
+      "v": {
+        "max_abs": 4.544854164123535e-07,
+        "rmse": 3.429995296684521e-08
+      },
+      "pressure": {
+        "max_abs": 9.5367431640625e-07,
+        "rmse": 3.099968225348005e-08
+      },
+      "height": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      }
+    },
+    "cuda_dense vs cuda_dense": {
+      "p": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      },
+      "v": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      },
+      "pressure": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      },
+      "height": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      }
+    },
+    "cuda_dense vs cpu1_dense": {
+      "p": {
+        "max_abs": 2.384185791015625e-07,
+        "rmse": 6.2319394979544036e-09
+      },
+      "v": {
+        "max_abs": 1.9192229956388474e-06,
+        "rmse": 1.0776874216569592e-07
+      },
+      "pressure": {
+        "max_abs": 4.76837158203125e-06,
+        "rmse": 1.2184011334314962e-06
+      },
+      "height": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      }
+    },
+    "cuda_blocks vs cuda_dense": {
+      "p": {
+        "max_abs": 2.384185791015625e-07,
+        "rmse": 3.6689847463316452e-09
+      },
+      "v": {
+        "max_abs": 6.369082257151604e-07,
+        "rmse": 4.676864210773755e-08
+      },
+      "pressure": {
+        "max_abs": 9.5367431640625e-07,
+        "rmse": 4.2845784675648313e-08
+      },
+      "height": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      }
+    },
+    "cuda_blocks vs cpu1_dense": {
+      "p": {
+        "max_abs": 2.384185791015625e-07,
+        "rmse": 6.421730015420953e-09
+      },
+      "v": {
+        "max_abs": 1.9795261323451996e-06,
+        "rmse": 1.0775553247427756e-07
+      },
+      "pressure": {
+        "max_abs": 4.76837158203125e-06,
+        "rmse": 1.218241194117306e-06
+      },
+      "height": {
+        "max_abs": 0.0,
+        "rmse": 0.0
+      }
+    }
+  },
+  "cuda_dense_to_blocks_step": 1.1190123738944056,
+  "cpu1_to_cuda_optimized": 10.71464924848925,
+  "cpuN_to_cuda_optimized": 1.9026680806863006,
+  "cpu1_to_cpuN_optimized": 5.6313811942566625
+}

@@ -1,0 +1,70 @@
+{
+  "source_sha256": {
+    "contact": "7c001278e764c81f25cd5a75d2f9335ebe4f2140d0ba9e1e1bfeab37ee0d4b1c",
+    "blade": "de25295d5385721a191d4ad2a24806e486f4d08b4dab951032272b0cc76d54f9",
+    "forces": "194a660d4b763fb1ce413af62425747a026f355530f88b507e12413207b5b046",
+    "body": "84f117eb46e68dab0abdb6684d9dbeb8dff297b82f957ff64d6e356734f37bc0",
+    "plant": "7e38f4c89e77e502744b626808c7461a6883d13c2e092bc628332cec1f2c7014"
+  },
+  "states": 5185,
+  "sample_rate_hz": 384,
+  "substep_sha256": "44fb83f11238c85f3062ef26d7fafc221a734ba756fcb2b3b51ed4b7daba0f3d",
+  "max_absolute_errors": {
+    "rabbit_sub_com": 0.0,
+    "rabbit_sub_pos": 0.0,
+    "rabbit_sub_quat": 0.0,
+    "rabbit_sub_velocity": 0.0,
+    "rabbit_sub_omega": 0.0,
+    "body_position": 0.0,
+    "body_quat": 0.0,
+    "visible": 0.0,
+    "belly": 0.0,
+    "normal_impulse": 0.0,
+    "skin_lift": 0.0,
+    "leaf": 0.0
+  },
+  "maximum_split_lift_m": [
+    0.0012617958868991407,
+    0.0012600002336010873,
+    0.0012599958460274496,
+    0.002283949048284238,
+    0.0012622924596808127
+  ],
+  "summed_split_lift_m": [
+    0.041245615289724195,
+    0.03753575485059445,
+    0.05159138054953708,
+    0.3516491507364345,
+    0.4723664670294855
+  ],
+  "positive_lift_steps": [
+    162,
+    127,
+    76,
+    775,
+    1844
+  ],
+  "scope": "All mechanical samples. FLIP pressures and local incident planes are read as recorded. No time interpolation.",
+  "body": {
+    "source_sha256": "44fb83f11238c85f3062ef26d7fafc221a734ba756fcb2b3b51ed4b7daba0f3d",
+    "passed": true,
+    "strict_zero_crossings": true,
+    "tolerance_m": 0.0,
+    "maximum_separating_translation_upper_bound_m": 0.0,
+    "sampled_frames": 5185,
+    "exact_bvh_candidates": 4144,
+    "intersections": [],
+    "method": "All recorded visible physics poses. Exact triangle intersection with the deforming belly and the complete original body, eyes and mouth. Bbox and static XY tiles only remove disjoint triangles."
+  },
+  "blade": {
+    "source_sha256": "44fb83f11238c85f3062ef26d7fafc221a734ba756fcb2b3b51ed4b7daba0f3d",
+    "leaf_sha256": "44fb83f11238c85f3062ef26d7fafc221a734ba756fcb2b3b51ed4b7daba0f3d",
+    "exact_bvh_queries": 1713,
+    "recorded_frames": 5185,
+    "intersections": [],
+    "passed": true,
+    "sample_rate_hz": 384.00000000000546,
+    "method": "Closed Stanford triangles against moving physical leaf triangles. Triangle BVH after conservative bounding boxes."
+  },
+  "passed": true
+}

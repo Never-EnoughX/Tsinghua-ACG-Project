@@ -1,20 +1,21 @@
-# 固定俯拍版
+# 固定正俯拍
 
-[打开俯拍成片](Naiwa_Lotus_Buoyant_Overhead.mp4) · [打开侧面成片](Naiwa_Lotus_Buoyant_FixedSide.mp4)
+[打开俯拍](Naiwa_Lotus_Buoyant_Overhead.mp4)　[主片](Naiwa_Lotus_Buoyant_Showcase.mp4)　[侧面](Naiwa_Lotus_Buoyant_FixedSide.mp4)　[近景](Naiwa_Lotus_Buoyant_Detail.mp4)
 
-镜头位于玻璃缸正上方，垂直向下。俯拍便于跟踪兔子在荷叶、奶蛙与水面上的水平位移，以及波纹到达玻璃边界后的变化。需要查看兔子与水线的垂直距离时，可切换到同一时刻的侧面版。
+相机从上方垂直向下，便于跟踪荷叶到蛙腹的水平位移、兔子的滚落方向和波纹触及玻璃边界的过程。镜头方向和画幅固定，1280 × 720，Cycles 每像素最多 40 个样本。四部成片共用一条仿真记录和一组水面。物理过程长 19.5 秒，播放时长 24.375 秒。
 
-两部影片使用同一条仿真、同一组水面和同一播放时钟。每部共有468帧，画幅为1280 × 720。完整物理时间为19.5秒，以0.8倍速播放，时长24.375秒。播放到约10.73秒可找见1号自然滚入开放水域，约17.84秒可看5号撞到4号，约19.74秒可看4号滚入水中。
+- 约 10.31 秒，第 1 只自行滚入开放水域。
+- 约 17.84 秒，第 5 只撞到第 4 只。
+- 约 18.91 秒，第 4 只滚入开放水域。切到同一时刻的[侧面](Naiwa_Lotus_Buoyant_FixedSide.mp4)可以核对水线和深度。
 
-## 在本目录运行
+## 核对和重渲染
+
+在有全套水面缓存的独立副本中运行。环境变量和工具版本见[项目说明](README.md)。
 
 ```powershell
-$py = "$env:LOCALAPPDATA\NaiwaACG\runtime\Scripts\python.exe"
-$blender = "$env:ProgramFiles\Blender Foundation\Blender 5.2\blender.exe"
 & $py verify_overhead.py
-& $py render_overhead.py --blender $blender
-& $blender -b --factory-startup --python-exit-code 1 -P encode_overhead.py
-& $py verify_overhead.py --render-directory .render_work/overhead
+& $py produce.py --camera overhead --blender $blender
+& $blender -b --factory-startup --python-exit-code 1 -P check_workstation_playback.py -- --view overhead
 ```
 
-第一条命令读取本地 MP4 的实际采样时间，复核468条光学水面与渲染输入记录、固定机位及全部解码帧的画质报告。其余三条用于重新渲染俯拍、编码、逐帧回读以及复核新输出。集群分片渲染与合并使用 `cluster_overhead.py` 与 `cluster_overhead.sbatch`。完整的仿真参数、事件时刻与力学核查见[项目说明](README.md)。
+[相机范围](results/overhead_framing.json)　[编码核验](results/overhead_playback.json)　[本机逐帧复核](results/overhead_workstation_readback.json)

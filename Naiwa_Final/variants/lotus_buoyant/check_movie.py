@@ -14,17 +14,33 @@ sys.path.insert(0,str(HERE))
 from assemble_film import entry_frames
 
 
-def rgb(path):
-    im=bpy.data.images.load(str(path),check_existing=False)
+def rgb(path,*,native_box=None):
+    im=bpy.data.images.load(str(Path(path).resolve()),check_existing=False)
     w,h=im.size
     values=np.empty(w*h*4,np.float32)
     im.pixels.foreach_get(values)
-    sample=np.clip(values.reshape(h,w,4)[::4,::4,:3],0.,1.)
+    floating=im.is_float
+    pixels=values.reshape(h,w,4)
+    sample=np.clip(pixels[::4,::4,:3],0.,1.)
     bpy.data.images.remove(im)
-    return np.where(sample<=.0031308,12.92*sample,1.055*sample**(1/2.4)-.055)
+    def srgb(x):
+        # The byte buffer of an 8-bit PNG is already in file (sRGB)
+        # space in Blender 5.2. Only linear float buffers need conversion.
+        if floating:return np.where(x<=.0031308,12.92*x,1.055*x**(1/2.4)-.055)
+        return x
+    if native_box is None:return srgb(sample)
+    left,top,right,bottom=native_box
+    if not 0<=left<right<=w or not 0<=top<bottom<=h:
+        raise ValueError('Invalid native pixel rectangle')
+    native=np.clip(pixels[::-1][top:bottom,left:right,:3],0.,1.)
+    return srgb(sample),np.rint(srgb(native)*255.).astype(np.uint8)
 
 
 def check():
+    if not (HERE/'film.json').is_file():
+        # This checkout contains the continuous fixed-camera films.
+        from check_workstation_playback import run
+        return run('showcase')
     m=json.loads((HERE/"film.json").read_text(encoding="utf8"))
     timeline=json.loads((HERE/"results/lotus_timeline.json").read_text(encoding="utf8"))
     events=timeline["bunnies"]
@@ -45,13 +61,12 @@ def check():
         raise ValueError("Unexpected encoded frame count or fps")
     end=m["entry_frames"]
     frames={0,28,end-1,end,m["frames"]-1}
-    for event in events:
-        for key in ("spawn_s","leaf_touch_s","leaf_liftoff_s","belly_touch_s","substantial_immersion_s"):
-            t=event[key]
-            if t is not None:
-                frames.add(min(m["frames"]-1,round(t*m["fps"])))
-    for event in timeline["pair_impacts"]:
-        frames.add(min(m["frames"]-1,round(event["time_s"]*m["fps"])))
+    for entry in events+timeline["pair_impacts"]:
+        for stamp in entry.values():
+            if isinstance(stamp,dict) and "nearest_source_frame_zero_based" in stamp:
+                frames.add(stamp["nearest_source_frame_zero_based"])
+    if not all(0<=i<m['frames'] for i in frames):
+        raise ValueError('Event timestamps do not correspond to this sequence')
     folder=HERE/".render_work/decoded";folder.mkdir(parents=True,exist_ok=True)
     checks={}
     for idx in sorted(frames):

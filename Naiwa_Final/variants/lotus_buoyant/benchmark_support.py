@@ -14,7 +14,7 @@ def run(source,out,repeat):
     with np.load(source) as archive:
         d=dict(archive)
     with np.load(HERE/'cache/scan_closed.npz') as geo:
-        points=geo['vertices'].astype(float)
+        points=geo['vertices'][np.unique(geo['faces'])].astype(float)
     if len(d['frame'])<1:raise ValueError('Need at least one full-scan contact query')
     builds=perf_counter()
     trees=[ScanTree(points*r) for r in d['radius']]

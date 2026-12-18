@@ -146,8 +146,11 @@ def wait_json(file):
     raise TimeoutError(str(file))
 
 
-def mesh(raw,dest,contact,workers,only_extract=False,checkpoint_frame=None,frozen=None,prefix_track=None,prefix_proof=None):
+def mesh(raw,dest,contact,workers,only_extract=False,checkpoint_frame=None,frozen=None,prefix_track=None,prefix_proof=None,
+         prefix_through=None):
     dest.mkdir(parents=True,exist_ok=True)
+    if prefix_through is not None and (not frozen or prefix_through < 0):
+        raise ValueError('Choose a nonnegative prefix end and a verified frozen water directory')
     index=raw/".density"
     digest=hashlib.sha256(contact.read_bytes()).hexdigest()
     if checkpoint_frame is None:meta=wait_json(index/"run.json")
@@ -163,6 +166,8 @@ def mesh(raw,dest,contact,workers,only_extract=False,checkpoint_frame=None,froze
     if meta.get("contact_sha256")!=digest:
         raise RuntimeError("The FLIP run and optical surface reconstruction use different contact archives")
     n=meta["frames"]
+    if prefix_through is not None and prefix_through+1>=n:
+        raise ValueError('The optical prefix needs a matching right neighbor in the current run')
     jobs=[]; records=[];prior=[]
     mark=raw/'.mesh_prefix.json'
     from bunny_water import physical_prefix
@@ -189,7 +194,7 @@ def mesh(raw,dest,contact,workers,only_extract=False,checkpoint_frame=None,froze
         meta.update(frames=rows,frame_count=len(rows))
         (raw/"manifest.json").write_text(json.dumps(meta),encoding="utf8")
         conditioned=raw/".conditioned"
-        condition(raw,conditioned)
+        condition(raw,conditioned,first=(prefix_through+1 if prefix_through is not None else 0))
         print("3D surface conditioning finished",flush=True)
         meta=wait_json(conditioned/"manifest.json")
         with np.load(raw/"overflow.npz") as archive:
@@ -201,17 +206,27 @@ def mesh(raw,dest,contact,workers,only_extract=False,checkpoint_frame=None,froze
             if proof['driving_contact_sha256']!=hashlib.sha256(prefix_track.read_bytes()).hexdigest() or proof['water_manifest_sha256']!=hashlib.sha256(manifest.read_bytes()).hexdigest():
                 raise ValueError('Frozen prefix audit does not match its source files')
             inherited=wait_json(manifest)['frames']
-            if len(inherited)<n:
+            partial=prefix_through is not None
+            if partial and prefix_through+1>=len(inherited):
+                raise ValueError('The optical prefix needs a matching right neighbor in the frozen run')
+            if not partial and len(inherited)<n:
                 # The previous terminal sample used a repeated right neighbor
                 # in temporal surface conditioning. Recompute it with the
                 # genuine next liquid state when extending a shot.
                 inherited=inherited[:-1]
+            if partial:
+                # Surface conditioning samples the *following* density too.
+                # Only freeze through one frame before the exact restart.
+                if len(prior)<prefix_through+2 or physical_prefix(contact,prefix_through+1)!=physical_prefix(prefix_track,prefix_through+1):
+                    raise ValueError('Missing matching right neighbor at the optical seam')
+                inherited=inherited[:prefix_through+1]
             end=len(inherited)-1
             if len(prior)<len(inherited) or physical_prefix(contact,end)!=physical_prefix(prefix_track,end):
                 raise ValueError('Frozen contact or reconstructed marker prefix differs')
             for row in inherited:shutil.copyfile(frozen/row['file'],dest/row['file'])
             meta['frozen_optical_prefix']=dict(through=end,source_manifest_sha256=proof['water_manifest_sha256'],
-                source_contact_sha256=proof['driving_contact_sha256'],examined=proof['tested'],
+                source_contact_sha256=proof['driving_contact_sha256'],examined=0 if partial else proof['tested'],
+                partial_source_audit=partial,
                 modified=[item for item in proof['modified'] if item['frame']<=end],
                 trimmed=[item for item in proof['reconstructed_surface_trimmed_to_rabbit_contact'] if item['frame']<=end])
         jobs=[pool.submit(cut,(conditioned,dest,row,r,overflow)) for row,r in list(zip(meta["frames"],records))[len(inherited):]]
@@ -251,5 +266,6 @@ if __name__=="__main__":
     p.add_argument("--extract-only",action="store_true")
     p.add_argument("--checkpoint-frame",type=int)
     p.add_argument("--frozen-prefix",type=Path);p.add_argument("--prefix-track",type=Path);p.add_argument("--prefix-proof",type=Path)
+    p.add_argument("--prefix-through",type=int,help="Inclusive last unchanged optical sample (one before restart or earlier)")
     a=p.parse_args()
-    mesh(a.raw,a.output,a.track,a.workers,a.extract_only,a.checkpoint_frame,a.frozen_prefix,a.prefix_track,a.prefix_proof)
+    mesh(a.raw,a.output,a.track,a.workers,a.extract_only,a.checkpoint_frame,a.frozen_prefix,a.prefix_track,a.prefix_proof,a.prefix_through)

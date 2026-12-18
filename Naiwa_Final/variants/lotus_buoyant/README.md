@@ -1,48 +1,88 @@
-# 荷叶、奶蛙与会浮起的 Stanford Bunny
+# 悠闲的奶蛙 · 荷叶与玻璃水槽
 
-五只密闭兔子依次从静止落到承重荷叶，滑向仰浮的奶蛙。1号自行滚入水中。5号撞到已经落在蛙腹上的4号，使它滚落。1、2、4号都有整个扫描模型沉入水面、随后重新露出并持续漂浮的记录。3号入水后也漂在水面，测得的局部液面仍有一部分兔身露出。5号最终留在腹上。
+[**固定全景主片**](Naiwa_Lotus_Buoyant_Showcase.mp4)　[侧面](Naiwa_Lotus_Buoyant_FixedSide.mp4)　[俯拍](Naiwa_Lotus_Buoyant_Overhead.mp4)　[近景](Naiwa_Lotus_Buoyant_Detail.mp4)　[核查记录](AUDIT.md)
 
-## 观看与时间
+主镜头从奶蛙下落开始，持续拍到第 4 只兔子浮出水面、第 5 只在蛙腹上稳定下来。固定透视相机向下约 60°，焦距 81.728 mm，水平传感器宽 36 mm。方形取景同时保留了起落高度、盆栽、整张荷叶、玻璃缸四边和底部。相机参数见 [showcase_camera.py](showcase_camera.py)。
 
-固定侧面机位覆盖完整玻璃缸、盆栽和全部动作。物理时间共 **19.5 秒**，前6秒为奶蛙入水、后13.5秒为五兔续段。每物理秒保存24个状态样本，片头和续段共享交接状态。输出选用连续的468幅画面，以 **19.2 fps** 播放，速度 **0.8 倍**，时长 **24.375 秒**。下表可用于检查画面。光学水面核对采用兔子每个顶点正下方的连通液面。
+## 看哪一段
 
-| 事件 | 续段物理秒 | 从片头算起的物理秒 | 播放秒 |
-| --- | ---: | ---: | ---: |
-| 1号滚入开放水域 | 2.583 | 8.583 | 10.729 |
-| 1号全身已在局部液面下的实测帧 | 4.292 | 10.292 | 12.865 |
-| 1号开始持续浮在水面 | 4.542 | 10.542 | 13.177 |
-| 5号在蛙腹上撞到4号 | 8.273 | 14.273 | 17.842 |
-| 4号入水 | 9.792 | 15.792 | 19.740 |
-| 4号全身已在局部液面下的实测帧 | 10.417 | 16.417 | 20.521 |
-| 4号开始持续浮在水面 | 10.792 | 16.792 | 20.990 |
+以下使用成片时间。碰撞时刻按物理子步计，完全浸没和重新露出按相机采样时刻计。第 2 只先擦到腹部边缘，再压上白色腹面。第 4 只受第 5 只碰撞后滚落，第 5 只短暂离开腹面后重新落回。
 
-可对照查看[1号自行滚落](results/fixed_side_stills/Rabbit_01_Water_Sequence.jpg)和[4号被撞落](results/fixed_side_stills/Rabbit_04_Water_Sequence.jpg)的实际画面。[H100 三张 Blender 实测图及日志](results/cluster_blender_test/)可与本机渲染对照。[打开完整 MP4](Naiwa_Lotus_Buoyant_FixedSide.mp4)。远端逐帧解码全部468幅，与源图对比最低45.64 dB。本机另外核验74幅，成片、源图哈希、事件时间及码流均已对账。
+| 兔子 | 释放 | 初触叶片 | 离叶 | 初触腹部区域 | 整体在水下的画面 | 露出并达到漂浮判据 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 7.70 s | 7.98 s | 8.96 s | 9.28 s | 11.04–11.67 s | 11.72 s |
+| 2 | 9.89 s | 10.19 s | 11.10 s | 11.23 s | 13.33–14.06 s | 14.22 s |
+| 3 | 12.08 s | 12.32 s | 13.38 s | 13.51 s | 14.64–16.56 s | 16.61 s |
+| 4 | 14.26 s | 14.51 s | 15.41 s | 15.56 s | 19.43–20.68 s | 20.83 s |
+| 5 | 16.45 s | 16.76 s | 17.78 s | 18.14 s | 留在腹面 | — |
 
-## 从本地仓库复现
+[事件时间轴](results/lotus_timeline.json)同时记录物理秒、播放秒与从零起算的源帧号。播放速率为物理时间的 0.8 倍，物理状态按 24 Hz 输出，以 96/5 fps 编码。前段有 145 个状态，后段有 325 个，两段共用一个交接状态。成片取 144 + 324 个帧区间的左端点，保持 468 帧连续，时长 24.375 秒。最后一个状态只用于边界和续算检查。
 
-在本目录打开 PowerShell。该变体使用仓库已有的 `Naiwa_Final/assets` 和相邻 `tank_entry*` 的角色资产、几何及通用模块，请保留现有目录层级。本次使用 Python 3.11、NumPy、Pillow、Taichi 1.7.4 和 Blender 5.2。重新运行仿真需 NVIDIA CUDA 与可用的 C++ 编译器。已有仿真缓存可以直接用于检查与渲染。
+## 运行和查看
+
+项目保留了早期试验。当前版本的入口是本目录的 [produce.py](produce.py)，所有命令均在本目录执行。保留两级上方的 `Naiwa_Final/assets` 和相邻的 `tank_entry*` 目录。推荐 Python 3.11、Taichi 1.7.4 和 Blender 5.2.2。Windows 上可以使用下列 PowerShell 设置。
 
 ```powershell
 $py = "$env:LOCALAPPDATA\NaiwaACG\runtime\Scripts\python.exe"
 $blender = "$env:ProgramFiles\Blender Foundation\Blender 5.2\blender.exe"
+& $py release_manifest.py
 & $py produce.py --check-only
-& $py produce.py --blender $blender
 ```
 
-第一条命令从归档的运动、水位和力记录核对五次接触、沉浮、碰撞对照与时间轴，使用 CPU。第二条命令在光学水面发布后读取缓存，用 Cycles 渲染固定机位、编码 MP4，并逐帧回读检查。要直接在 Blender 中拖动时间轴或绕场观察，可运行 `Inspect_Lotus.cmd`。在 `render_fixed_side.py` 中添加 `--preview` 可以只渲染关键帧。
+- **快速看效果**　用播放器打开主片，或双击 [Inspect_Lotus.cmd](Inspect_Lotus.cmd) 加载可拖动的 Blender 时间轴。顶部菜单可以选择水面实面、线框和隐藏。标记包括五次触叶、五次触腹、兔间碰撞与四次沉浮。Blender 第 391 帧对应成片 20.3125 秒。
+- **核对文件**　完整本地版本运行 `release_manifest.py`。纯 Git 副本省略 `cache/{entry_water,water}/F####.npz` 和 `cache/entry_restart.npz`，使用 `release_manifest.py --allow-sparse`。此时仍检查成片和归档记录，不能重验缺失的 470 个水面文件。部分拷贝的水面会被拒绝。
+- **复核数值**　`produce.py --check-only` 在独立的临时目录运行，保留发布时的结果。加 `--refresh-evidence` 才会就地更新检查记录。仿真模式会写入新结果，使用独立副本。
+- **回读影片**　`check_workstation_playback.py` 用 Blender 解码，完整检查会写入一份新的机器回读记录。分发版已有本机回读结果。
+
+## 从物理状态到画面
+
+1. [入水计算](simulate_entry.py)求解六秒钟的水、蛙体和叶片状态，保存粒子、速度场和叶柄状态。[入水网格](mesh_entry_rolloff.py)构建玻璃边界处的光学表面。
+2. [流体步进](run_online_water.py)每秒推进 192 步。[力学步进](online_bunnies.py)在每次压力交换之间算两个子步，处理刚体旋转、摩擦、叶片形变、弹性腹面和接触约束。释放只给定时间、位置、高度和朝向。五只均从静止开始。
+3. 在同一初态下运行无兔、仅禁用 4 与 5 之间接触、移除第 5 只这三组对照。它们用于区分入水余波、碰撞及额外负载的影响。
+4. [表面重建](mesh_bunny_water.py)和[接触处细化](refine_water_contact.py)把计算出的水体、脱离水面的液滴与湿润玻璃交给 Cycles。几何检查和回放读取同一套状态。光学水面是离散流体的重建，误差另见[核查记录](AUDIT.md)。
+5. [主片渲染](render_showcase.py)逐帧检查相机、场景文件、轨迹、水面与 PNG。通过后用 [Blender 编码](encode_showcase.py)，验证 MP4 时钟、画幅和每帧图像。既有三部辅助影片同样使用当前轨迹。
+
+## 重算与渲染
+
+渲染需要逐帧水面。重新求解需要 NVIDIA CUDA 及支持 C++17 的 g++ 或 clang++。独立环境先运行 `python -m pip install -r ../../requirements.txt`。
+
+### 核查或重渲染归档影片
+
+下列命令各自独立。重渲染会生成新影片，建议先复制完整目录。
 
 ```powershell
-& $py produce.py --simulate --blender $blender
-& $py produce.py --from-entry --simulate --blender $blender
+# 在隔离目录复查 384 Hz 接触、实体网格和相机可见性
+& $py produce.py --check-only --geometry-checks --substeps --blender $blender
+
+# 使用归档物理状态和原镜头重渲染主片
+& $py produce.py --camera showcase --blender $blender
+
+# 在 Blender 中重新解码并核对影片
+& $blender -b --factory-startup --python-exit-code 1 -P check_workstation_playback.py -- --view showcase
 ```
 
-两条是不同的重算入口。第一条从分发的 `cache/entry_restart.npz` 继续13.5秒，重算五兔、同初态无兔、禁用5↔4接触三个算例和光学水面。第二条还重算最初的6秒。重算会更新当前目录的缓存和验收报告，若要保留分发结果，可先复制此变体到同级新目录。附加 `--geometry-checks` 可执行完整扫描网格的几何检查。`--benchmarks` 复测 CPU 查询和同步 GPU 水步的耗时。
+### 从零开始独立实验
 
-可用 `& $py verify_fixed_movie.py` 检查本地 MP4 的实际时间表、两段468条源图与水面指纹、逐帧解码报告及事件静帧。
+[创建实验目录](prepare_trial.py)会复制源码、几何、材料和数值初始条件，保留原片及归档数据不动。另一次入水的水花可能飞得更高，因此实验目录使用 [79 mm 固定镜头](trial_camera.py)。保持机位、朝向、画幅及 2% 留白检查不变，主片保留原来的 81.728 mm 镜头。新目录必须尚不存在。
 
-## 力学依据
+```powershell
+$trial = Join-Path (Resolve-Path ../../../..).Path "Naiwa-Study-A"
+$trialScene = & $py prepare_trial.py $trial
+if ($LASTEXITCODE -ne 0) { throw "Could not create an independent study" }
+Push-Location -LiteralPath $trialScene
+try {
+    & $py produce.py --from-entry --simulate --stable-sums --geometry-checks --substeps --check-only --blender $blender
+    if ($LASTEXITCODE -ne 0) { throw "The numerical or geometric checks failed" }
+}
+finally {
+    Pop-Location
+}
+```
 
-- 兔子采用闭合 Stanford 扫描刚体，排水体积23.93–24.95 L，恒定质量19.14–19.96 kg，平均密度800 kg/m³。完整三角形的面积矩给出质心和惯量。重力、驱动水压、腹皮接触、兔间接触都作用于实际姿态。每个流体步为1/192秒，每个力学步为1/384秒。
-- 自编薄壳模型用2,305个顶点、4,512个三角形和44个振型表示仿生承重荷叶，叶柄承受平动和转动。五只均有实际腹部接触。蛙腹最大凹入10.79 cm。与同初态无兔对照相比，奶蛙最多额外下沉1.30 cm。
-- 1号从起滚到入水期间的兔间冲量为零。5号对4号的碰撞法向冲量累计51.88 N·s。仅关闭这对兔子间的接触，4号在主算例入水时仍稳在蛙腹上，质心比主算例高72.4 cm，对照末帧也有腹部支撑。两组碰撞前的质心轨迹最大差约2.1 mm。详见[碰撞因果与吃水量测](results/rolloff_events.json)。
-- 蛙腹采用局部弹性组织加整体变形模式，蛙身整体浮力通过测得水面与排水体积求得。荷叶使用等效壳材料。液面在入水空腔、溅水与水线附近并不水平，[沉浮核对](results/resurfacing.json)记录邻域水位，[局部水面检查](results/local_surface_rabbit4.json)另用连通三角液面逐点检查扫描几何，两种核对的时刻可以不同。
+若已有与该实验匹配的六秒入水检查点和水面，在**实验目录中**去掉 `--from-entry` 可从湿态开始。要查看新实验，在实验目录中运行 `& $py produce.py --camera showcase --blender $blender`。数值试验与光学拍摄分开执行，实验影片有自己的相机标识和输入校验值。
+
+`--camera` 也可以选择 `detail`、`overhead`、`fixed_side`。在 Linux 集群使用 [Slurm 入口](cluster_showcase.sbatch) 和 [分帧程序](render_queue.py)。在共享目录用 `prepare` 建立计算清单，使用 `worker cpu` 或 `worker gpu` 领取批次。待每个批次都有完成记录，再用 `assemble` 合并。相机或源数据改变后需新建队列目录。
+
+**复现范围**　主片和辅助片来自同一次 FP32 流固仿真。要还原片中的事件和时刻，请直接用归档状态。独立 CUDA 重算时，浮点累加顺序和平台差异会影响接触点、滚落路径与时间。一次单独的 FP32 试算中，第 4 只虽落水后浮回，最深时仍有约 8.6 cm 露在水面上方，逐顶点检查据此拒绝了该次输出。
+
+新算例可使用 `--stable-sums`，将粒子和冲量归并改为定点累加。这个选项只在重算时起作用。它保留重力、材料和接触参数，会产生独立于主片的新轨迹。两份独立目录在同一台 RTX 4060 上重算后，470 份数值文件的校验值全部一致。[两次计算的逐项对照](results/stable_repeat.json)与[主片和附加实验的差异](results/rebuild_comparison.json)分别记录这两类问题。具体操作见 [AUDIT.md](AUDIT.md)。

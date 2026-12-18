@@ -13,7 +13,7 @@
     19.958263844372485
   ],
   "maximum_seam_deformation": 0.0,
-  "peak_belly_dent": 0.10789208114147186,
+  "peak_belly_dent": 0.14399191737174988,
   "intertoy_contact_steps": [
     [
       0,
@@ -23,15 +23,8 @@
       0
     ],
     [
-      57,
+      181,
       0,
-      0,
-      0,
-      0
-    ],
-    [
-      51,
-      251,
       0,
       0,
       0
@@ -47,7 +40,14 @@
       0,
       0,
       0,
-      48,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      36,
       0
     ]
   ],
@@ -79,62 +79,62 @@
         0.0
       ],
       "first_leaf_contact": 0.3828125,
-      "last_leaf_contact": 1.171875,
+      "last_leaf_contact": 1.1692708333333333,
       "last_leaf_com_m": [
-        0.06921148552255689,
-        -0.06154072543881295,
-        1.1010641541053927
+        0.063048554281283,
+        -0.061866967096999397,
+        1.10583211497813
       ],
       "last_leaf_world_velocity_m_s": [
-        2.3439149472763066,
-        0.061265000849652834,
-        -0.4730704675527734
+        2.3387136259384906,
+        0.05833335120222374,
+        -0.49411773070430404
       ],
       "last_leaf_quaternion_wxyz": [
-        0.12793306702782964,
-        0.19472485563873754,
-        0.9467533878097679,
-        -0.2222012232820806
+        0.12308996983826787,
+        0.19539090866602074,
+        0.9484066879974743,
+        -0.21724641837678846
       ],
       "last_leaf_world_angular_momentum_Nms": [
-        -1.556962275737004,
-        0.29974027230656614,
-        -0.11286783460394709
+        -1.4847546988057836,
+        0.3429477018985435,
+        -0.12809665296566553
       ],
-      "leaf_normal_impulse_Ns": 186.13579575595054,
-      "leaf_tangential_impulse_norm_sum_Ns": 26.815575352824865,
+      "leaf_normal_impulse_Ns": 185.23558227789195,
+      "leaf_tangential_impulse_norm_sum_Ns": 26.667040128945203,
       "leaf_rabbit_net_impulse_Ns": [
-        44.87130639337147,
-        1.172841458052646,
-        180.70003475936824
+        44.7717336321368,
+        1.116718709349383,
+        179.8080485328365
       ],
       "leaf_equal_opposite_net_impulse_Ns": [
-        -44.871306393371555,
-        -1.1728414580526514,
-        -180.70003475936824
+        -44.77173363213677,
+        -1.1167187093493838,
+        -179.80804853283644
       ],
-      "maximum_local_blade_deflection_at_contact_m": 0.060635259258534066,
-      "first_belly_contact": 1.4270833333333333,
-      "last_belly_contact": 2.25,
-      "belly_normal_impulse_Ns": 142.82485961914062,
-      "belly_positive_contact_steps": 34,
-      "first_intertoy_contact": 3.609375,
+      "maximum_local_blade_deflection_at_contact_m": 0.06063525925853417,
+      "first_belly_contact": 1.4244791666666665,
+      "last_belly_contact": 1.9244791666666665,
+      "belly_normal_impulse_Ns": 108.42454528808594,
+      "belly_positive_contact_steps": 165,
+      "first_intertoy_contact": 3.90625,
       "specified_drop_height_above_local_leaf_m": 0.49,
       "unobstructed_flight_duration_s": 0.25520833333333326,
-      "flight_max_angular_momentum_change_Nms": 0.12598940179090387,
+      "flight_max_angular_momentum_change_Nms": 0.10118671779901134,
       "flight_net_water_angular_impulse_Nms": [
-        0.1246201526373612,
-        0.018432033830322703,
-        -0.0018241329817100583
+        0.09801042638719082,
+        0.02515352424234152,
+        0.0
       ],
-      "flight_max_angular_momentum_balance_residual_Nms": 1.0688172951208945e-06,
-      "separation": 1.8359375,
-      "recontact": 2.25,
-      "bounce_apex": 1.859375,
-      "airborne_world_rise": 0.021108754471283825,
-      "peak_relative_gap": 0.031457944653948355,
-      "first_contact_belly_weight": 0.9549094375198497,
-      "max_rotation_after_impact_degrees": 179.58593930883194,
+      "flight_max_angular_momentum_balance_residual_Nms": 8.878523807490773e-07,
+      "separation": null,
+      "recontact": null,
+      "bounce_apex": null,
+      "airborne_world_rise": 0.0,
+      "peak_relative_gap": 0.0,
+      "first_contact_belly_weight": 0.9843943601275784,
+      "max_rotation_after_impact_degrees": 179.49145679133736,
       "tank_contact_microsteps": [
         0,
         0,
@@ -142,7 +142,7 @@
         0,
         0
       ],
-      "final_world_spin_rad_s": 0.17205501936163797
+      "final_world_spin_rad_s": 0.1809010056303746
     },
     {
       "id": 2,
@@ -151,7 +151,7 @@
       "initialization_world_com_m": [
         -1.0800000429153442,
         -0.33000001311302185,
-        1.9155260372157983
+        1.9155764627452783
       ],
       "initial_world_velocity_m_s": [
         0.0,
@@ -173,68 +173,68 @@
       "first_leaf_contact": 2.1484375,
       "last_leaf_contact": 2.880208333333333,
       "last_leaf_com_m": [
-        0.07289551499256422,
-        -0.30859870731732836,
-        1.0403734830896743
+        0.07274955746796626,
+        -0.3085416908509669,
+        1.041957026600371
       ],
       "last_leaf_world_velocity_m_s": [
-        2.1937967975506054,
-        -0.0560881771145657,
-        -1.3274442520813967
+        2.1926018907713796,
+        -0.05604542308053785,
+        -1.3356737549227706
       ],
       "last_leaf_quaternion_wxyz": [
-        0.10879779481890638,
-        0.15485249468747203,
-        0.9740231756967254,
-        -0.12434869495606295
+        0.10821605811173975,
+        0.1550991321785472,
+        0.9741889953780428,
+        -0.12324506176126451
       ],
       "last_leaf_world_angular_momentum_Nms": [
-        0.6209639828866255,
-        4.089114485847801,
-        -0.1640707395810916
+        0.6192121641577376,
+        4.071348621580222,
+        -0.1633617430301865
       ],
-      "leaf_normal_impulse_Ns": 167.9584064626826,
-      "leaf_tangential_impulse_norm_sum_Ns": 27.015120075188573,
+      "leaf_normal_impulse_Ns": 167.8080114616387,
+      "leaf_tangential_impulse_norm_sum_Ns": 26.99097657360874,
       "leaf_rabbit_net_impulse_Ns": [
-        43.78437530645439,
-        -1.1194226374023968,
-        163.1786304317676
+        43.76052704168517,
+        -1.1185693411108577,
+        163.0143838427513
       ],
       "leaf_equal_opposite_net_impulse_Ns": [
-        -43.78437530645461,
-        1.1194226374023977,
-        -163.1786304317676
+        -43.760527041685066,
+        1.1185693411108641,
+        -163.01438384275124
       ],
-      "maximum_local_blade_deflection_at_contact_m": 0.04305064664334355,
-      "first_belly_contact": 3.0572916666666665,
-      "last_belly_contact": 3.3776041666666665,
-      "belly_normal_impulse_Ns": 117.95441436767578,
-      "belly_positive_contact_steps": 6,
-      "first_intertoy_contact": 3.609375,
+      "maximum_local_blade_deflection_at_contact_m": 0.04290609963179479,
+      "first_belly_contact": 2.9869791666666665,
+      "last_belly_contact": 3.6197916666666665,
+      "belly_normal_impulse_Ns": 160.35147094726562,
+      "belly_positive_contact_steps": 160,
+      "first_intertoy_contact": 3.90625,
       "specified_drop_height_above_local_leaf_m": 0.52,
-      "unobstructed_flight_duration_s": 0.17708333333333348,
-      "flight_max_angular_momentum_change_Nms": 0.09683595314071151,
+      "unobstructed_flight_duration_s": 0.10677083333333348,
+      "flight_max_angular_momentum_change_Nms": 5.427984075900785e-07,
       "flight_net_water_angular_impulse_Nms": [
-        -0.08879991341382283,
-        -0.030079892603680297,
-        0.024225713510531932
+        0.0,
+        0.0,
+        0.0
       ],
-      "flight_max_angular_momentum_balance_residual_Nms": 5.818873666954239e-07,
+      "flight_max_angular_momentum_balance_residual_Nms": 5.427984075900785e-07,
       "separation": null,
       "recontact": null,
       "bounce_apex": null,
       "airborne_world_rise": 0.0,
       "peak_relative_gap": 0.0,
-      "first_contact_belly_weight": 0.016273154964160774,
-      "max_rotation_after_impact_degrees": 179.9756565179575,
+      "first_contact_belly_weight": 0.0,
+      "max_rotation_after_impact_degrees": 177.94853257160824,
       "tank_contact_microsteps": [
         0,
         0,
-        2369,
+        0,
         0,
         0
       ],
-      "final_world_spin_rad_s": 0.03782838186339948
+      "final_world_spin_rad_s": 0.23471194982505955
     },
     {
       "id": 3,
@@ -243,7 +243,7 @@
       "initialization_world_com_m": [
         -1.2999999523162842,
         -0.1899999976158142,
-        1.976990108489602
+        1.977001790999978
       ],
       "initial_world_velocity_m_s": [
         0.0,
@@ -265,77 +265,77 @@
       "first_leaf_contact": 3.859375,
       "last_leaf_contact": 4.703125,
       "last_leaf_com_m": [
-        0.2037379383546265,
-        -0.23950618225523185,
-        1.050448303412801
+        0.20407205024397243,
+        -0.2398107292004632,
+        1.0515651874356229
       ],
       "last_leaf_world_velocity_m_s": [
-        2.4375737231072265,
-        -0.03422015437921241,
-        -1.0732149351945623
+        2.438955684079942,
+        -0.03598509584263222,
+        -1.0813409140479002
       ],
       "last_leaf_quaternion_wxyz": [
-        0.21831378341195964,
-        0.736493759854953,
-        0.33375511769335137,
-        0.5463730914682458
+        0.22177545573783625,
+        0.7344800143904676,
+        0.33621721957636597,
+        0.5461801323314419
       ],
       "last_leaf_world_angular_momentum_Nms": [
-        1.6655828735770224,
-        1.0809396487542537,
-        -0.6592076161011526
+        1.6278118111687156,
+        1.074466364065157,
+        -0.6606533742972807
       ],
-      "leaf_normal_impulse_Ns": 185.63578383791184,
-      "leaf_tangential_impulse_norm_sum_Ns": 30.229171502249127,
+      "leaf_normal_impulse_Ns": 185.4893668159324,
+      "leaf_tangential_impulse_norm_sum_Ns": 30.20433857434818,
       "leaf_rabbit_net_impulse_Ns": [
-        47.650118912209834,
-        -0.6689415831432151,
-        178.7785244083854
+        47.67713372782656,
+        -0.7034429686019655,
+        178.61967634772196
       ],
       "leaf_equal_opposite_net_impulse_Ns": [
-        -47.65011891220989,
-        0.66894158314321,
-        -178.77852440838546
+        -47.677133727826444,
+        0.7034429686019632,
+        -178.6196763477219
       ],
-      "maximum_local_blade_deflection_at_contact_m": 0.057133224153449534,
+      "maximum_local_blade_deflection_at_contact_m": 0.057003367746689564,
       "first_belly_contact": 4.809895833333333,
-      "last_belly_contact": 5.041666666666666,
-      "belly_normal_impulse_Ns": 60.42118835449219,
-      "belly_positive_contact_steps": 40,
-      "first_intertoy_contact": 5.442708333333333,
+      "last_belly_contact": 5.0234375,
+      "belly_normal_impulse_Ns": 67.39849090576172,
+      "belly_positive_contact_steps": 75,
+      "first_intertoy_contact": null,
       "specified_drop_height_above_local_leaf_m": 0.48,
       "unobstructed_flight_duration_s": 0.10677083333333304,
-      "flight_max_angular_momentum_change_Nms": 8.826269438242399e-07,
+      "flight_max_angular_momentum_change_Nms": 8.318956224945749e-07,
       "flight_net_water_angular_impulse_Nms": [
         0.0,
         0.0,
         0.0
       ],
-      "flight_max_angular_momentum_balance_residual_Nms": 8.826269438242399e-07,
+      "flight_max_angular_momentum_balance_residual_Nms": 8.318956224945749e-07,
       "separation": null,
       "recontact": null,
       "bounce_apex": null,
       "airborne_world_rise": 0.0,
       "peak_relative_gap": 0.0,
-      "first_contact_belly_weight": 0.8953413446460174,
-      "max_rotation_after_impact_degrees": 178.268390091138,
+      "first_contact_belly_weight": 0.8940103224351621,
+      "max_rotation_after_impact_degrees": 175.30474557136117,
       "tank_contact_microsteps": [
         0,
         0,
-        398,
+        50,
         0,
         0
       ],
-      "final_world_spin_rad_s": 0.2485529241792456
+      "final_world_spin_rad_s": 0.3349298368160021
     },
     {
       "id": 4,
       "scheduled_release_s": 5.41,
       "release_from_rest_s": 5.411458333333333,
       "initialization_world_com_m": [
-        -0.8299999833106995,
-        -0.05999999865889549,
-        1.7129725265499047
+        -0.875,
+        -0.08500000089406967,
+        1.7309039878841332
       ],
       "initial_world_velocity_m_s": [
         0.0,
@@ -354,63 +354,63 @@
         0.0,
         0.0
       ],
-      "first_leaf_contact": 5.611979166666666,
-      "last_leaf_contact": 6.359375,
+      "first_leaf_contact": 5.609375,
+      "last_leaf_contact": 6.325520833333333,
       "last_leaf_com_m": [
-        0.19213370722772372,
-        -0.10950452947688599,
-        1.056290783758532
+        0.09468855696381398,
+        -0.11130354296706997,
+        1.0804379650637297
       ],
       "last_leaf_world_velocity_m_s": [
-        1.8514506973580742,
-        -0.3345278226081754,
-        -1.350233207049723
+        1.8674939018080194,
+        -0.3103488895553665,
+        -1.2843289341365094
       ],
       "last_leaf_quaternion_wxyz": [
-        0.5294987939738875,
-        0.06793205970772814,
-        0.8436624471458065,
-        0.05700822502072699
+        0.4247542905549637,
+        0.09191443126158191,
+        0.9005461029312694,
+        -0.012338819891432293
       ],
       "last_leaf_world_angular_momentum_Nms": [
-        1.3462242880583388,
-        3.8744011626645163,
-        0.3083348269304216
+        1.665727172067605,
+        3.9629597954241342,
+        0.12747465458621565
       ],
-      "leaf_normal_impulse_Ns": 155.7620939502466,
-      "leaf_tangential_impulse_norm_sum_Ns": 23.713188224081073,
+      "leaf_normal_impulse_Ns": 150.53253191384772,
+      "leaf_tangential_impulse_norm_sum_Ns": 24.112493197265312,
       "leaf_rabbit_net_impulse_Ns": [
-        35.44369714008317,
-        -6.404114809200608,
-        152.17034862422952
+        35.7508241300115,
+        -5.94123951821015,
+        147.0741864477413
       ],
       "leaf_equal_opposite_net_impulse_Ns": [
-        -35.44369714008316,
-        6.404114809200605,
-        -152.17034862422963
+        -35.7508241300115,
+        5.941239518210142,
+        -147.07418644774137
       ],
-      "maximum_local_blade_deflection_at_contact_m": 0.03230792862773584,
-      "first_belly_contact": 6.4921875,
-      "last_belly_contact": 9.580729166666666,
-      "belly_normal_impulse_Ns": 560.0250854492188,
-      "belly_positive_contact_steps": 166,
-      "first_intertoy_contact": 8.2734375,
+      "maximum_local_blade_deflection_at_contact_m": 0.027423306700206408,
+      "first_belly_contact": 6.4453125,
+      "last_belly_contact": 8.75,
+      "belly_normal_impulse_Ns": 499.79730224609375,
+      "belly_positive_contact_steps": 777,
+      "first_intertoy_contact": 8.268229166666666,
       "specified_drop_height_above_local_leaf_m": 0.43,
-      "unobstructed_flight_duration_s": 0.1328125,
-      "flight_max_angular_momentum_change_Nms": 0.24268915707739702,
+      "unobstructed_flight_duration_s": 0.11979166666666696,
+      "flight_max_angular_momentum_change_Nms": 0.015580897430311862,
       "flight_net_water_angular_impulse_Nms": [
-        -0.23842465691268444,
-        -0.04529672395437956,
+        -0.009880412369966507,
+        -0.012047281488776207,
         0.0
       ],
-      "flight_max_angular_momentum_balance_residual_Nms": 4.900588408606817e-07,
-      "separation": 6.645833333333333,
-      "recontact": 6.8828125,
-      "bounce_apex": 6.7109375,
-      "airborne_world_rise": 0.018757624576356546,
-      "peak_relative_gap": 0.006179597881561638,
-      "first_contact_belly_weight": 0.9533137186759512,
-      "max_rotation_after_impact_degrees": 179.4484658548397,
+      "flight_max_angular_momentum_balance_residual_Nms": 6.354666789759278e-07,
+      "separation": null,
+      "recontact": null,
+      "bounce_apex": null,
+      "airborne_world_rise": 0.0,
+      "peak_relative_gap": 0.0,
+      "first_contact_belly_weight": 0.9148560225495186,
+      "max_rotation_after_impact_degrees": 177.49277518224528,
       "tank_contact_microsteps": [
         0,
         0,
@@ -418,16 +418,16 @@
         0,
         0
       ],
-      "final_world_spin_rad_s": 0.7646219942227661
+      "final_world_spin_rad_s": 0.48791798256121666
     },
     {
       "id": 5,
       "scheduled_release_s": 7.16,
       "release_from_rest_s": 7.161458333333333,
       "initialization_world_com_m": [
-        -1.309999942779541,
-        -0.25999999046325684,
-        2.0518091964717797
+        -1.2970000505447388,
+        -0.21699999272823334,
+        2.0551885414119653
       ],
       "initial_world_velocity_m_s": [
         0.0,
@@ -435,74 +435,74 @@
         1.4901125125477144e-10
       ],
       "initial_world_quaternion_wxyz": [
-        0.998200535774231,
+        0.9978882670402527,
         0.0,
         0.0,
-        0.059964004904031754
+        0.0649542361497879
       ],
-      "initial_yaw_rad": 0.11999999731779099,
+      "initial_yaw_rad": 0.12999999523162842,
       "initial_world_angular_momentum_Nms": [
         0.0,
         0.0,
         0.0
       ],
-      "first_leaf_contact": 7.40625,
-      "last_leaf_contact": 8.2109375,
+      "first_leaf_contact": 7.411458333333333,
+      "last_leaf_contact": 8.223958333333332,
       "last_leaf_com_m": [
-        0.09680768476148718,
-        -0.27412183454325945,
-        1.0905483201896677
+        0.11189443908041363,
+        -0.256458703151281,
+        1.0761444444803656
       ],
       "last_leaf_world_velocity_m_s": [
-        2.5286929464147603,
-        0.029973561435648374,
-        -0.6416217853287502
+        2.4848550885143577,
+        -0.11087683606766822,
+        -0.8711946762315972
       ],
       "last_leaf_quaternion_wxyz": [
-        0.30062451984067423,
-        0.07507065165197316,
-        0.9221311333465464,
-        -0.2316537680335164
+        0.3533086877301281,
+        0.27013320395050633,
+        0.8638341402966143,
+        -0.23662544528401472
       ],
       "last_leaf_world_angular_momentum_Nms": [
-        0.9119237169437288,
-        -0.613172703794253,
-        -0.3424948580215772
+        -0.221667068180731,
+        -1.0183950152748227,
+        -0.645642061405566
       ],
-      "leaf_normal_impulse_Ns": 198.17880942950563,
-      "leaf_tangential_impulse_norm_sum_Ns": 32.699503555868425,
+      "leaf_normal_impulse_Ns": 196.18661785397916,
+      "leaf_tangential_impulse_norm_sum_Ns": 32.051791948566,
       "leaf_rabbit_net_impulse_Ns": [
-        50.46832100594944,
-        0.5982202474881784,
-        192.67246559474054
+        49.5933934716011,
+        -2.212909148467758,
+        190.63994562483214
       ],
       "leaf_equal_opposite_net_impulse_Ns": [
-        -50.4683210059496,
-        -0.5982202474881817,
-        -192.67246559474057
+        -49.593393471601004,
+        2.2129091484677526,
+        -190.63994562483228
       ],
-      "maximum_local_blade_deflection_at_contact_m": 0.055947300422398295,
-      "first_belly_contact": 8.536458333333332,
-      "last_belly_contact": 13.4921875,
-      "belly_normal_impulse_Ns": 908.5830078125,
-      "belly_positive_contact_steps": 501,
-      "first_intertoy_contact": 8.2734375,
-      "specified_drop_height_above_local_leaf_m": 0.55,
-      "unobstructed_flight_duration_s": 0.0625,
-      "flight_max_angular_momentum_change_Nms": 4.441267862529522e-07,
+      "maximum_local_blade_deflection_at_contact_m": 0.04988773911154439,
+      "first_belly_contact": 8.515625,
+      "last_belly_contact": 13.5,
+      "belly_normal_impulse_Ns": 993.6512451171875,
+      "belly_positive_contact_steps": 1844,
+      "first_intertoy_contact": 8.268229166666666,
+      "specified_drop_height_above_local_leaf_m": 0.561,
+      "unobstructed_flight_duration_s": 0.044270833333333925,
+      "flight_max_angular_momentum_change_Nms": 2.6890517889771376e-07,
       "flight_net_water_angular_impulse_Nms": [
         0.0,
         0.0,
         0.0
       ],
-      "flight_max_angular_momentum_balance_residual_Nms": 4.441267862529522e-07,
-      "separation": null,
-      "recontact": null,
-      "bounce_apex": null,
-      "airborne_world_rise": 0.0,
-      "peak_relative_gap": 0.0,
-      "first_contact_belly_weight": 0.29710773789076467,
-      "max_rotation_after_impact_degrees": 43.39781803547693,
+      "flight_max_angular_momentum_balance_residual_Nms": 2.6890517889771376e-07,
+      "separation": 8.518229166666666,
+      "recontact": 8.611979166666666,
+      "bounce_apex": 8.588541666666666,
+      "airborne_world_rise": 0.020610781578110804,
+      "peak_relative_gap": 0.03785577051948186,
+      "first_contact_belly_weight": 0.9101461037032651,
+      "max_rotation_after_impact_degrees": 69.69847901443448,
       "tank_contact_microsteps": [
         0,
         0,
@@ -510,12 +510,12 @@
         0,
         0
       ],
-      "final_world_spin_rad_s": 0.004470558859401615
+      "final_world_spin_rad_s": 0.08891261986497515
     }
   ],
-  "incident_source": "archived_12s/contact_online_fluid.npz",
-  "incident_sha256": "5459c7d3ca5d1c35b1f4b83eb84d1458e20c835c13c5ca9dad52210fa673122e",
-  "contact_archive_sha256": "972cf01a1624fe6630956ba8224ea624733497dd20ab46d1ee116caaa453e3e3",
+  "incident_source": "cache/contact_online_fluid.npz",
+  "incident_sha256": "25c052fe2a88d4f5e67b8162a044babf4814ab3da3d5906233f266416a044237",
+  "contact_archive_sha256": "7c001278e764c81f25cd5a75d2f9335ebe4f2140d0ba9e1e1bfeab37ee0d4b1c",
   "model": "Closed Stanford six-DOF figurines, finite-element lotus membrane/plate and compliant petiole, elastic frog belly and rigid-body response, fluid boundary pressure and angular impulse.",
   "bunny_displacement_m3": [
     0.02392967929868421,
@@ -541,12 +541,12 @@
     "maxwell_stiffness_ratio": 7.0,
     "stress_relaxation_seconds": 0.16,
     "bulk_generalized_mass": [
-      37.0,
-      37.0,
-      37.0,
-      37.0,
-      37.0,
-      112.0
+      14.0,
+      14.0,
+      14.0,
+      14.0,
+      14.0,
+      39.199999999999996
     ],
     "fast_impact_restitution": 0.65
   },
@@ -555,11 +555,11 @@
   "contact_geometry": "closed Stanford mesh, original vertices preserved, complete six-region shell available for pressure and scan clearance",
   "coupling": "Present body geometry sets fluid velocity boundaries. Measured Eulerian pressure and torque are applied to each real body with one 1/192 s fluid-step lag; mechanical contact advances at 384 Hz.",
   "maximum_raw_visible_surface_projection_m": [
-    0.0055345374953865364,
-    0.0069378486704559025,
-    0.00426408783082146,
-    0.008245755546070231,
-    0.003070170554412853
+    0.0012617958868991407,
+    0.0012600002336010873,
+    0.0012599958460274496,
+    0.002283949048284238,
+    0.0012622924596808127
   ],
   "projections_over_45mm_per_bunny": [
     0,
@@ -575,10 +575,11 @@
     0,
     0
   ],
-  "leaf_archive_sha256": "834478fc609081a40b8ab7b7b4105aed4e35774b6b98e4f2b97ff92960139dff",
+  "release_model": "Gravity release from rest above a moving blade. See lotus_contact_events for measured launch and departure data.",
+  "leaf_archive_sha256": "de25295d5385721a191d4ad2a24806e486f4d08b4dab951032272b0cc76d54f9",
   "leaf_material_nodes": 2305,
   "leaf_triangles": 4512,
-  "maximum_measured_toy_leaf_pair_impulse_residual_Ns": 3.5115531156814904e-14,
+  "maximum_measured_toy_leaf_pair_impulse_residual_Ns": 3.359924491975741e-14,
   "actual_duration_s": 13.5,
   "mechanical_steps_per_second": 384
 }

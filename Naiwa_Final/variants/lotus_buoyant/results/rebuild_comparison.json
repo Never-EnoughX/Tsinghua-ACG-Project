@@ -1,0 +1,432 @@
+{
+  "scope": "Additional numerical trials, all on the same workstation. Only the first run drives the movies. These are separate runs, not substitutions for individual frames. Same release schedules, masses, scales and material densities. Negative signed exposure means the whole scan lies below the largest connected liquid sheet. The count refers only to frames in the reported range. The units are meters, seconds, degrees, and N s.",
+  "release": {
+    "name": "selected FP32 solve with two restarts",
+    "film_source": true,
+    "track_sha256": "7c001278e764c81f25cd5a75d2f9335ebe4f2140d0ba9e1e1bfeab37ee0d4b1c",
+    "entry_height_sha256": "c95cb29dbcfe338242e066d6e07836a9e0ed0733f32a2ff9ec3026009a7d0e04",
+    "wet_restart_sha256": "6eeb5bafe662eb44441c2e444faf5836e0773e153befb59bad7628985eae2a33",
+    "entry_body_sha256": "805453270dcdb38158da0f5703c2fd0ab3d0788990be46cfdb3adfbe79fa812e",
+    "pressure_sha256": "194a660d4b763fb1ce413af62425747a026f355530f88b507e12413207b5b046",
+    "coupled_states": 5185,
+    "pressure_intervals": 2591,
+    "five_impacts": true,
+    "first_belly_playback_s": [
+      9.280598958333334,
+      11.233723958333332,
+      13.512369791666664,
+      15.556640625,
+      18.14453125
+    ],
+    "supported_late_frames": 92,
+    "passed_late_check": true,
+    "max_late_turn_deg": 0.19585655384183498,
+    "turn_at_20_3125_s_deg": 0.09939858965033938,
+    "peak_impact_window_water_impulse_Ns": 0.17462000252283966,
+    "fourth_minimum_com_z_after_sample_200_m": -0.5308776619597346,
+    "connected_surface_dives": [
+      {
+        "rabbit": 1,
+        "entire_scan_below_frames": 13,
+        "minimum_top_exposure_m": -0.0810039883891035,
+        "sample_range": [
+          41,
+          87
+        ],
+        "evidence_sha256": "fc85f35b7ce5addbf5eef0ad3b580e5e8cb8a9958f18407a3567905a5c6643f6"
+      },
+      {
+        "rabbit": 2,
+        "entire_scan_below_frames": 15,
+        "minimum_top_exposure_m": -0.09965256224606281,
+        "sample_range": [
+          86,
+          135
+        ],
+        "evidence_sha256": "785c3ea62063a967faa57f8126c46ac2f53e7fd9e5c3e788a3661c2b01c6ca24"
+      },
+      {
+        "rabbit": 3,
+        "entire_scan_below_frames": 38,
+        "minimum_top_exposure_m": -0.2788988876768633,
+        "sample_range": [
+          113,
+          180
+        ],
+        "evidence_sha256": "244fa9ab16d9d53d7e8e050e3ea0b80e80a4650cde040265ae996be81f642e93"
+      },
+      {
+        "rabbit": 4,
+        "entire_scan_below_frames": 25,
+        "minimum_top_exposure_m": -0.16147633912373868,
+        "sample_range": [
+          203,
+          262
+        ],
+        "evidence_sha256": "4a2ee7d9e83b628f54051ed1a735cc3adc3d819a17b81193f2b345fcc065331d"
+      }
+    ],
+    "four_complete_dives_observed": true,
+    "maximum_late_projected_movement_px": 0.6935921060122279,
+    "reported_projected_movement_px": 0.46027357357370274,
+    "replay": {
+      "substep_sha256": "44fb83f11238c85f3062ef26d7fafc221a734ba756fcb2b3b51ed4b7daba0f3d",
+      "max_absolute_errors": {
+        "rabbit_sub_com": 0.0,
+        "rabbit_sub_pos": 0.0,
+        "rabbit_sub_quat": 0.0,
+        "rabbit_sub_velocity": 0.0,
+        "rabbit_sub_omega": 0.0,
+        "body_position": 0.0,
+        "body_quat": 0.0,
+        "visible": 0.0,
+        "belly": 0.0,
+        "normal_impulse": 0.0,
+        "skin_lift": 0.0,
+        "leaf": 0.0
+      },
+      "measurements_sha256": "9fb6c2ab48e8fc90df3e6da6ff68de3968874722451a175334619b1bc6702285"
+    },
+    "pair_test": {
+      "disabled_4_5_sha256": "ebe61b65743a96ac2d52a73b6a5a7b770ab0ab3b42c33a258a96d2362b4b1ce4",
+      "collision_caused_loss_of_support": true,
+      "control_support_final_half_second_Ns": 90.31677160076653
+    }
+  },
+  "fresh_fp32": {
+    "name": "separate clean FP32 solve",
+    "film_source": false,
+    "track_sha256": "ef697157484d56a18870b1a8d1df48f9a435e04e07dfb712900a253dc7044750",
+    "entry_height_sha256": "96551150dfc8a4c080849eacc053482b7b74e3a888387d321f02594b6bea381b",
+    "wet_restart_sha256": "0af019d5309ef18f47d973f4e397fd4df5184c2924f56001a0da74b93c443487",
+    "entry_body_sha256": "4c5cd9aba83b429e4769f92279b5000efece0c8526bad51f3b305eac01cd8391",
+    "pressure_sha256": "f6d8b4965be5dc1fb0194d8caadda7690be4d993d188d106fe0d1e1a41de1b73",
+    "coupled_states": 5185,
+    "pressure_intervals": 2591,
+    "five_impacts": true,
+    "first_belly_playback_s": [
+      9.280598958333334,
+      11.233723958333332,
+      13.512369791666664,
+      15.556640625,
+      18.14453125
+    ],
+    "supported_late_frames": 92,
+    "passed_late_check": true,
+    "max_late_turn_deg": 0.15599245344234458,
+    "turn_at_20_3125_s_deg": 0.09062488067880575,
+    "peak_impact_window_water_impulse_Ns": 0.04630456968193297,
+    "fourth_minimum_com_z_after_sample_200_m": -0.33476659027729716,
+    "connected_surface_dives": [
+      {
+        "rabbit": 1,
+        "entire_scan_below_frames": 27,
+        "minimum_top_exposure_m": -0.0858001664191242,
+        "sample_range": [
+          43,
+          122
+        ],
+        "evidence_sha256": "424ee4a0765b93f83061442f9a4acbf637bab0df008e58c8fe020b434034d92c"
+      },
+      {
+        "rabbit": 2,
+        "entire_scan_below_frames": 19,
+        "minimum_top_exposure_m": -0.10296670777975712,
+        "sample_range": [
+          84,
+          145
+        ],
+        "evidence_sha256": "9a78bbe2cef479d6bc59aa4c645f6a8842652c17fc38f1784704ceb3170bfd76"
+      },
+      {
+        "rabbit": 3,
+        "entire_scan_below_frames": 6,
+        "minimum_top_exposure_m": -0.04505466583908773,
+        "sample_range": [
+          118,
+          157
+        ],
+        "evidence_sha256": "8f7eaea8c46e78184b98470f33bff142b5f0524b3ececc519e0d0d0e14acea52"
+      },
+      {
+        "rabbit": 4,
+        "entire_scan_below_frames": 0,
+        "minimum_top_exposure_m": 0.08566595345975346,
+        "sample_range": [
+          215,
+          253
+        ],
+        "evidence_sha256": "f0b369e94a38102f1f7a29fd7bfd1c31f90e2e7cbd351f6c01f22cd675b84041"
+      }
+    ],
+    "four_complete_dives_observed": false,
+    "pair_test": {
+      "disabled_4_5_sha256": "c644d02e54c77e780b9322332e588c579cf32b6ca32f5251f263c601075e6bd7",
+      "collision_caused_loss_of_support": true,
+      "control_support_final_half_second_Ns": 90.56418469704539
+    },
+    "entry_vs_film": {
+      "height": {
+        "height": {
+          "samples": 145,
+          "first_changed": 23,
+          "maximum_component_difference": 2.3850000202655792
+        }
+      },
+      "body": {
+        "position": {
+          "samples": 145,
+          "first_changed": 24,
+          "maximum_component_difference": 0.006059635456280854
+        },
+        "quaternion": {
+          "samples": 145,
+          "first_changed": 24,
+          "maximum_component_difference": 0.004733802818964888
+        },
+        "incident_plane": {
+          "samples": 145,
+          "first_changed": 23,
+          "maximum_component_difference": 0.012753814870294766
+        }
+      },
+      "final_com_distance_m": 0.0008610495353511083
+    }
+  },
+  "stable": {
+    "name": "fresh fixed-point scatter solve, run A",
+    "film_source": false,
+    "track_sha256": "4207ccc93730309c66ba5afcffb8f5d72bb9be9a0cb2cddd9e447c693621f8f9",
+    "entry_height_sha256": "533712d1ae3e60773b798ca1672f4f8183632783673f0420e4bad287659b1b0b",
+    "wet_restart_sha256": "782620c1f7a8ac78539362cc7fd86689f9ff50bcc833d3c4ce9894eb1f133359",
+    "entry_body_sha256": "a710d882731f6fb2056f7aa3e051b074d22d4c23db4d604555ebfc655826ad1a",
+    "pressure_sha256": "57e7a23c47cedcdefe597bb360ff6027f5e145a9f1319beac1b7d34cee535365",
+    "coupled_states": 5185,
+    "pressure_intervals": 2591,
+    "five_impacts": true,
+    "first_belly_playback_s": [
+      9.280598958333334,
+      11.236979166666666,
+      13.509114583333334,
+      15.556640625,
+      18.14453125
+    ],
+    "supported_late_frames": 92,
+    "passed_late_check": true,
+    "max_late_turn_deg": 0.3131509306774824,
+    "turn_at_20_3125_s_deg": 0.07038685412011264,
+    "peak_impact_window_water_impulse_Ns": 0.04867932200431833,
+    "fourth_minimum_com_z_after_sample_200_m": -0.44129999790608454,
+    "connected_surface_dives": [
+      {
+        "rabbit": 1,
+        "entire_scan_below_frames": 16,
+        "minimum_top_exposure_m": -0.10110451455396893,
+        "sample_range": [
+          41,
+          109
+        ],
+        "evidence_sha256": "d37ef4eac87389df260df9a285c381a3e9296bc4e77a1127ee68c021fc8bda66"
+      },
+      {
+        "rabbit": 2,
+        "entire_scan_below_frames": 21,
+        "minimum_top_exposure_m": -0.16400417090306196,
+        "sample_range": [
+          78,
+          131
+        ],
+        "evidence_sha256": "fa4f60ff4a80a5fda74efb97f0d47a80a98b3d021772f056c80e47b3be1a3703"
+      },
+      {
+        "rabbit": 3,
+        "entire_scan_below_frames": 38,
+        "minimum_top_exposure_m": -0.3224708034150132,
+        "sample_range": [
+          114,
+          182
+        ],
+        "evidence_sha256": "d02499cdf6842626d060f6d6f7d3eba1b8306f493f010a7d3e21cb86271e56e5"
+      },
+      {
+        "rabbit": 4,
+        "entire_scan_below_frames": 18,
+        "minimum_top_exposure_m": -0.08135398708806178,
+        "sample_range": [
+          213,
+          266
+        ],
+        "evidence_sha256": "47168fe1e052a4d66b8bfc0162b51525148555272f58a6b6d223fe7df9daa73b"
+      }
+    ],
+    "four_complete_dives_observed": true,
+    "maximum_late_projected_movement_px": 1.583471822013625,
+    "reported_projected_movement_px": 0.6428812556276551,
+    "replay": {
+      "substep_sha256": "f80778d9fc2568c5c37391aa417fc33e225340635d7791b220a078a88bc7de84",
+      "max_absolute_errors": {
+        "rabbit_sub_com": 0.0,
+        "rabbit_sub_pos": 0.0,
+        "rabbit_sub_quat": 0.0,
+        "rabbit_sub_velocity": 0.0,
+        "rabbit_sub_omega": 0.0,
+        "body_position": 0.0,
+        "body_quat": 0.0,
+        "visible": 0.0,
+        "belly": 0.0,
+        "normal_impulse": 0.0,
+        "skin_lift": 0.0,
+        "leaf": 0.0
+      },
+      "measurements_sha256": "75f5321089607d776e81ce570902111b8c0ebcc2838cd683dc1bea59ece41e35"
+    },
+    "pair_test": {
+      "disabled_4_5_sha256": "41c1a1dbc5f38a1acc380356d1baa87fe946e5b7bdb7d7d83c20ea58f56edb0a",
+      "collision_caused_loss_of_support": true,
+      "control_support_final_half_second_Ns": 91.28573098200748
+    },
+    "entry_vs_film": {
+      "height": {
+        "height": {
+          "samples": 145,
+          "first_changed": 24,
+          "maximum_component_difference": 2.205000013113022
+        }
+      },
+      "body": {
+        "position": {
+          "samples": 145,
+          "first_changed": 30,
+          "maximum_component_difference": 0.005139751750382421
+        },
+        "quaternion": {
+          "samples": 145,
+          "first_changed": 30,
+          "maximum_component_difference": 0.00482751728356472
+        },
+        "incident_plane": {
+          "samples": 145,
+          "first_changed": 27,
+          "maximum_component_difference": 0.016005659333267544
+        }
+      },
+      "final_com_distance_m": 0.005092172275748561
+    },
+    "comparison_with_wider_lens": {
+      "scope": "Numerical visibility study only. The released film uses the first camera with the release data, not this auxiliary solution.",
+      "camera_study_sha256": "033c83765594601d34195d3fe2f58e90848070a4dc5aa2fe23154643617d3b43",
+      "evaluated_states": {
+        "entry": 145,
+        "rabbit": 325
+      },
+      "minimum_required_margin_px": 57.6,
+      "optical_sha256": "9bed15ecfbb226a2580501cee9103d876a1e934163c8510e9d2f1db040b29803",
+      "cameras": [
+        {
+          "camera_id": "showcase_09e2d37b7f0f8057f3b92c3ae7ca07ada4a3c5ceec4bb83675b5d968c10aa46b",
+          "focal_mm": 81.727997,
+          "clearance_px": [
+            224.61507071769734,
+            51.68231076283405,
+            224.61524648671275,
+            131.04024795730584
+          ],
+          "minimum_margin_met": false
+        },
+        {
+          "camera_id": "showcase_50e450c11884d2eda472dd7acbaab6f5a6e94be9909bf160b6ba81f999cc94e2",
+          "focal_mm": 79.0,
+          "clearance_px": [
+            265.18337732782174,
+            98.02293613367146,
+            265.18354722984714,
+            174.7319865018494
+          ],
+          "minimum_margin_met": true
+        }
+      ],
+      "frame_motion_after_wider_lens_px": 1.530617151171169,
+      "first_frame_at_20_3125_movement_px": 0.6214225364483136
+    },
+    "evidence_sha256": {
+      "entry_liquid_triangles.json": "401a435023cb010a6c75430225d937c41154d2a155f26c7f82947391087e4a7a",
+      "rabbit_liquid_triangles.json": "8415ba8a0156bbdb051439aa46d7a20d8338ec2c2ff3929f8a04d1fffc8fdd34",
+      "wet_boundaries.json": "1918a2225763f54fb37cf12dc8e710714c412ccec1384dc83efb24f5ee50674e",
+      "whole_frog_contacts.json": "89088aea4c61547abf87c7c3e17bc80b5360f24783f54db2417ce6e93e54363a",
+      "visible_support.json": "c58024afee6f5f45f6779ca7ddd8d2fa25c6cc021a8ed2dcbebfc9b58d1df2bd",
+      "bunny_pairs.json": "41c97ff91b48a965598f18d10826cdde9fdb477f163eec2266e0a5d6c92c04e3",
+      "leaf_triangles.json": "1d637ecc25d78230c115162e232ffbd1883e25f2bff9a7c25bca7109c3176e3c",
+      "bunny_glass.json": "dd68ada9eece17c5d073de531c398904a53a74bd589611bbd985e789d33621b2",
+      "showcase_sightlines.json": "e07cf4a25c750155838cbe0ca409639e06b0343787254d5c84c2923790c5b593",
+      "detail_sightlines.json": "67451e9095415d092ab87b116889d39df181ae5170a42fd7cff9fcc76de2c9e8",
+      "pressure_exchange.json": "181c890f5c8863674606af0bc20d5f97a911bb5ac718f3c4c0c19ae11789b540",
+      "resurfacing.json": "f9639f0da3345bad71ebd06fbd35f17c45eeec5dba13b6617a2dd18ae8eb3117",
+      "drop_sequence.json": "6ba9355ccdfbcb162416a2ab957d1e0afd71bb05ca948ca1aff8e7b7a9099701",
+      "resting_contact.json": "17aaf6c4209557d4367c2b94ace17772eb212dcd4e05b39c306e647e2fc4e7a6",
+      "mechanical_substeps.json": "75f5321089607d776e81ce570902111b8c0ebcc2838cd683dc1bea59ece41e35"
+    },
+    "geometry_maximum_liquid_inset_m": {
+      "entry": 0.005889294669032097,
+      "rabbit": 0.0038137745577841997
+    },
+    "water_response": {
+      "checkpoint_frame": 168,
+      "identical_prior_advanced_gauges": 168,
+      "control_gauges_sha256": "deae52a30ed048a9fbfa655bc2dbcb570c7bbc55a075e52f351b364e711bd464",
+      "fifth_release_frame": 172,
+      "fifth_first_contact_s": 8.541666666666666,
+      "near_character": {
+        "pre_hit_rms_max": 0.010348740500219436,
+        "after_hit_rms_peak": 0.03899999214790234,
+        "peak_time_s": 9.791666666666666,
+        "final_rms": 0.0026491186527477254
+      },
+      "open_water": {
+        "pre_hit_rms_max": 0.0069850248219524595,
+        "after_hit_rms_peak": 0.026554298609008382,
+        "peak_time_s": 11.916666666666666,
+        "final_rms": 0.018604461913088066
+      },
+      "walls": {
+        "west": {
+          "pre_hit_rms_max": 0.0039387994716252265,
+          "after_hit_rms_peak": 0.04899746401648606,
+          "peak_time_s": 11.5,
+          "final_rms": 0.0032751133788236817
+        },
+        "east": {
+          "pre_hit_rms_max": 0.004430862049897567,
+          "after_hit_rms_peak": 0.04818124729066921,
+          "peak_time_s": 10.875,
+          "final_rms": 0.015645132346781537
+        },
+        "south": {
+          "pre_hit_rms_max": 0.006373942489913502,
+          "after_hit_rms_peak": 0.043247163229437814,
+          "peak_time_s": 11.916666666666666,
+          "final_rms": 0.0017492061733726545
+        },
+        "north": {
+          "pre_hit_rms_max": 0.006816847785895789,
+          "after_hit_rms_peak": 0.03728123482325792,
+          "peak_time_s": 11.5,
+          "final_rms": 0.004647041172336994
+        }
+      },
+      "method": "Full three-dimensional coupled branches from the identical four-bunny state; control withholds only rabbit five. The pre-impact divergence includes CUDA transfer nondeterminism."
+    },
+    "visible_late_support": {
+      "loaded_steps": 1498,
+      "median_mm": 1.0540158255025744,
+      "p95_mm": 1.1343789170496164,
+      "maximum_mm": 1.2545556528493762,
+      "peak_step": 4074
+    },
+    "controls": {
+      "pair": "41c1a1dbc5f38a1acc380356d1baa87fe946e5b7bdb7d7d83c20ea58f56edb0a",
+      "four": "acb73d76bc7b6ac02ded78f11f7fe2349c4ee804de8bc7c430bd04b86480d8c4",
+      "unloaded": "8212ede1177bab9b0292ba1f5fa35c2389b0edf60d22b5dae949bbf57da2de38"
+    }
+  },
+  "paired_solve_evidence_sha256": "45c9d5966baa5c91d9d3e989a79560a442f9cded2f15b8e91edf83cd5b4f61d3"
+}

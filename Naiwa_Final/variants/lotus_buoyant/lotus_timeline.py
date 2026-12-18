@@ -5,6 +5,7 @@ from pathlib import Path
 import numpy as np
 from playback_timing import DISPLAY_FPS, PHYSICAL_FPS, PLAYBACK_SPEED
 from rolloff_events import digest
+from immersion_timing import profile
 
 HERE=Path(__file__).resolve().parent
 
@@ -39,7 +40,13 @@ def build():
                          ('leave_leaf','last_leaf_contact'),('touch_belly','first_belly_contact')]:
             actor[name]=event_time(e[key])
         actor['whole_scan_below_neighbouring_gauge_level']=event_time(measured.get('submerged_t_s'))
-        actor['sustained_surface_return']=event_time(measured.get('afloat_from_t_s'))
+        actor['gauge_surface_return']=event_time(measured.get('afloat_from_t_s'))
+        actor['sustained_surface_return']=None
+        if measured['passed']:
+            surfaces=profile(result_dir,measured,sha)
+            for label,field in [('fully_submerged','first_covered'),('deepest_full_immersion','deepest'),
+                                ('first_reemergence','first_exposed'),('sustained_surface_return','visible_return')]:
+                actor[label]=event_time(surfaces[field]/PHYSICAL_FPS)
         selected=next((r for r in rolls if r['bunny']==j),None)
         if selected:
             actor['roll_kind']=selected['kind'];actor['partner']=selected['partner']

@@ -1,0 +1,190 @@
+{
+  "passed": true,
+  "tolerance_m": 0.006,
+  "per_region_per_type_per_state": 2400,
+  "source_sha256": "ce7624edce80c9083dfd276badfd91f531e41d979071ff93fce00ce9055e0dad",
+  "sections": {
+    "entry_water": {
+      "passed": true,
+      "states": 145,
+      "source_sha256": "805453270dcdb38158da0f5703c2fd0ab3d0788990be46cfdb3adfbe79fa812e",
+      "manifest_sha256": "6e1fb12c642a0599712507760494dee174f9baf87d60c692e5d35857d382f5c9",
+      "counts": {
+        "surface_vertices": 19046761,
+        "triangles": 37457907,
+        "drop_observations": 17057,
+        "shared_glass_vertices": 203733
+      },
+      "boundary_worst": {
+        "character_to_glass": {
+          "clearance_m": 0.23501284100528252,
+          "sample": 49
+        },
+        "free_surface_to_glass": {
+          "clearance_m": -8.583068833445395e-08,
+          "sample": 118
+        },
+        "spray_to_glass": {
+          "clearance_m": 0.005808484313248208,
+          "sample": 70
+        }
+      },
+      "minimum_contact_edges": [
+        276,
+        276,
+        360,
+        360
+      ],
+      "maximum_shared_vertex_gap_m": 0.0,
+      "body_probes": {
+        "legs_feet": {
+          "probes": 610665,
+          "within_0.015_of_skin": 46964,
+          "max_confirmed_depth": 0.005020845681428909,
+          "inside_beyond_tolerance": 0,
+          "deepest_probe": {
+            "time": 0.8333333333333334,
+            "kind": "surface_vertex",
+            "local_position": [
+              0.7736324107827968,
+              -1.556454108879568,
+              0.4729385571058346
+            ]
+          }
+        },
+        "head": {
+          "probes": 608634,
+          "within_0.015_of_skin": 59400,
+          "max_confirmed_depth": 0.00560023495927453,
+          "inside_beyond_tolerance": 0,
+          "deepest_probe": {
+            "time": 0.9166666666666666,
+            "kind": "surface_vertex",
+            "local_position": [
+              0.24651271074829026,
+              1.3264875014483735,
+              0.3176389752313587
+            ]
+          }
+        },
+        "side_limbs": {
+          "probes": 607694,
+          "within_0.015_of_skin": 128982,
+          "max_confirmed_depth": 0.0046953847631812096,
+          "inside_beyond_tolerance": 0,
+          "deepest_probe": {
+            "time": 2.375,
+            "kind": "surface_vertex",
+            "local_position": [
+              0.70680619217097,
+              -0.4970796392996585,
+              0.37988912672695174
+            ]
+          }
+        },
+        "torso_belly": {
+          "probes": 453566,
+          "within_0.015_of_skin": 119698,
+          "max_confirmed_depth": 0.00014490264584310353,
+          "inside_beyond_tolerance": 0,
+          "deepest_probe": {
+            "time": 3.2916666666666665,
+            "kind": "surface_vertex",
+            "local_position": [
+              -0.5650522509738638,
+              0.7144399006264776,
+              0.2471605411720204
+            ]
+          }
+        }
+      }
+    },
+    "water": {
+      "passed": true,
+      "states": 325,
+      "source_sha256": "7c001278e764c81f25cd5a75d2f9335ebe4f2140d0ba9e1e1bfeab37ee0d4b1c",
+      "manifest_sha256": "14a051f41f2ef1e194aab717f36a04880b1f9979b589f844477e67d04568655a",
+      "counts": {
+        "surface_vertices": 33301694,
+        "triangles": 64228357,
+        "drop_observations": 772,
+        "shared_glass_vertices": 441942
+      },
+      "boundary_worst": {
+        "character_to_glass": {
+          "clearance_m": 0.24966643459497107,
+          "sample": 221
+        },
+        "free_surface_to_glass": {
+          "clearance_m": -8.583068833445395e-08,
+          "sample": 0
+        },
+        "spray_to_glass": {
+          "clearance_m": 0.2543374905091902,
+          "sample": 298
+        }
+      },
+      "minimum_contact_edges": [
+        284,
+        284,
+        372,
+        368
+      ],
+      "maximum_shared_vertex_gap_m": 0.0,
+      "body_probes": {
+        "legs_feet": {
+          "probes": 1560591,
+          "within_0.015_of_skin": 158254,
+          "max_confirmed_depth": 0.0033306076657027006,
+          "inside_beyond_tolerance": 0,
+          "deepest_probe": {
+            "time": 1.4166666666666667,
+            "kind": "surface_vertex",
+            "local_position": [
+              -0.6551297417704632,
+              -1.573296554594706,
+              0.2752312150332408
+            ]
+          }
+        },
+        "head": {
+          "probes": 1561687,
+          "within_0.015_of_skin": 147831,
+          "max_confirmed_depth": 0.0001869439729489386,
+          "inside_beyond_tolerance": 0,
+          "deepest_probe": {
+            "time": 9.333333333333334,
+            "kind": "triangle_centroid",
+            "local_position": [
+              -0.1496116578480823,
+              1.529006714804834,
+              0.04643977589740375
+            ]
+          }
+        },
+        "side_limbs": {
+          "probes": 1562060,
+          "within_0.015_of_skin": 422603,
+          "max_confirmed_depth": 0.0005086501478217542,
+          "inside_beyond_tolerance": 0,
+          "deepest_probe": {
+            "time": 0.0,
+            "kind": "surface_vertex",
+            "local_position": [
+              -0.8283242845370832,
+              -0.4929548342814141,
+              0.2587715195659896
+            ]
+          }
+        },
+        "torso_belly": {
+          "probes": 197394,
+          "within_0.015_of_skin": 109831,
+          "max_confirmed_depth": 0.0,
+          "inside_beyond_tolerance": 0
+        }
+      }
+    }
+  },
+  "scope": "All surface and character vertices checked against four sides and bottom. Wall indices checked at every state. Exact ellipsoid coordinate extrema bound the spray against the finite rim, tank and exterior floor. Stratified near-body sampling with closest triangles and oriented winding, using actual belly deformation. Shared endpoint included in each section."
+}

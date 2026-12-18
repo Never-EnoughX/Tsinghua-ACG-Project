@@ -8,7 +8,8 @@ import taichi as ti
 
 from replay_entry_water import HERE,ENTRY,Tank,TankBody,cuda,atomic_npz,finish_cuda
 from bunny_water import save_json,surface_plane
-from water_deep import ReconstructionGrid,extrapolate_incident_surface
+from water_deep import extrapolate_incident_surface
+from stable_sums import reconstruction,METHOD
 from tank_bounds import RIM_HEIGHT,GLASS_THICKNESS,GALLERY_FLOOR,SIDE_NAMES
 from water_plant_contact import PlantContact
 from lotus_contact import LotusSystem
@@ -19,7 +20,7 @@ def solve():
     out=HERE/'.work/entry_raw';index=out/'.density';index.mkdir(parents=True,exist_ok=True)
     public=HERE/'cache/entry_water';public.mkdir(parents=True,exist_ok=True)
     with np.load(ENTRY/'cache/geometry/skin_sdf.npz') as f:sim=Tank(.045,dict(f),2.16,9.)
-    volume=ReconstructionGrid(sim);body=TankBody()
+    volume=reconstruction(sim);body=TankBody()
     body.center_of_mass[0]+=.97
     body.velocity[0]=-.84
     leaf=LotusSystem();plant=PlantContact(sim,leaf.paint_state())
@@ -32,6 +33,7 @@ def solve():
           'marker_spacing','fps','duration','substeps','pressure_iterations','density_ratio','exterior_motion')}
     meta.update(frames=145,grid=list(sim.shape),recording_air_top=sim.air_top,gpu=ti.lang.impl.get_runtime().prog.get_kernel_profiler_device_name(),
         wall_boundary='Zero normal MAC velocity and Neumann pressure. Tangential MAC velocities, preprojection velocities and valid interpolation weights reflect evenly into wall ghosts before divergence and after projection.')
+    if sim.stable:meta['scatter_sum']=METHOD
     save_json(index/'run.json',meta)
     poses={k:[] for k in ('time','position','quaternion','velocity','angular_velocity','roll_deg','pitch_deg','immersed_volume','hull_bottom',
                             'measured_level_at_body','water_force','water_torque','incident_plane')}

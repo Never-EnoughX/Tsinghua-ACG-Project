@@ -22,28 +22,21 @@ from lotus_frame_inputs import common_digest,frame_digest
 from lotus_binding import inspect as inspect_plant
 from lotus_side_camera import fit_camera
 
+from showcase_stage import bulk_water, dress_tank, illuminate
+
 KEY=(-1.00,-6.60,6.65)
-SCATTER=.30
 
 
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def optics(scene):
+def optics(scene,showcase=False):
     pane=studio(vessel,BOTTOM)
     mats=vessel.water_materials(pane)
     for m in mats[:2]:
-        nodes=m.node_tree.nodes;link=m.node_tree.links
-        absorb=next(n for n in nodes if n.type=='VOLUME_ABSORPTION')
-        scatter=nodes.new('ShaderNodeVolumeScatter');scatter.name='Suspended matter'
-        absorb.inputs['Density'].default_value=.19
-        scatter.inputs['Color'].default_value=(.38,.75,.92,1.)
-        scatter.inputs['Density'].default_value=SCATTER
-        scatter.inputs['Anisotropy'].default_value=.03
-        add=nodes.new('ShaderNodeAddShader')
-        link.new(absorb.outputs[0],add.inputs[0]);link.new(scatter.outputs[0],add.inputs[1])
-        link.new(add.outputs[0],nodes.get('Material Output').inputs['Volume'])
+        bulk_water(m,showcase=showcase)
+    if showcase:dress_tank(scene,base,mats)
     return mats
 
 
@@ -134,8 +127,9 @@ def receive_top_only(materials,axes,height):
         l.new(smp.outputs['Color'],sub.inputs[0]);l.new(sep.outputs[2],sub.inputs[1])
         gate=n.new('ShaderNodeMath');gate.operation='LESS_THAN';gate.inputs[1].default_value=.24
         l.new(sub.outputs[0],gate.inputs[0])
-        amp=n.new('ShaderNodeMath');amp.operation='MULTIPLY';amp.inputs[1].default_value=SCATTER
-        l.new(gate.outputs[0],amp.inputs[0]);l.new(amp.outputs[0],n['Suspended matter'].inputs['Density'])
+        density=next(node for node in n if node.type=='PRINCIPLED_VOLUME').inputs['Density']
+        amp=n.new('ShaderNodeMath');amp.operation='MULTIPLY';amp.inputs[1].default_value=density.default_value
+        l.new(gate.outputs[0],amp.inputs[0]);l.new(amp.outputs[0],density)
 
 
 def read_track(path):
@@ -171,7 +165,10 @@ def main(a):
     with np.load(cache/'water_gauges.npz') as z:axes=(z['x'],z['y']);heights=z['height']
     bpy.ops.wm.read_factory_settings(use_empty=True)
     s=bpy.context.scene;configure(s,a.width,a.samples,a.cpu)
-    mats=optics(s);frog=base.actor()
+    showcase=a.shot.startswith('showcase_')
+    mats=optics(s,showcase)
+    if showcase:illuminate(s,base,a.width)
+    frog=base.actor()
     initial_v=reference['leaf_vertices'] if leaf is None else leaf['vertices'][0]
     initial_stem=reference['leaf_stem_nodes'] if leaf is None else leaf['stem'][0]
     if trial is not None:
@@ -179,6 +176,12 @@ def main(a):
                                      trial['leaf_stem_nodes'][a.trial_frame])
     plant=Plant(base,initial_v,faces,initial_stem)
     camera=base.camera('Lotus tank',*camera_pose(a.shot));s.camera=camera
+    if showcase:
+        camera.data.type='PERSP'
+        camera.data.sensor_fit='HORIZONTAL'
+        camera.data.sensor_width=36.
+        camera.data.shift_x=camera.data.shift_y=0.
+        camera.data.dof.use_dof=False
     if not is_entry:
         belly=next(o for o in frog.children if o.name=='Belly')
         mapping=register_skin(belly.data,source['belly_rest'])
@@ -247,10 +250,22 @@ def main(a):
                 eye,look,lens=camera_pose(tag);camera.location=eye;camera.data.lens=lens;base.aim(camera,look)
             if a.shot=='sidestudy':
                 eye,look,lens=fit_camera(source,leaf,tag);camera.location=eye;camera.data.lens=lens;base.aim(camera,look)
-            if tag=='surface_cast':receive_top_only(mats,axes,heights[hi])
+            if tag=='surface_cast':
+                # Scope the absorbing backing and measured test layer to
+                # this pair of diagnostic stills, including multi-frame runs.
+                stage=bpy.data.objects['Continuous studio surround outside the clear glass']
+                background=stage.data.materials[0]
+                receive_top_only(mats,axes,heights[hi])
             plant.cast_blade_shadow(tag not in ('open','surface_open'))
             dest=folder/(f'{a.shot}_{i:04d}_{tag}.png' if a.still else f'frame_{i:04d}.png')
             s.render.filepath=str(dest);bpy.ops.render.render(write_still=True)
+            if tag=='surface_open':
+                stage.data.materials[0]=background
+                for mat in mats[:2]:
+                    tree=mat.node_tree
+                    density=next(n for n in tree.nodes if n.type=='PRINCIPLED_VOLUME').inputs['Density']
+                    for link in list(density.links):tree.links.remove(link)
+                plant.cast_blade_shadow(True)
             if not still_complete(dest):raise IOError(dest)
             report[dest.name]=dict(digest=signature,png_sha256=sha(dest),frame=i,water=water.name,water_sha256=water_hash,
                 renderer='Cycles',denoiser=post,samples=a.samples,cast_shadow=tag in ('cast','surface_cast'),

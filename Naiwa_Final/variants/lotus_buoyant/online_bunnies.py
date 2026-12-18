@@ -21,7 +21,7 @@ class OnlineBunnies:
         self.model.live_water=True
         self.skin=self.model.belly()
         self.toys=self.model.toys(self.skin,self.body.mass)
-        self.scan_trees=[ScanTree(toy.scan) for toy in self.toys]
+        self.scan_trees=[ScanTree(rigid.visible_scan(toy)) for toy in self.toys]
         self.support_method='bvh'
         self.support_bench_frames=[]
         self.leaf=LotusSystem()
@@ -93,16 +93,18 @@ class OnlineBunnies:
         self.gaps.fill(1.);self.step_lifts.fill(0.)
         for j,toy in enumerate(self.toys):
             c=(toy.p-p)@R
-            if not toy.active or not -.24<c[2]<1.04 or np.any(abs(c[:2]-[0.,.1])>[.98,.79]):
+            if not toy.active or c[2]<=-.24 or np.any(abs(c[:2]-[0.,.1])>[1.03,.86]):
+                continue
+            if (toy.center-p)@R[:,2]-toy.reach>s.support_ceiling():
                 continue
             if field is None:
                 heights=s.grid[:,:,0]+np.einsum('ijk,k->ij',s.grid_basis,s.q)
-                field=SurfaceBounds(heights,s.origin,s.dx)
+                field=SurfaceBounds(heights,s.origin,s.dx,make_tiles=self.support_method=='bvh')
             gap,vertex,i,k,_=self.scan_trees[j].query(field,toy.rot.T@R,c,max(.75,c[2]),self.support_method)
             if probe:
                 cases.append((j,c,toy.rot.T@R,max(.75,c[2])))
             if vertex<0:continue
-            lift=max(0.,.0012-gap)
+            lift=max(0.,rigid.SCAN_CLEARANCE-gap)
             self.maximum_raw_projection[j]=max(lift,self.maximum_raw_projection[j])
             if lift>.045:
                 self.large_projection_count[j]+=1
@@ -121,7 +123,7 @@ class OnlineBunnies:
         if cases:
             self.support_bench_frames.append((self.n,field.h.copy(),cases))
 
-    def advance(self,incident_plane,impulse,angular_impulse):
+    def advance(self,incident_plane,impulse,angular_impulse,*,observe=None):
         plane=np.asarray(incident_plane,dtype=float)
         linear=np.asarray(impulse,dtype=float)
         angular=np.asarray(angular_impulse,dtype=float)
@@ -153,14 +155,21 @@ class OnlineBunnies:
             self.leaf_load.append(leaf_load)
             impulses=np.zeros(5);gaps=np.ones(5)
             for j,toy in enumerate(self.toys):
-                impulses[j],gaps[j]=toy.contact(self.body,self.skin,ts)
+                impulses[j],gaps[j]=toy.contact(self.body,self.skin,ts,self.scan_trees[j],dt,self.support_method)
             self.model.now=ts
             for a,b in self.model.pairs(self.toys):
                 self.pair_count[a,b]+=1
             for toy in self.toys:
                 self.model.body_sides(toy,self.body,self.skin,ts)
             self.boundary_projection()
+            # Belly, flank and rabbit contact can move a previously cleared
+            # toy back into a pane. Resolve any remaining penetration before
+            # sampling, including the substeps between movie frames.
+            for toy in self.toys:
+                self.model.glass_contacts(toy,residual_only=True)
             self.model.micro(self.toys,ts)
+            if observe is not None:
+                observe(self,ts)
             self.frame_impulse+=impulses
             self.detail.append((ts,gaps,impulses,np.array([toy.center[2] for toy in self.toys])))
         self.n+=1

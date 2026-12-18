@@ -1,4 +1,4 @@
-"""Compare the three detail cameras against posed triangles with Blender's CPU BVH."""
+"""Compare detail cameras against posed triangles with Blender's CPU BVH."""
 import json
 from pathlib import Path
 import sys
@@ -17,7 +17,7 @@ from tank_bounds import GLASS_THICKNESS, HALF_X, HALF_Y, RIM_HEIGHT
 WIDTH, HEIGHT = 1920, 1080
 EVENTS = [(10, 1), (24, 1), (27, 1), (34, 1), (38, 1), (51, 1),
           (68, 1), (81, 1), (98, 1), (110, 1), (198, 4), (199, 4),
-          (199, 5), (208, 4), (232, 4), (237, 4), (247, 4), (260, 4)]
+          (199, 5), (208, 4), (232, 4), (237, 4), (247, 4), (250, 4), (260, 4)]
 
 
 def camera_basis(pose):

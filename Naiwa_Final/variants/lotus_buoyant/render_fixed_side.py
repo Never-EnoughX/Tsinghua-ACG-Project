@@ -23,6 +23,8 @@ WORK = Path(os.environ.get('NAIWA_FIXED_SIDE_WORK',CANONICAL)).resolve()
 SECTIONS = ('entry','rabbit')
 SHARED_ENTRY_STILLS = (0,34,70,143)
 WIDTH, SAMPLES = 1280, 40
+HEIGHT = None
+WORKER_SCRIPT = Path(__file__).resolve()
 
 
 def camera_id():
@@ -41,12 +43,32 @@ def worker(section, frames):
     try:
         render_lotus.main(SimpleNamespace(
             section=section, frames=frames, shot=shot, output=WORK / section,
-            width=WIDTH, samples=SAMPLES, cpu=False, trial=None, proxy_water=False,
+            width=WIDTH, samples=SAMPLES, cpu=os.environ.get('NAIWA_CYCLES_CPU')=='1', trial=None, proxy_water=False,
             still=False, shadow_test=False, water=HERE/'cache/water',
             lotus=HERE/'cache/lotus.npz', contact=HERE/'cache/contact.npz',
         ))
     finally:
         render_lotus.camera_pose = normal_pose
+
+
+class FrameInputs(dict):
+    """Default GPU signatures plus the corresponding CPU Cycles signatures.
+
+    The selected OpenImageDenoise device is part of each signed frame.
+    A CPU render can share a shot with GPU source frames, but the two
+    fingerprints cannot be exchanged by just relabeling a manifest row.
+    """
+    def __init__(self, cpu_common):
+        super().__init__()
+        self.cpu_common=cpu_common
+
+    def signature(self, i, denoiser):
+        digest,water_hash,_=self[i]
+        if denoiser=='OPENIMAGEDENOISE_GPU':
+            return digest
+        if denoiser=='OPENIMAGEDENOISE_CPU':
+            return frame_digest(self.cpu_common,water_hash,i)
+        raise ValueError(f'Unrecognized Cycles denoiser device: {denoiser}')
 
 
 def inputs(section):
@@ -82,7 +104,7 @@ def inputs(section):
                                     for i,r in enumerate(rows))):
         raise ValueError(f'{section}: the optical water frame sequence is not contiguous.')
     common=common_digest(section,camera_id(),WIDTH,SAMPLES,water,track,leaf)
-    expected={}
+    expected=FrameInputs(common_digest(section,camera_id(),WIDTH,SAMPLES,water,track,leaf,'OPENIMAGEDENOISE_CPU'))
     for i,row in enumerate(rows[:-1]):
         filename=f'F{i:04d}.npz'
         if row['file']!=filename:raise ValueError(f'Unexpected water frame filename {row["file"]}')
@@ -126,17 +148,22 @@ def selected(section,count):
 
 def correct_image(dest,row,i,expected):
     digest,water_hash,water_file=expected[i]
+    device=row.get('denoiser')
+    if device not in ('OPENIMAGEDENOISE_GPU','OPENIMAGEDENOISE_CPU'):return False
+    if device=='OPENIMAGEDENOISE_CPU':
+        if not isinstance(expected,FrameInputs):return False
+        digest=expected.signature(i,device)
     eye,focus,lens=camera_pose()
     if (row.get('digest')!=digest or row.get('frame')!=i or row.get('water')!=water_file
             or row.get('water_sha256')!=water_hash or row.get('camera')!=list(eye)
             or row.get('focus')!=list(focus) or row.get('lens')!=lens or row.get('samples')!=SAMPLES
-            or row.get('denoiser')!='OPENIMAGEDENOISE_GPU' or row.get('cast_shadow') is not True
+            or row.get('cast_shadow') is not True
             or row.get('renderer')!='Cycles' or not dest.is_file()):
         return False
     with dest.open('rb') as stream:
         header=stream.read(24)
         if len(header)!=24 or header[:8]!=bytes.fromhex('89504e470d0a1a0a'):return False
-        if struct.unpack('>II',header[16:24])!=(WIDTH,WIDTH*9//16):return False
+        if struct.unpack('>II',header[16:24])!=(WIDTH,HEIGHT or WIDTH*9//16):return False
         stream.seek(-12,2)
         if stream.read()!=bytes.fromhex('0000000049454e44ae426082'):return False
     return row.get('png_sha256')==sha(dest)
@@ -171,7 +198,7 @@ def render(blender, section, indices, expected, env):
                     partial=manifest.with_suffix('.new')
                     partial.write_text(json.dumps(rows,indent=2));partial.replace(manifest)
                 subprocess.run([str(blender), '-b', '--factory-startup', '--python-exit-code', '1',
-                                '-P', str(Path(__file__).resolve()), '--', '--section', section,
+                                '-P', str(WORKER_SCRIPT), '--', '--section', section,
                                 '--frames', *map(str, batch)], env=env, cwd=HERE,
                                stdout=notes, stderr=subprocess.STDOUT)
                 batch = pending(section, batch, expected)

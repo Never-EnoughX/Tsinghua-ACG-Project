@@ -1,0 +1,140 @@
+{
+  "passed": true,
+  "source_sha256": "44fb83f11238c85f3062ef26d7fafc221a734ba756fcb2b3b51ed4b7daba0f3d",
+  "contact_sha256": "7c001278e764c81f25cd5a75d2f9335ebe4f2140d0ba9e1e1bfeab37ee0d4b1c",
+  "leaf_sha256": "de25295d5385721a191d4ad2a24806e486f4d08b4dab951032272b0cc76d54f9",
+  "scan_sha256": "6c7bc3eb3efeac8f0fea5e1d1999ac8270ae133123ed77dc5f4d63a6f5dab387",
+  "indexed_vertices": 35236,
+  "rendered_leaf_and_stem": {
+    "recorded_states": 325,
+    "bvh_checks": 107,
+    "intersections": []
+  },
+  "loaded_contacts": [
+    {
+      "bunny": 1,
+      "leaf": {
+        "loaded_steps": 268,
+        "median_mm": 0.44994050404056907,
+        "p95_mm": 0.45021384285064414,
+        "maximum_mm": 1.0227032471448183,
+        "peak_step": 449
+      },
+      "belly": {
+        "loaded_steps": 165,
+        "median_mm": 0.9692151215858757,
+        "p95_mm": 1.176648843102157,
+        "maximum_mm": 3.4514078870415688,
+        "peak_step": 739
+      }
+    },
+    {
+      "bunny": 2,
+      "leaf": {
+        "loaded_steps": 277,
+        "median_mm": 0.44991186587139964,
+        "p95_mm": 0.4643628373742099,
+        "maximum_mm": 1.265334663912654,
+        "peak_step": 1106
+      },
+      "belly": {
+        "loaded_steps": 160,
+        "median_mm": 0.8970303751993924,
+        "p95_mm": 1.2071414734236896,
+        "maximum_mm": 3.4258668310940266,
+        "peak_step": 1390
+      }
+    },
+    {
+      "bunny": 3,
+      "leaf": {
+        "loaded_steps": 273,
+        "median_mm": 0.4497262998484075,
+        "p95_mm": 0.4503960197325796,
+        "maximum_mm": 1.1797223705798388,
+        "peak_step": 1781
+      },
+      "belly": {
+        "loaded_steps": 75,
+        "median_mm": 0.9690950973890722,
+        "p95_mm": 1.1582448845729232,
+        "maximum_mm": 1.1879921657964587,
+        "peak_step": 1856
+      }
+    },
+    {
+      "bunny": 4,
+      "leaf": {
+        "loaded_steps": 267,
+        "median_mm": 0.4499586939346045,
+        "p95_mm": 0.45025737199466676,
+        "maximum_mm": 1.117559033446014,
+        "peak_step": 2154
+      },
+      "belly": {
+        "loaded_steps": 777,
+        "median_mm": 0.7664570002816617,
+        "p95_mm": 1.063942746259272,
+        "maximum_mm": 3.508175490424037,
+        "peak_step": 3360
+      }
+    },
+    {
+      "bunny": 5,
+      "leaf": {
+        "loaded_steps": 282,
+        "median_mm": 0.44976714707445353,
+        "p95_mm": 0.45319372875383124,
+        "maximum_mm": 1.3301679864525795,
+        "peak_step": 2899
+      },
+      "belly": {
+        "loaded_steps": 1844,
+        "median_mm": 0.9544707136228681,
+        "p95_mm": 1.1638578493148088,
+        "maximum_mm": 1.3137817149981856,
+        "peak_step": 3307
+      }
+    }
+  ],
+  "settled_fifth": {
+    "loaded_steps": 1498,
+    "median_mm": 0.9370475017931312,
+    "p95_mm": 1.0261357296258211,
+    "maximum_mm": 1.1392515152692795,
+    "peak_step": 3853
+  },
+  "border_review": [
+    {
+      "bunny": 1,
+      "step": 739,
+      "patch_mm": 32.909538596868515,
+      "full_body_mm": 3.4514078870415688
+    },
+    {
+      "bunny": 2,
+      "step": 1147,
+      "patch_mm": 7.801967207342386,
+      "full_body_mm": 1.0792410466820002
+    },
+    {
+      "bunny": 2,
+      "step": 1390,
+      "patch_mm": 3.84099711664021,
+      "full_body_mm": 3.4258668310940266
+    },
+    {
+      "bunny": 4,
+      "step": 3270,
+      "patch_mm": 1.8004408339038491,
+      "full_body_mm": 1.8004408339038491
+    },
+    {
+      "bunny": 4,
+      "step": 3360,
+      "patch_mm": 18.594009801745415,
+      "full_body_mm": 3.508175490424037
+    }
+  ],
+  "scope": "Upper bounds on the distance from indexed scan vertices to the blade or character triangles after each positive normal impulse. Rebound can already separate surfaces. Beyond 1.5 mm from the white elastic patch, also test the surrounding body. Settled uses the elastic patch alone from playback 19.5 s at 384 Hz. Additional test of the thickened leaf with petiole at 24 Hz."
+}

@@ -1,0 +1,274 @@
+{
+  "first": 0,
+  "last": 144,
+  "passed": true,
+  "limit_m": 0.0059,
+  "pose_sha256": "805453270dcdb38158da0f5703c2fd0ab3d0788990be46cfdb3adfbe79fa812e",
+  "tested": {
+    "vertices": 4347159,
+    "centroids": 8261986,
+    "edge_midpoints": 12607580
+  },
+  "before_peak_m": 0.0070148054510355,
+  "after_peak_m": 0.0058379992842674255,
+  "changes": {
+    "F0025.npz": {
+      "tested": {
+        "vertices": 35650,
+        "centroids": 68325,
+        "edge_midpoints": 103948
+      },
+      "projections": {
+        "edge_midpoints": 1,
+        "vertices": 1
+      },
+      "moved": 22,
+      "max_shift_m": 0.007547315545524396,
+      "min_area_projection": 0.4857105129243741,
+      "initial_peak_m": 0.006538109853863716,
+      "final_peak_m": 0.004725808743387461,
+      "old_sha256": "d28e58353a170e84abd2246530505775a1fd2b3f3f83554a2379a7961280aa55",
+      "new_sha256": "173d5598758edc0a1f40af274fd1bfa995fbd7218211779ac9bb3d32e4fae3b9"
+    },
+    "F0026.npz": {
+      "tested": {
+        "vertices": 39388,
+        "centroids": 75412,
+        "edge_midpoints": 114774
+      },
+      "projections": {
+        "vertices": 1
+      },
+      "moved": 7,
+      "max_shift_m": 0.006661455391777016,
+      "min_area_projection": 0.4575391563754695,
+      "initial_peak_m": 0.006011476740241051,
+      "final_peak_m": 0.005606179591268301,
+      "old_sha256": "8172422f3f5be9e45fc5da123911e6fc804890f7a2a5d4ef15e51717f881e873",
+      "new_sha256": "e78e1fe9ef2f8b1afd056186d22cbde88d23417728378d33217436d895dea596"
+    },
+    "F0036.npz": {
+      "tested": {
+        "vertices": 25203,
+        "centroids": 48551,
+        "edge_midpoints": 73754
+      },
+      "projections": {
+        "vertices": 1
+      },
+      "moved": 21,
+      "max_shift_m": 0.006646514959529207,
+      "min_area_projection": 0.5338411115628215,
+      "initial_peak_m": 0.0059965080581605434,
+      "final_peak_m": 0.004174929577857256,
+      "old_sha256": "5d7634dd5e3d739c020d16b6abeb0494b80f55c3112d0f2fe21e851f69144192",
+      "new_sha256": "434c2525620959d5af59450522698d0699755fa3b1b0498e68f80f7442d35002"
+    },
+    "F0038.npz": {
+      "tested": {
+        "vertices": 29775,
+        "centroids": 57650,
+        "edge_midpoints": 87410
+      },
+      "projections": {
+        "edge_midpoints": 1
+      },
+      "moved": 10,
+      "max_shift_m": 0.007664811254188419,
+      "min_area_projection": 0.527390305239653,
+      "initial_peak_m": 0.0070148054510355,
+      "final_peak_m": 0.004887957591563463,
+      "old_sha256": "5c588ca35d668e9e7b8f31cd59001f9ce1c7a4e6c3da799262e72c32f97aef5d",
+      "new_sha256": "a09a6c801b53a951c8be2c511f5d74f6aa3a978ab8f30b0cb93c9ba3f423ac1c"
+    },
+    "F0044.npz": {
+      "tested": {
+        "vertices": 48365,
+        "centroids": 94786,
+        "edge_midpoints": 143167
+      },
+      "projections": {
+        "edge_midpoints": 1
+      },
+      "moved": 63,
+      "max_shift_m": 0.006613680409714369,
+      "min_area_projection": 0.3824522620801806,
+      "initial_peak_m": 0.005963702220469713,
+      "final_peak_m": 0.004030412994325161,
+      "old_sha256": "ac59684348558af88f562f6c216cf7ac8697db67b222d4365d13a95908591865",
+      "new_sha256": "eab37144206c0c173dd57710b40342b0d68cfe8f62a81a22e9e536488f812293"
+    },
+    "F0047.npz": {
+      "tested": {
+        "vertices": 49883,
+        "centroids": 97296,
+        "edge_midpoints": 147189
+      },
+      "projections": {
+        "vertices": 1
+      },
+      "moved": 29,
+      "max_shift_m": 0.007457523626164048,
+      "min_area_projection": 0.34498548539033064,
+      "initial_peak_m": 0.006807524245232344,
+      "final_peak_m": 0.004459100775420666,
+      "old_sha256": "e8d4caa64bd1416de295163639ba213d9d225aafa0ade25cdabf58a59e3fdd65",
+      "new_sha256": "9173adf3b71d4e5d38f6e48db8f5f2b86883dcea71a347ad6664dbd98b762936"
+    },
+    "F0049.npz": {
+      "tested": {
+        "vertices": 49055,
+        "centroids": 95422,
+        "edge_midpoints": 144478
+      },
+      "projections": {
+        "edge_midpoints": 2
+      },
+      "moved": 22,
+      "max_shift_m": 0.006670056336271369,
+      "min_area_projection": 0.20507839592296284,
+      "initial_peak_m": 0.006020059809088707,
+      "final_peak_m": 0.004591570235788822,
+      "old_sha256": "ce35168f2dbb061fae0eeabc0499ba2e337f093044387a53aafcb6616435c172",
+      "new_sha256": "b2a82182ae70df284f587d94a7401bef2a3275a7dc439d9b982ce0ed1d58c379"
+    },
+    "F0051.npz": {
+      "tested": {
+        "vertices": 48545,
+        "centroids": 94123,
+        "edge_midpoints": 142722
+      },
+      "projections": {
+        "vertices": 1
+      },
+      "moved": 10,
+      "max_shift_m": 0.006837342200300393,
+      "min_area_projection": 0.682911135599451,
+      "initial_peak_m": 0.006187330931425095,
+      "final_peak_m": 0.005092460196465254,
+      "old_sha256": "6eed959de870d5cb4f8e59cf139ad97c829613b0edc4df8d0b8bc97db62e5a6a",
+      "new_sha256": "65d906dc8fba8dae03f62c9cf53b7821bee8a3fbb3d070a1c737f1e9c7422e4d"
+    },
+    "F0052.npz": {
+      "tested": {
+        "vertices": 48424,
+        "centroids": 93895,
+        "edge_midpoints": 142358
+      },
+      "projections": {
+        "centroids": 1
+      },
+      "moved": 12,
+      "max_shift_m": 0.007902605509202467,
+      "min_area_projection": 0.6193963608114311,
+      "initial_peak_m": 0.006203471217304468,
+      "final_peak_m": 0.005806006956845522,
+      "old_sha256": "1aabfb42892349042805ce0523337cf49d8b5f9f479cce912aba3c9c0297e130",
+      "new_sha256": "c25c411d5f2f775c9e517dd81649e2f75da25e8cfff442fccfed0c555ff61379"
+    },
+    "F0053.npz": {
+      "tested": {
+        "vertices": 47661,
+        "centroids": 92294,
+        "edge_midpoints": 139996
+      },
+      "projections": {
+        "edge_midpoints": 2,
+        "vertices": 1
+      },
+      "moved": 18,
+      "max_shift_m": 0.013396081905863276,
+      "min_area_projection": 0.32162753912479136,
+      "initial_peak_m": 0.006177293602377176,
+      "final_peak_m": 0.00578425033017993,
+      "old_sha256": "fe6cfc0b2a08268b3621f55949eb2e091722eccc556fda65f6b6d1b6a3ba4047",
+      "new_sha256": "f32e576ff9c93dcabc923ca59d49629e4c74122c17c21d7f3e49e9c075d5cad9"
+    },
+    "F0055.npz": {
+      "tested": {
+        "vertices": 45727,
+        "centroids": 88441,
+        "edge_midpoints": 134211
+      },
+      "projections": {
+        "edge_midpoints": 1
+      },
+      "moved": 29,
+      "max_shift_m": 0.0071040293498325175,
+      "min_area_projection": 0.539384054302331,
+      "initial_peak_m": 0.0064540221355855465,
+      "final_peak_m": 0.005672633182257414,
+      "old_sha256": "02d26930ddfee507b28ae4c8006eacac731397d59efc182ef8a411db42091260",
+      "new_sha256": "0050f0cfab9646fe63d027c2e9c0414f856aafdcd8f464f6ac1cee301661dbfe"
+    },
+    "F0056.npz": {
+      "tested": {
+        "vertices": 46345,
+        "centroids": 89940,
+        "edge_midpoints": 136294
+      },
+      "projections": {
+        "vertices": 1
+      },
+      "moved": 8,
+      "max_shift_m": 0.006937356252046567,
+      "min_area_projection": 0.6551953028503044,
+      "initial_peak_m": 0.006287237163633108,
+      "final_peak_m": 0.004510886967182159,
+      "old_sha256": "ae5dce4e022d604b0605f1228828af05c9ef413dcff3643e37dedebf867ac05e",
+      "new_sha256": "63f02c78ab484e103e7d8c981c4396684a5474f508918f82f7ca2982e33b1d0e"
+    },
+    "F0058.npz": {
+      "tested": {
+        "vertices": 50564,
+        "centroids": 98173,
+        "edge_midpoints": 148781
+      },
+      "projections": {
+        "vertices": 1
+      },
+      "moved": 10,
+      "max_shift_m": 0.006725118947869853,
+      "min_area_projection": 0.6113167225491595,
+      "initial_peak_m": 0.006075119599699974,
+      "final_peak_m": 0.005462163127958775,
+      "old_sha256": "ec8d049fd3d3e2272b01bafc119dda0bf14ac8bcc13b7b7f8d643c79a28b1f53",
+      "new_sha256": "6873879dc5bd55cbacf9475b96e48eec3ea9c91cb39bd0594d3e6a662e12c220"
+    },
+    "F0060.npz": {
+      "tested": {
+        "vertices": 53890,
+        "centroids": 104283,
+        "edge_midpoints": 158212
+      },
+      "projections": {
+        "vertices": 1
+      },
+      "moved": 7,
+      "max_shift_m": 0.006586024217876935,
+      "min_area_projection": 0.8214415736430941,
+      "initial_peak_m": 0.005936057306826115,
+      "final_peak_m": 0.004658618476241827,
+      "old_sha256": "b78c0e5817848b818ee449d4ab52540c7446acd4b78a5fb1824638e25c9c6a40",
+      "new_sha256": "87c67e6382b88d5892aa3b7f205d6651a649e2ea27c86d740d2a508d2e22d4a0"
+    },
+    "F0068.npz": {
+      "tested": {
+        "vertices": 51490,
+        "centroids": 96140,
+        "edge_midpoints": 147632
+      },
+      "projections": {
+        "edge_midpoints": 1
+      },
+      "moved": 11,
+      "max_shift_m": 0.006575903245315215,
+      "min_area_projection": 0.635062594943916,
+      "initial_peak_m": 0.005925899371504784,
+      "final_peak_m": 0.005418114364147186,
+      "old_sha256": "ed71e4c3b65cc958364bdcf864739245dee20c1eef1605f804c57f286d321207",
+      "new_sha256": "ca0d6640fb734ef70aaf6722003409c7a63e8aa33a268cb2ee581ce84010da04"
+    }
+  },
+  "scope": "Full entry OBJ bounds. Nearest triangle normal and oriented three-ray sign. Water vertices, edge midpoints and face centroids before and after local surface projection. No rigid pose, particle, topology or glass contact edits."
+}

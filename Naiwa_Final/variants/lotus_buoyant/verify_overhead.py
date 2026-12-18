@@ -69,7 +69,8 @@ def verify(directory,expected_sha=None,render_directory=None):
         leaf=water/'lotus.npz' if section=='entry' else cache/'lotus.npz'
         if framing['source_sha256'][section]!={'track':sha(track),'leaf':sha(leaf),'optical_manifest':sha(water/'manifest.json')}:
             raise ValueError(f'Different {section} geometric inputs in the framing audit')
-        scene=common_digest(section,shot,1280,40,water,track,leaf)
+        scenes={post:common_digest(section,shot,1280,40,water,track,leaf,post)
+                for post in ('OPENIMAGEDENOISE_GPU','OPENIMAGEDENOISE_CPU')}
         local_manifest=(Path(render_directory)/section/'lotus-render.json' if render_directory else
                         results/'overhead_inputs'/(section+'.json'))
         rows=read(local_manifest)
@@ -79,6 +80,8 @@ def verify(directory,expected_sha=None,render_directory=None):
         if len(optical)!=n+1:raise ValueError(f'Wrong {section} optical sample count')
         for i in range(n):
             row=rows[f'frame_{i:04d}.png']
+            if row.get('denoiser') not in scenes:raise ValueError('Unknown Cycles denoising device')
+            scene=scenes[row['denoiser']]
             physical=optical[i]
             frame_name=f'F{i:04d}.npz'
             if physical['index']!=i or physical['file']!=frame_name or abs(physical['time']-i/PHYSICAL_FPS)>2e-5:
@@ -86,7 +89,7 @@ def verify(directory,expected_sha=None,render_directory=None):
             water_hash=sha(water/frame_name)
             expected=dict(digest=frame_digest(scene,water_hash,i),water=frame_name,water_sha256=water_hash,
                           camera=camera[0],focus=camera[1],lens=lens,samples=40,renderer='Cycles',
-                          denoiser='OPENIMAGEDENOISE_GPU',cast_shadow=True,frame=i)
+                          cast_shadow=True,frame=i)
             if any(row.get(k)!=v for k,v in expected.items()) or not re.fullmatch(r'[0-9a-f]{64}',row.get('png_sha256','')):
                 raise ValueError(f'Frame {section} {i} differs from the frozen physics or camera')
         manifest_hashes[section]=sha(local_manifest)

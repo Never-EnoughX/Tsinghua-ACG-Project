@@ -1,4 +1,4 @@
-"""Crop three verified H100 frames at exactly one source pixel per displayed pixel."""
+"""Crop three verified Cycles frames at exactly one source pixel per displayed pixel."""
 import argparse
 import hashlib
 import json
@@ -12,7 +12,7 @@ from render_detail import CANONICAL, correct_image, inputs
 
 HERE = Path(__file__).resolve().parent
 SIZE = (512, 420)
-FRAMES = ((35, (804, 270)), (199, (830, 128)), (250, (490, 607)))
+FRAMES = ((35, (612, 300)), (199, (727, 215)), (250, (172, 580)))
 
 
 def make(paths, rows, destination):

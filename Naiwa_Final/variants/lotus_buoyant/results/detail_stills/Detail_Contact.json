@@ -1,64 +1,64 @@
 {
-  "camera_id": "detail_b500fa75eb1668c90d4676d86500ceb9030b11c0b88b1186d1094e167b24bb85",
+  "camera_id": "detail_64580517206cdb355585886da528cfa884779de6d8d06214024a7539041c8ac2",
   "crop_scale": 1.0,
-  "sheet_jpg_sha256": "6a6f65b3a378eb072382886d43339099ea95562e901656a21cdb53ddb9ae8492",
+  "sheet_jpg_sha256": "64abc6bd9e74ddcb180f51bce44054ac3dbac955f77a99f50d8803ef8cb0de17",
   "frames": [
     {
       "section": "rabbit",
       "frame": 35,
       "display_seconds": 9.322916666666666,
       "timestamp": "00:09.32",
-      "source_png_sha256": "c81cbbf0f51badcd3ee99cb1e1db9a4b5788ca3ba8bb792b4453f8fe4990afca",
-      "source_digest": "822ce8ca99725234abfd13ae4a3740c35196b2a400cb424d07767201afabe8ff",
+      "source_png_sha256": "8422ff59e5816be229e0e0da066195e99f2eaf848683d01c2ca4b74639f28f22",
+      "source_digest": "1db47f90cab731093e6903f6350fd1af6062d096038ae095b3c4c056d78e6b9b",
       "source_box_ltrb": [
-        804,
-        270,
-        1316,
-        690
+        612,
+        300,
+        1124,
+        720
       ],
       "pasted_at_xy": [
         0,
         0
       ],
-      "uncompressed_crop_rgb_sha256": "8ffc3e80e279d07f3136e3893a8e3ea9adb7b977509fd7690b9080f2d50818e5"
+      "uncompressed_crop_rgb_sha256": "833ea86c66aceb4c3c61a34c5a2801855b65ce6c18ac2cb3e7842b16ad886d2c"
     },
     {
       "section": "rabbit",
       "frame": 199,
       "display_seconds": 17.864583333333332,
       "timestamp": "00:17.86",
-      "source_png_sha256": "271b66729aef17a0ca1ae6f86033221ab42beba98c4df8f5643f100c39cc443f",
-      "source_digest": "187e79be54d5970977e570dc96dfff6d4746f06744699494d0d52cf5663b032f",
+      "source_png_sha256": "47c5de62db7e1d88d6a0249fc6cd7ef76baca9332b028a790d9f6c2e266d6ceb",
+      "source_digest": "cce000ca61b54c322571e72790863a07424f9a546e09a7ad7ec6e2e1d359e092",
       "source_box_ltrb": [
-        830,
-        128,
-        1342,
-        548
+        727,
+        215,
+        1239,
+        635
       ],
       "pasted_at_xy": [
         516,
         0
       ],
-      "uncompressed_crop_rgb_sha256": "346dd22b87ebf8bc52167b02c9f3cf01811b202ccc5f05e036ac463c58ad3cce"
+      "uncompressed_crop_rgb_sha256": "d1cd3ea42ed1a516c13100bea98dc4199e64284d354fb21a02104ccd880cad7c"
     },
     {
       "section": "rabbit",
       "frame": 250,
       "display_seconds": 20.520833333333332,
       "timestamp": "00:20.52",
-      "source_png_sha256": "7ccf914616d8e8ac99a8532fa4a30a840989ad90fa18cda15804633c2856f8f7",
-      "source_digest": "5ed9e5dd08fa8ded2807b62b77c397070514019bfc1f7d7b48fcebc2c90e1f30",
+      "source_png_sha256": "3e9071a4bba35f4eb5feb7a75dbc99ee27a6c0a36adefe72a260a87f3cd93765",
+      "source_digest": "426a4bc1f9a2c96307af2f1495b6cfde9178544220622e0ef1bafe3c67e2e05d",
       "source_box_ltrb": [
-        490,
-        607,
-        1002,
-        1027
+        172,
+        580,
+        684,
+        1000
       ],
       "pasted_at_xy": [
         1032,
         0
       ],
-      "uncompressed_crop_rgb_sha256": "28c623ac5c7a528823f07734221e234728565ed49a82f7ac85573fd76fbbd3b9"
+      "uncompressed_crop_rgb_sha256": "52f6136921b81506b79ae4198e9d5a8dd7c20fd608cd3afcdb5bc2de1954e48f"
     }
   ]
 }

@@ -12,6 +12,7 @@ import numpy as np
 from bunny_contact import HERE,G,matrix,quat_product,spin
 from rotating_contact import cross
 from lotus_geometry import HUB,topology,stem_rest
+from contact_guard import minimum_blade_gap
 
 SHEET_KG_M2=5.8
 TENSION_N_M=310.
@@ -25,9 +26,9 @@ HUB_KR=np.array([9900.,11200.,5400.])
 START=np.array([.16,1.91,3.66,5.41,7.16])
 # World XY and height above the local material surface. Velocity and spin
 # are exactly zero when the support holding each figurine is removed.
-DROP_XY=np.array([[-1.23,-.02],[-1.08,-.33],[-1.30,-.19],[-.83,-.06],[-1.31,-.26]])
-DROP_HEIGHT=np.array([.49,.52,.48,.43,.55])
-YAW=np.array([.10,.12,1.55,.25,.12])
+DROP_XY=np.array([[-1.23,-.02],[-1.08,-.33],[-1.30,-.19],[-.875,-.085],[-1.297,-.217]])
+DROP_HEIGHT=np.array([.49,.52,.48,.43,.561])
+YAW=np.array([.10,.12,1.55,.25,.13])
 
 
 def apply_modes(B,x):
@@ -125,6 +126,21 @@ class TriangleLookup:
 class LotusSystem:
     def __init__(self,reference_lookup=False,resolution=None):
         self.rest_vertices,self.faces,self.radii,self.theta=topology(*(resolution or ()))
+        # Different libm implementations can differ by a few ulps in sin,
+        # exp and pow. An eigensystem computed from those slightly different
+        # coordinates can have different signs or even rotated subspaces.
+        # Use the exact material coordinates of the archived basis only when
+        # the regenerated topology and geometry agree to roundoff. The
+        # bit-exact material hash is still checked on every wet restart.
+        reference=HERE/'cache/lotus_reference.npz'
+        if resolution is None and reference.is_file():
+            with np.load(reference,allow_pickle=False) as data:
+                stored=data['leaf_rest']
+                if (self.rest_vertices.shape==stored.shape and np.array_equal(data['leaf_triangles'],self.faces)
+                        and np.allclose(stored,self.rest_vertices,atol=1.e-12,rtol=0.)
+                        and np.allclose(data['r'],self.radii,atol=1.e-13,rtol=0.)
+                        and np.allclose(data['theta'],self.theta,atol=1.e-13,rtol=0.)):
+                    self.rest_vertices=stored
         self.rest=self.rest_vertices-HUB
         self.lookup=TriangleLookup(self.rest[:,:2],self.faces,exhaustive=reference_lookup)
         basis_cache=(HERE/'.work'/f'leaf_compare_basis_{resolution[0]}x{resolution[1]}.npz') if resolution else None
@@ -261,13 +277,10 @@ class LotusSystem:
         +Z preserve each point's barycentric coordinates and relative momentum.
         """
         self.shape()
-        _,loc=self._surface_points(toy)
-        if not len(loc):return
-        f,b=self.lookup.query(loc[:,:2]);ids=np.flatnonzero(f>=0)
-        if not len(ids):return
-        signed=loc[ids,2]-np.einsum('ij,ij->i',self.local[self.faces[f[ids]],2],b[ids])
-        g=float(signed.min())
-        if g>0.00010 or g<-.065:return
+        # A scan edge may straddle a ridge even with all vertices above
+        # the blade. Clip both actual triangles in the material plane.
+        g=minimum_blade_gap(toy,self,.00010)
+        if g>=.00010 or g<-.065:return
         shift=.00035-g
         self.max_exact_split=max(self.max_exact_split,shift);self.exact_split_count+=1
         relative=self.R[:,2]*shift
@@ -338,11 +351,15 @@ class LotusSystem:
         points,local=self._surface_points(toy)
         if not len(points):return 0.
         face,bar=self.lookup.query(local[:,:2]);sel=np.flatnonzero(face>=0)
-        if not len(sel):return 0.
+        if not len(sel):
+            self._clear_material(toy)
+            return 0.
         f=face[sel];z=(self.local[self.faces[f],2]*bar[sel]).sum(axis=1)
         gap=(local[sel,2]-z)*self.normals[f,2]
         eligible=np.flatnonzero((gap<.0014)&(gap>-.06))
-        if not len(eligible):return 0.
+        if not len(eligible):
+            self._clear_material(toy)
+            return 0.
         s=[]
         for k in eligible[np.argsort(gap[eligible])]:
             if not s or ((points[sel[s]]-points[sel[k]])**2).sum(axis=1).min()>.05**2:s.append(k)

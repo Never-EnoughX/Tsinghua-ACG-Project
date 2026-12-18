@@ -57,6 +57,8 @@ def compare_decoded(movie, work, counts):
         raise ValueError('Decoded movie differs from the source count, display rate or resolution.')
     scene.render.image_settings.media_type = 'IMAGE'
     scene.render.image_settings.file_format = 'PNG'
+    scene.render.image_settings.color_depth = '8'
+    scene.render.image_settings.compression = 0
     decoded = movie.parent/'decoded.png'
     scene.render.filepath = str(decoded)
     scores = []

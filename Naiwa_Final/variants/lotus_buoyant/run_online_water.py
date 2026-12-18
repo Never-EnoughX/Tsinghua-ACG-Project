@@ -16,7 +16,8 @@ from belly_fluid import BellyMap
 from replay_entry_water import HERE,ENTRY,atomic_npz,cuda,finish_cuda
 from rotating_water_solids import RotatingTank
 from body_deep import matrix
-from water_deep import ReconstructionGrid,extrapolate_incident_surface
+from water_deep import extrapolate_incident_surface
+from stable_sums import reconstruction,METHOD
 from tank_bounds import SIDE_NAMES,RIM_HEIGHT,GLASS_THICKNESS,GALLERY_FLOOR
 from water_plant_contact import PlantContact
 
@@ -36,7 +37,7 @@ class LiveGlassWater:
         self.plant_hits=[];self.plant_liquid_J=[];self.plant_body_J=[];self.plant_nodal_totals=[]
         self.gauge=restore(self.sim,resume/'liquid.npz' if resume else checkpoint)
         self.body,self.plane=body_at_end()
-        self.reconstruction=ReconstructionGrid(self.sim) if surface else None
+        self.reconstruction=reconstruction(self.sim) if surface else None
         self.out=out;out.mkdir(parents=True,exist_ok=True)
         self.density=out/'.density';self.rows=[]
         self.steps=0;self.start=time.monotonic()
@@ -56,6 +57,7 @@ class LiveGlassWater:
             coupling='Explicit staggered 192 Hz FLIP/rigid exchange. The 384 Hz solid integrator receives the pressure impulse and torque measured at the previous actual wet pose. Measured incident water levels drive distributed character buoyancy. Final rabbit pressure is computed from the current pressure field and current moving solid boundaries.',
             branch='simultaneously advancing free-rotation rabbits and water',simultaneous_wet_crease_projection=True,
             belly_grid_spacing=[self.map.spacing]*2,belly_local_depth=self.map.depth,rigid_samples_per_second=384)
+        if self.sim.stable:self.meta['scatter_sum']=METHOD
         if self.reconstruction:
             self.density.mkdir(exist_ok=True)
             self.meta.update(mesh_spacing=float(self.reconstruction.step),mesh_origin=self.reconstruction.origin.tolist())
@@ -75,10 +77,13 @@ class LiveGlassWater:
                    'render_J','render_T','render_faces','plant_hits','plant_liquid_J','plant_body_J','plant_nodal_totals']
         atomic_npz(folder/'history.npz',True,**{k:np.asarray(getattr(self,k)) for k in histories},
                    **{f'body_{k}':np.asarray(v) for k,v in self.body_rows.items()})
-        save_json(folder/'ready.json',dict(steps=self.steps,raw=str(self.out.resolve()),has_surface=bool(self.reconstruction)))
+        save_json(folder/'ready.json',dict(steps=self.steps,raw=str(self.out.resolve()),has_surface=bool(self.reconstruction),
+                                          stable_sums=self.sim.stable))
 
     def restore_history(self,folder,pose):
         record=json.loads((folder/'ready.json').read_text(encoding='utf8'))
+        if record.get('stable_sums',False)!=self.sim.stable:
+            raise ValueError('The restarted fluid and the saved prefix must use the same accumulation mode')
         self.steps=record['steps'];self.timed_from=self.steps;self.set_body(pose)
         if abs(pose['time']-self.steps/192)>1e-8:raise ValueError('Restart clocks differ')
         with np.load(folder/'history.npz') as f:
@@ -211,6 +216,9 @@ class LiveGlassWater:
         names=('west_max_z','east_max_z','south_max_z','north_max_z','SW_max_z','SE_max_z','NW_max_z','NE_max_z',
                'global_max_z','bottom_penetration','x_wall_penetration','y_wall_penetration')
         self.meta.update(contact_sha256=digest,solve_seconds=time.monotonic()-self.start,wall_tops=dict.fromkeys(SIDE_NAMES,RIM_HEIGHT),
+            pressure_film_model='Sealed single-layer liquid components have no pressure degree of freedom. Keep all markers and moving-solid contacts.',
+            pressure_film_cell_steps=sim.trapped_films.total_cell_steps,
+            pressure_film_first_step=self.timed_from+1,
             wall_thickness=GLASS_THICKNESS,escaped_markers=len(ids),escaped_volume=len(ids)*sim.particle_volume,
             newly_escaped=int((events[:,0]>0).sum()),particle_boundary_limits=dict(zip(names,limits)),
             timed_physical_interval_seconds=[self.timed_from/192,self.steps/192])
@@ -246,6 +254,8 @@ def run(args):
         import bunny_contact
         if state.toys[4].active:raise ValueError('Omit the fifth rabbit only before its release')
         bunny_contact.DEPARTURE[4]=1.e6
+        state.leaf.spawn_time[4]=1.e6
+        state.spawn[4]=1.e6
     if args.disable_pair:
         a,b=args.disable_pair
         if not (1<=a<=5 and 1<=b<=5 and a!=b):raise ValueError('Choose two distinct rabbit IDs from 1 to 5')

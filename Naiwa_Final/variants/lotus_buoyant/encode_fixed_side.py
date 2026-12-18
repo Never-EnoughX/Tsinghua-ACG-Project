@@ -13,7 +13,8 @@ sys.path.insert(0,str(HERE))
 from fixed_side_camera import camera_pose
 from lotus_frame_inputs import sha
 from playback_timing import DISPLAY_FPS, PHYSICAL_FPS, PLAYBACK_SPEED, set_display_clock
-from render_fixed_side import WORK, SECTIONS, WIDTH, fully_covered_rows, inputs, pending, selected
+from render_fixed_side import WORK, SECTIONS, WIDTH, inputs, pending, selected
+from immersion_timing import illustration_times
 
 HEIGHT=WIDTH*9//16
 
@@ -78,6 +79,8 @@ def read_back(path,entry_count,tail_count):
     output=WORK/'decoded-check.png'
     scene.render.image_settings.media_type='IMAGE'
     scene.render.image_settings.file_format='PNG'
+    scene.render.image_settings.color_depth='8'
+    scene.render.image_settings.compression=0
     scene.render.filepath=str(output)
     comparisons=[]
     for i in range(count):
@@ -96,18 +99,21 @@ def read_back(path,entry_count,tail_count):
     return comparisons
 
 
-def export_event_stills(entry_count,tail):
+def export_event_stills(entry_count,tail,*,publish=False):
     selected('rabbit',len(tail))
     observation=json.loads((HERE/'results/resurfacing.json').read_text())
-    directory=HERE/'results/fixed_side_stills';directory.mkdir(exist_ok=True)
+    # The preview pass only has the frames nearest the measured gauges.
+    # Keep those separate from full-length return-to-surface illustrations.
+    directory=HERE/'results/fixed_side_stills' if publish else WORK/'preview_stills'
+    directory.mkdir(exist_ok=True,parents=True)
     timing=[]
     for row in observation['bunnies']:
         if not row['passed']:continue
-        phases=[('below_nearby_gauges',float(row['submerged_t_s'])),
-                ('lowest_center',float(row['lowest_com_t_s'])),('afloat',float(row['afloat_from_t_s']))]
-        covered=fully_covered_rows(row['bunny'])
-        if covered:phases.append(('fully_submerged',int(covered[0]['frame'])/PHYSICAL_FPS))
-        for name,stamp in phases:
+        phases=illustration_times(HERE/'results',row,observation['track_sha256'])
+        if not publish:
+            phases.pop('afloat')
+            phases['gauge_return']=float(row['afloat_from_t_s'])
+        for name,stamp in phases.items():
             i=min(round(stamp*PHYSICAL_FPS),len(tail)-1)
             if pending('rabbit',[i],tail):raise ValueError(f'Event still {i} does not verify.')
             source=WORK/'rabbit'/f'frame_{i:04d}.png'
@@ -128,7 +134,7 @@ def run():
         missing=pending(section,table,table)
         if missing:raise ValueError(f'{section}: {len(missing)} missing or stale images, beginning {missing[:5]}')
     entry_count,tail_count=(len(tables[s]) for s in SECTIONS)
-    events=export_event_stills(entry_count,tables['rabbit'])
+    events=export_event_stills(entry_count,tables['rabbit'],publish=True)
     count=entry_count+tail_count
     bpy.ops.wm.read_factory_settings(use_empty=True)
     scene=bpy.context.scene;scene_settings(scene)

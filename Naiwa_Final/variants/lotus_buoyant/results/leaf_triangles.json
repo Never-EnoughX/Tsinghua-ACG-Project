@@ -1,0 +1,10 @@
+{
+  "source_sha256": "7c001278e764c81f25cd5a75d2f9335ebe4f2140d0ba9e1e1bfeab37ee0d4b1c",
+  "leaf_sha256": "de25295d5385721a191d4ad2a24806e486f4d08b4dab951032272b0cc76d54f9",
+  "exact_bvh_queries": 107,
+  "recorded_frames": 325,
+  "intersections": [],
+  "passed": true,
+  "sample_rate_hz": 24.00000000000002,
+  "method": "Closed Stanford triangles against moving physical leaf triangles. Triangle BVH after conservative bounding boxes."
+}

@@ -78,10 +78,19 @@ def audit(raw,water,track,four_only):
     spec=json.loads((raw/".density/run.json").read_text(encoding="utf8"))
     with np.load(track) as record:
         actors=dict(record)
-    with np.load(HERE/"cache/unloaded/water_gauges.npz") as control:
-        control_h=np.asarray(control["height"],dtype=float)
+    if spec['contact_sha256']!=contact_hash:
+        raise ValueError("Raw fluid and the recorded solid motion do not match")
     with np.load(water/"water_gauges.npz") as loaded:
         h=np.asarray(loaded["height"],dtype=float); x,y=loaded["x"],loaded["y"]; t=loaded["time"]
+    unloaded=HERE/"cache/unloaded/water_gauges.npz"
+    with np.load(unloaded) as control:
+        if not all(np.array_equal(control[name],v) for name,v in [('x',x),('y',y),('time',t)]):
+            raise ValueError("The empty tank reference uses a different grid or clock")
+        control_h=np.asarray(control["height"],dtype=float)
+    if (len(t)!=len(actors['time']) or not np.allclose(t,actors['time'],atol=1.e-6,rtol=0)
+            or len(t)!=len(meta['frames']) or control_h.shape!=h.shape
+            or not np.isfinite(h).all() or not np.isfinite(control_h).all()):
+        raise ValueError("Incomplete gauge clocks or optical release")
     with np.load(water/"body_coupled.npz") as body:
         realized=body["incident_plane"]
     offsets=np.array([[0.,0.],[-.65,0.],[.65,0.],[0.,-1.0],[0.,1.0]])
@@ -122,10 +131,18 @@ def audit(raw,water,track,four_only):
             if not np.array_equal(t,ref["time"]) or not np.array_equal(x,ref["x"]) or not np.array_equal(y,ref["y"]):
                 raise ValueError("The four-rabbit control uses a different space/time grid")
             four=ref["height"].astype(float)
-        shared_end=186
+        # Read the actual checkpoint from the counterfactual run. Fluid
+        # atomics can diverge once the two independent integrations resume.
+        branch=json.loads((four_only.parent/'solver.json').read_text(encoding='utf8'))
+        start,end=branch['timed_physical_interval_seconds']
+        shared_end=int(np.argmin(abs(t-start)))
+        first_spawn=np.flatnonzero(actors['bunny_visible'][:,4])[0]
+        if (abs(t[shared_end]-start)>1.e-6 or abs(t[-1]-end)>1.e-6
+                or not events[3]<=shared_end<first_spawn<=events[4]):
+            raise ValueError('Four-figure control must branch after the fourth impact and before the fifth release')
         # The published F0000 gauge is the archived entry seam. The remaining
         # pre-branch samples must be bit-identical down to individual cells.
-        if not np.array_equal(h[1:shared_end+1],four[1:shared_end+1]):
+        if not np.isfinite(four).all() or not np.array_equal(h[1:shared_end+1],four[1:shared_end+1]):
             raise ValueError("The four-only comparison does not start from identical first four impacts")
         single=loaded_h-filtered(four)
         first_hit=events[-1]
@@ -136,6 +153,8 @@ def audit(raw,water,track,four_only):
                         after_hit_rms_peak=float(values[peak]),peak_time_s=float(t[peak]),
                         final_rms=float(values[-1]))
         fifth_only=dict(checkpoint_frame=shared_end,identical_prior_advanced_gauges=shared_end,
+                        control_gauges_sha256=hashlib.sha256(four_only.read_bytes()).hexdigest(),
+                        fifth_release_frame=int(first_spawn),
                         fifth_first_contact_s=float(t[first_hit]),near_character=response(near),open_water=response(bulk),
                         walls={k:response(mask&bulk) for k,mask in walls.items()},
                         method="Full three-dimensional coupled branches from the identical four-bunny state; control withholds only rabbit five. The pre-impact divergence includes CUDA transfer nondeterminism.")
@@ -184,11 +203,14 @@ def audit(raw,water,track,four_only):
             if len(v):
                 counts[j]+=len(v); wet[j]+=int((v>=.46).sum());maxrho[j]=max(maxrho[j],v.max())
     first=water/meta["frames"][0]["file"]; previous=HERE/"cache/entry_water/F0144.npz"
+    if first.read_bytes()!=previous.read_bytes() or wall_over>1.e-5 or floor_gap< -1.e-5:
+        raise ValueError("Discontinuous fluid seam or out-of-tank surface")
     if manifest.read_bytes()!=manifest_bytes or hashlib.sha256(track.read_bytes()).hexdigest()!=contact_hash:
         raise ValueError("The water manifest or motion archive changed during the audit")
     return dict(
         method="Two full three-dimensional Taichi PIC/FLIP runs begin from one checkpoint. Loaded minus unloaded gauges are spatially averaged over five grid cells before RMS. Each interval includes all preceding loads and reflected waves. Units are world-space distances.",
         frames=len(t),particle_count=meta["particles"],gpu=meta["gpu"],
+        reference_gauges_sha256=hashlib.sha256(unloaded.read_bytes()).hexdigest(),
         reference_hash=hashlib.sha256(previous.read_bytes()).hexdigest(),
         first_surface_matches_entry=first.read_bytes()==previous.read_bytes(),
         first_advanced_wave_rms=seam,
@@ -218,10 +240,10 @@ def audit(raw,water,track,four_only):
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--raw",type=Path,default=HERE/".work/spin_raw")
+    p.add_argument("--raw",type=Path,default=HERE/".work/lotus_main")
     p.add_argument("--water",type=Path,default=HERE/"cache/water")
     p.add_argument("--track",type=Path,default=HERE/"cache/contact.npz")
-    p.add_argument("--four-only",type=Path,default=HERE/"cache/four_bunny_water.npz")
+    p.add_argument("--four-only",type=Path,default=HERE/"cache/controls/four_water/water_gauges.npz")
     args=p.parse_args();out=audit(args.raw,args.water,args.track,args.four_only)
     dest=HERE/"results/water_checks.json"
     dest.write_text(json.dumps(out,indent=2,allow_nan=False),encoding="utf8")

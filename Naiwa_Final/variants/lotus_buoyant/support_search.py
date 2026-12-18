@@ -12,6 +12,7 @@ import numpy as np
 HERE=Path(__file__).resolve().parent
 D=np.ctypeslib.ndpointer(np.float64,flags='C_CONTIGUOUS')
 I=np.ctypeslib.ndpointer(np.int32,flags='C_CONTIGUOUS')
+F=np.ctypeslib.ndpointer(np.float32,flags='C_CONTIGUOUS')
 _lib=None
 
 
@@ -20,18 +21,19 @@ def library(build=False):
     if _lib is not None:
         return _lib
     src=HERE/'support_bvh.cpp'
-    tag=hashlib.sha256(src.read_bytes()).hexdigest()[:14]
+    collision=HERE/'contact_guard.cpp'
+    tag=hashlib.sha256(src.read_bytes()+collision.read_bytes()).hexdigest()[:14]
     path=HERE/'.work'/'native'/('support_'+tag+('.dll' if os.name=='nt' else '.so'))
     if not path.exists():
         if not build:
             return None
         compiler=shutil.which('g++') or shutil.which('clang++')
         if not compiler:
-            raise RuntimeError('Install a C++17 compiler to enable the scan BVH; the NumPy reference works without it.')
+            raise RuntimeError('The coupled simulation requires g++ or clang++ with C++17 support. The stored-track checks can run without compiling.')
         path.parent.mkdir(parents=True,exist_ok=True)
         output=path.with_name(f'{path.stem}_{os.getpid()}{path.suffix}')
         options=['-static-libgcc','-static-libstdc++'] if os.name=='nt' else ['-fPIC']
-        subprocess.run([compiler,'-O3','-ffp-contract=off','-std=c++17','-shared',*options,str(src),'-o',str(output)],check=True)
+        subprocess.run([compiler,'-O3','-ffp-contract=off','-std=c++17','-shared',*options,str(src),str(collision),'-o',str(output)],check=True)
         output.replace(path)
     lib=C.CDLL(str(path))
     lib.build_scan.argtypes=[D,C.c_int];lib.build_scan.restype=C.c_void_p
@@ -39,6 +41,10 @@ def library(build=False):
     lib.tile_maxima.argtypes=[D,C.c_int,C.c_int,D];lib.tile_maxima.restype=None
     lib.clearance.argtypes=[C.c_void_p,D,D,D,C.c_int,C.c_int,D,C.c_double,C.c_double,D,C.c_int,I]
     lib.clearance.restype=C.c_double
+    lib.nearest_torso_vertex.argtypes=[D,C.c_int,D,D,F,I,D,C.c_double,C.c_double]
+    lib.nearest_torso_vertex.restype=C.c_int
+    lib.blade_scan_gap.argtypes=[D,C.c_int,I,C.c_int,D,C.c_int,I,C.c_int,I,C.c_int,C.c_int,C.c_int,D,D,C.c_double,C.c_double]
+    lib.blade_scan_gap.restype=C.c_double
     _lib=lib
     return lib
 
@@ -49,7 +55,10 @@ def array(x):
 
 class ScanTree:
     def __init__(self,points):
-        self.points=points
+        self.points=array(points)
+        if (self.points.ndim!=2 or self.points.shape[1]!=3 or not 0<len(self.points)<2**30
+                or not np.isfinite(self.points).all()):
+            raise ValueError('Expected a nonempty, finite n by 3 scan')
         self.handle=None
 
     def __getstate__(self):
@@ -57,8 +66,14 @@ class ScanTree:
 
     def query(self,field,transform,center,cap,method='bvh'):
         transform=array(transform);center=array(center)
+        if (transform.shape!=(3,3) or center.shape!=(3,) or not np.isfinite(transform).all()
+                or not np.isfinite(center).all() or not np.isfinite(cap)
+                or method not in ('bvh','brute','numpy')):
+            raise ValueError('Invalid transform, cap, or support method')
         if not field.lib or method=='numpy':
             return numpy_clearance(self.points,transform,center,field,cap)
+        if method=='bvh' and not field.tile_bounds_ready:
+            raise ValueError('The accelerated query requires initialized tile maxima')
         if self.handle is None:
             self.handle=field.lib.build_scan(array(self.points),len(self.points))
             weakref.finalize(self,field.lib.free_scan,self.handle)
@@ -71,6 +86,10 @@ class ScanTree:
 class SurfaceBounds:
     def __init__(self,heights,origin,dx,make_tiles=True):
         self.h=array(heights);self.origin=array(origin);self.dx=dx;self.lib=library()
+        if (self.h.ndim!=2 or min(self.h.shape)<2 or self.h.size>=2**31 or self.origin.shape!=(2,)
+                or not 0<dx<np.inf or not np.isfinite(self.origin).all() or not np.isfinite(self.h).all()):
+            raise ValueError('Invalid height field, origin or spacing')
+        self.tile_bounds_ready=bool(self.lib and make_tiles)
         self.tiles=np.empty(tuple((n+7)//8 for n in self.h.shape))
         if self.lib and make_tiles:
             self.lib.tile_maxima(self.h,*self.h.shape,self.tiles)

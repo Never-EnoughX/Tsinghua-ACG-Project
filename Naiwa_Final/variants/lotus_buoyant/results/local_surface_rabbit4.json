@@ -1,20 +1,20 @@
 {
   "rabbit": 4,
-  "contact_sha256": "972cf01a1624fe6630956ba8224ea624733497dd20ab46d1ee116caaa453e3e3",
+  "contact_sha256": "7c001278e764c81f25cd5a75d2f9335ebe4f2140d0ba9e1e1bfeab37ee0d4b1c",
   "checked_vertices_per_frame": 36349,
   "frames": [
     {
-      "frame": 242,
-      "time_s": 10.083333333333334,
-      "maximum_scan_height_above_connected_water_m": 0.17545034077820898,
-      "vertices_exposed": 4296,
-      "worst_vertex": 27752,
+      "frame": 203,
+      "time_s": 8.458333333333334,
+      "maximum_scan_height_above_connected_water_m": 1.0361724694130872,
+      "vertices_exposed": 36349,
+      "worst_vertex": 34327,
       "worst_vertex_xyz": [
-        1.5839198819212654,
-        0.01243531953872326,
-        -0.09675220826538272
+        0.8713175861478147,
+        -0.048710969252762804,
+        0.8986343480355589
       ],
-      "water_z_at_worst_vertex": -0.2722025490435917,
+      "water_z_at_worst_vertex": -0.13753812137752822,
       "optical_density_above_worst_vertex": [
         0.0,
         0.0,
@@ -24,272 +24,1424 @@
         0.0,
         0.0
       ],
-      "raw_surface_sha256": "b844e6ac1ff8472a699226a8c0f74cc1e0d610cba709b058b15acef1d94b7561",
-      "marker_density_sha256": "46daa239be62dbd7bdbb5d65a5dcdb66b75a1884de349c06eb27556b4f6e63b7"
+      "raw_surface_sha256": "fca247aef678e25e1e7b3d9d39bf1246cc780fa5d6a600eda7285abc8f416300",
+      "marker_density_sha256": "f88ac2a05a310cbf37843f3ea656a922d4e1a8a45c0798152bcfa8f260e15a29"
+    },
+    {
+      "frame": 204,
+      "time_s": 8.5,
+      "maximum_scan_height_above_connected_water_m": 1.007583018129092,
+      "vertices_exposed": 36349,
+      "worst_vertex": 1947,
+      "worst_vertex_xyz": [
+        0.8787304402013841,
+        -0.07247563639539467,
+        0.8708500635262026
+      ],
+      "water_z_at_worst_vertex": -0.13673295460288934,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "0e89ac6923cbdfc56d8658c01574de0872f3b5ba0e02938c7975706ca36116cf",
+      "marker_density_sha256": "98e51844dc09439e8ec0478c885b3bbcc36e6379a0f329110f4f306dec96accc"
+    },
+    {
+      "frame": 205,
+      "time_s": 8.541666666666666,
+      "maximum_scan_height_above_connected_water_m": 0.968823982473937,
+      "vertices_exposed": 36349,
+      "worst_vertex": 9236,
+      "worst_vertex_xyz": [
+        0.9550313546758621,
+        -0.034437036479787075,
+        0.8215135571443097
+      ],
+      "water_z_at_worst_vertex": -0.1473104253296272,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "226a7c57c6b4c8d329887e16b725fd8f0716067d4eb5ff1116492525b6e00c18",
+      "marker_density_sha256": "5d6771a4d0643df22d9ae84c0c5b8660c56825281062b15320667337632f697f"
+    },
+    {
+      "frame": 206,
+      "time_s": 8.583333333333334,
+      "maximum_scan_height_above_connected_water_m": 0.9102546164847487,
+      "vertices_exposed": 36349,
+      "worst_vertex": 4632,
+      "worst_vertex_xyz": [
+        0.9830681780127555,
+        -0.029601628634015748,
+        0.7693785441121563
+      ],
+      "water_z_at_worst_vertex": -0.14087607237259234,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "afc0ca1ded3d476e6ec51a1f571a28c019f76d68fa196a2496aaef045c82535f",
+      "marker_density_sha256": "39bd9d4530e7d605a16bf9f3c6201fc90ca97762d8e8a146bcaa231e3a41f4b1"
+    },
+    {
+      "frame": 207,
+      "time_s": 8.625,
+      "maximum_scan_height_above_connected_water_m": 0.8216515855539173,
+      "vertices_exposed": 36349,
+      "worst_vertex": 3581,
+      "worst_vertex_xyz": [
+        0.9763493095999318,
+        -0.03226497269363283,
+        0.6846868934365401
+      ],
+      "water_z_at_worst_vertex": -0.13696469211737716,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "1b5f5d818eda9544718c804ff1a59def55aa9bf968f197d2fcf8460d2d8788a7",
+      "marker_density_sha256": "f898d1b1bd38a26b931894f4b634b706e298eb250c53e0ab6535ec5548005f36"
+    },
+    {
+      "frame": 208,
+      "time_s": 8.666666666666666,
+      "maximum_scan_height_above_connected_water_m": 0.750906414534172,
+      "vertices_exposed": 36349,
+      "worst_vertex": 6634,
+      "worst_vertex_xyz": [
+        0.9728561762823392,
+        -0.2493687934536979,
+        0.6445968846692972
+      ],
+      "water_z_at_worst_vertex": -0.10630952986487478,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "8d0e8150b46ae54ec82c4454e456b647259e72e551e83665495b724b10b2fae9",
+      "marker_density_sha256": "6c0ddb9eb13558a6363c602237925c8741fe67180322ecdda71c75d3d3ce919a"
+    },
+    {
+      "frame": 209,
+      "time_s": 8.708333333333334,
+      "maximum_scan_height_above_connected_water_m": 0.7165200833300788,
+      "vertices_exposed": 36349,
+      "worst_vertex": 15904,
+      "worst_vertex_xyz": [
+        0.8769722538802551,
+        -0.051192419788080534,
+        0.5622095486781689
+      ],
+      "water_z_at_worst_vertex": -0.15431053465190991,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "5052b0a4da03722b592dfe2812b377e24786df2c57de055aaa33b5b20d0a5127",
+      "marker_density_sha256": "5adc30deaf5898f90561fd0ef4dc64d51456c81a8c601a549ed5344a98152ed9"
+    },
+    {
+      "frame": 210,
+      "time_s": 8.75,
+      "maximum_scan_height_above_connected_water_m": 0.6388842104325455,
+      "vertices_exposed": 36349,
+      "worst_vertex": 23589,
+      "worst_vertex_xyz": [
+        0.9784479572971554,
+        -0.02920442778113068,
+        0.5000950561808375
+      ],
+      "water_z_at_worst_vertex": -0.13878915425170799,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "5d41778eebe43d49065086edf1a317c041e4549a62b8ee2058c4a6293d775132",
+      "marker_density_sha256": "d1dc082661cc225c880d5cd3680a411d7d09b24b36bcbca68913541ee232415f"
+    },
+    {
+      "frame": 211,
+      "time_s": 8.791666666666666,
+      "maximum_scan_height_above_connected_water_m": 0.6712183175961401,
+      "vertices_exposed": 36349,
+      "worst_vertex": 11220,
+      "worst_vertex_xyz": [
+        0.9418069215193337,
+        -0.059091118050101255,
+        0.5295474093913196
+      ],
+      "water_z_at_worst_vertex": -0.14167090820482053,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "e0a1bfd15807142f0535cdf83e5a40a87a2456612e6bfa07876b2bfe2307007d",
+      "marker_density_sha256": "e46cbc5855e6d1106c43a5b3aa4f2654de75d8b56e52e99e27d47418bedbeb6c"
+    },
+    {
+      "frame": 212,
+      "time_s": 8.833333333333334,
+      "maximum_scan_height_above_connected_water_m": 0.6905238127044518,
+      "vertices_exposed": 36349,
+      "worst_vertex": 14544,
+      "worst_vertex_xyz": [
+        1.2404640992538247,
+        -0.030188244820332208,
+        0.5377269324137188
+      ],
+      "water_z_at_worst_vertex": -0.15279688029073304,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "e5f78b815d021722179f3aefb02713ec5796ad7ba93feb10c40df4f1daa7b7f0",
+      "marker_density_sha256": "3ec2358ae8d133cb242fa2e4519a5853bb4ea82f3e55ecc9819c817e33b318ec"
+    },
+    {
+      "frame": 213,
+      "time_s": 8.875,
+      "maximum_scan_height_above_connected_water_m": 0.7482962440895864,
+      "vertices_exposed": 36349,
+      "worst_vertex": 19094,
+      "worst_vertex_xyz": [
+        1.1647414500777824,
+        0.1908111909870308,
+        0.6007073576981268
+      ],
+      "water_z_at_worst_vertex": -0.1475888863914596,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "d69527695c499337699fbcfcbd3291f9fc9a628c8d9402e863ad1358fe646224",
+      "marker_density_sha256": "41e6e6d217cf6bece383acc89167057f4bda8228a61df2665b8bb57794700595"
+    },
+    {
+      "frame": 214,
+      "time_s": 8.916666666666666,
+      "maximum_scan_height_above_connected_water_m": 0.7275201690851164,
+      "vertices_exposed": 36349,
+      "worst_vertex": 20232,
+      "worst_vertex_xyz": [
+        1.285363982111361,
+        0.3020274927472224,
+        0.5729231724937616
+      ],
+      "water_z_at_worst_vertex": -0.1545969965913548,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "94121821b9ff8afc4ba1c3c09b86d1104c9641e38e214235f39c38dcae4f4d0f",
+      "marker_density_sha256": "3e0d8bea7cb16d1c722937596a5442ec421da5e4001d25fad9cfa68855193b59"
+    },
+    {
+      "frame": 215,
+      "time_s": 8.958333333333334,
+      "maximum_scan_height_above_connected_water_m": 0.5730080138634815,
+      "vertices_exposed": 36341,
+      "worst_vertex": 20068,
+      "worst_vertex_xyz": [
+        1.3978344501108553,
+        0.4234990803966258,
+        0.5060032751173853
+      ],
+      "water_z_at_worst_vertex": -0.06700473874609626,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "2c3c3c04b8727b97917c0bb1a774869c79ec8680a1f0996f8856deaa4b4c404d",
+      "marker_density_sha256": "32d965f3238c565d6037a6c23eb822861153e1536dde70c45604237075399bb8"
+    },
+    {
+      "frame": 216,
+      "time_s": 9.0,
+      "maximum_scan_height_above_connected_water_m": 0.46996732788268214,
+      "vertices_exposed": 35040,
+      "worst_vertex": 14059,
+      "worst_vertex_xyz": [
+        1.5495842819566388,
+        0.2447874624788929,
+        0.39432949360289604
+      ],
+      "water_z_at_worst_vertex": -0.0756378342797861,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "3c6be3f2b0a234516ed60135bc5ff06da9c73fa6ed6099c2539e3209bf47781f",
+      "marker_density_sha256": "6d617e6eb568fcf7ac2308a139a0e851cf85343e9436bd11a93033634247fc64"
+    },
+    {
+      "frame": 217,
+      "time_s": 9.041666666666666,
+      "maximum_scan_height_above_connected_water_m": 0.44411992056753313,
+      "vertices_exposed": 32591,
+      "worst_vertex": 31856,
+      "worst_vertex_xyz": [
+        1.3512571564710492,
+        0.2020154346949731,
+        0.2824581433773833
+      ],
+      "water_z_at_worst_vertex": -0.16166177719014985,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "c1162fa08ce5ce978033e83a3de1e525e733fdcf7f05db6ff40cd8b3c35b12f2",
+      "marker_density_sha256": "cfc467d5580cc5933db12bbe25b643e1a9696441b9ac12e8b85d05b8b5531dbc"
+    },
+    {
+      "frame": 218,
+      "time_s": 9.083333333333334,
+      "maximum_scan_height_above_connected_water_m": 0.2862642099815196,
+      "vertices_exposed": 29008,
+      "worst_vertex": 17401,
+      "worst_vertex_xyz": [
+        1.462758268863902,
+        0.2728322580902083,
+        0.2594595567952304
+      ],
+      "water_z_at_worst_vertex": -0.02680465318628919,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "f0b91603ec82a2ba06aa60794c035b718a2bf517fb1ae62e3533a97a6443a775",
+      "marker_density_sha256": "88be0d917e19744cb6c557d565031c8ec4171927db67885333838a0e972557d7"
+    },
+    {
+      "frame": 219,
+      "time_s": 9.125,
+      "maximum_scan_height_above_connected_water_m": 0.25434710919874803,
+      "vertices_exposed": 22030,
+      "worst_vertex": 35039,
+      "worst_vertex_xyz": [
+        1.567262219245362,
+        0.2868569565981193,
+        0.1970445770616713
+      ],
+      "water_z_at_worst_vertex": -0.057302532137076756,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "5380aebf30f4e3b8381bd4ff3f3d3159bcc8e589efae4ac89e7578c5aa877eed",
+      "marker_density_sha256": "aca48dd038fbf6539ad3cfd288873c5f64f4ccd4f75b3c8172853c0c0de1c171"
+    },
+    {
+      "frame": 220,
+      "time_s": 9.166666666666666,
+      "maximum_scan_height_above_connected_water_m": 0.2243144973843176,
+      "vertices_exposed": 16840,
+      "worst_vertex": 33976,
+      "worst_vertex_xyz": [
+        1.593563452274531,
+        0.3911103945511503,
+        0.13014151904369156
+      ],
+      "water_z_at_worst_vertex": -0.09417297834062605,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "da9d0022b1a0808b287a7b02ad4656d32cdb727ebbb8e9bb044bc497362748d1",
+      "marker_density_sha256": "d853265330ffae0bd9845fb3c6784bafb59161d7d487595e5beb60c36fd01b82"
+    },
+    {
+      "frame": 221,
+      "time_s": 9.208333333333334,
+      "maximum_scan_height_above_connected_water_m": 0.2030984761795531,
+      "vertices_exposed": 13346,
+      "worst_vertex": 35175,
+      "worst_vertex_xyz": [
+        1.6671259366721756,
+        0.41840850679340474,
+        0.07640369583585682
+      ],
+      "water_z_at_worst_vertex": -0.12669478034369627,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "0094d64422a300ddb6f2a20fe5e8b477fc71cac72d0ec0e4259b0c7a14f6ced5",
+      "marker_density_sha256": "79ac99f0233cb57644a60efbdec64b11a1bf448def187a09c6bbb394c06d6cd5"
+    },
+    {
+      "frame": 222,
+      "time_s": 9.25,
+      "maximum_scan_height_above_connected_water_m": 0.195240318006568,
+      "vertices_exposed": 10790,
+      "worst_vertex": 35305,
+      "worst_vertex_xyz": [
+        1.7136818659095583,
+        0.4737699972192168,
+        0.012008505728110602
+      ],
+      "water_z_at_worst_vertex": -0.1832318122784574,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "656c441c3cc063b004994a10b170184fb12085ba79a7536aa1204a84ec9d6673",
+      "marker_density_sha256": "00b642df688d009c0598f6905d9cc86663f721b2d9789c05901ab9fb35e12d08"
+    },
+    {
+      "frame": 223,
+      "time_s": 9.291666666666666,
+      "maximum_scan_height_above_connected_water_m": 0.1899472049438708,
+      "vertices_exposed": 8947,
+      "worst_vertex": 35334,
+      "worst_vertex_xyz": [
+        1.699405662404462,
+        0.44477650970742677,
+        -0.055517457698005784
+      ],
+      "water_z_at_worst_vertex": -0.24546466264187658,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "989579a14f392216bde75ecf68e863eb497a5896723066ea448e1d9700d9bf79",
+      "marker_density_sha256": "8c539b92ab00c9c2a174114dda4719b12375240ffc34833996c3049e8c5b5cba"
+    },
+    {
+      "frame": 224,
+      "time_s": 9.333333333333334,
+      "maximum_scan_height_above_connected_water_m": 0.1775794294914109,
+      "vertices_exposed": 7005,
+      "worst_vertex": 34823,
+      "worst_vertex_xyz": [
+        1.7094249357623075,
+        0.479459574353445,
+        -0.10917051745586628
+      ],
+      "water_z_at_worst_vertex": -0.2867499469472772,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "0c7726938871aa7af18dc9014cc8e5dc746b6582da0b07c4e7c81dc3c555adb1",
+      "marker_density_sha256": "b626400557a5ba7089e753cba0a020d2b89993f73865f23eb0fa693019d2f0f0"
+    },
+    {
+      "frame": 225,
+      "time_s": 9.375,
+      "maximum_scan_height_above_connected_water_m": 0.1310674147635316,
+      "vertices_exposed": 4407,
+      "worst_vertex": 33309,
+      "worst_vertex_xyz": [
+        1.6336490588067212,
+        0.46265995739530924,
+        -0.15399923497179932
+      ],
+      "water_z_at_worst_vertex": -0.2850666497353309,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "8aa028fd2fc9e8d168ac0cf776dc189843b7e9683e2a1a87614e75df041f900d",
+      "marker_density_sha256": "2771b33a148a886f89ed3a7fc4e2d4e873af32712c2f831e34688bb0dd923636"
+    },
+    {
+      "frame": 226,
+      "time_s": 9.416666666666666,
+      "maximum_scan_height_above_connected_water_m": 0.14194126293985693,
+      "vertices_exposed": 2854,
+      "worst_vertex": 33783,
+      "worst_vertex_xyz": [
+        1.6762737214784686,
+        0.4753396422470455,
+        -0.16338775790017462
+      ],
+      "water_z_at_worst_vertex": -0.30532902084003155,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "2d79e0e716b647b2482fffa6ba7e798fd7ef9861f4ab4108faeb00d583b18c49",
+      "marker_density_sha256": "d742828a80b1748fe7d44d6f23849579656c18cbf5361149a59902b5e64a7254"
+    },
+    {
+      "frame": 227,
+      "time_s": 9.458333333333334,
+      "maximum_scan_height_above_connected_water_m": 0.12468593717003859,
+      "vertices_exposed": 1559,
+      "worst_vertex": 33784,
+      "worst_vertex_xyz": [
+        1.7079659224933386,
+        0.5070191251935742,
+        -0.17999878492844032
+      ],
+      "water_z_at_worst_vertex": -0.3046847220984789,
+      "optical_density_above_worst_vertex": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_surface_sha256": "d4801839fb23e265e5059aa616c08e2d5918714563cef7ba3ffdb02c0a381fbe",
+      "marker_density_sha256": "a78d0c18720fd131f583f73b7501a69c1adff0352b6c989117b315e297e48973"
+    },
+    {
+      "frame": 228,
+      "time_s": 9.5,
+      "maximum_scan_height_above_connected_water_m": 0.038231986765125736,
+      "vertices_exposed": 443,
+      "worst_vertex": 32794,
+      "worst_vertex_xyz": [
+        1.6552591452938596,
+        0.510802821279125,
+        -0.19546098763100936
+      ],
+      "water_z_at_worst_vertex": -0.2336929743961351,
+      "optical_density_above_worst_vertex": [
+        0.061240890932847465,
+        0.06600549214049257,
+        0.07077009334813726,
+        0.06495531055089308,
+        0.04067983484421935,
+        0.004266621284209778,
+        0.001622142023051302
+      ],
+      "raw_surface_sha256": "5bfd8b57bacd29c030c71426c07a20bb8fb86e55fc05e36373bd09b6bae3061f",
+      "marker_density_sha256": "de3b56d96b54331dd9097c4d4f78ca53215d3366d4eb117159345ed69df2708c"
+    },
+    {
+      "frame": 229,
+      "time_s": 9.541666666666666,
+      "maximum_scan_height_above_connected_water_m": -0.00831800565103924,
+      "vertices_exposed": 0,
+      "worst_vertex": 32910,
+      "worst_vertex_xyz": [
+        1.6796551998654434,
+        0.5272834806849398,
+        -0.1997920804883624
+      ],
+      "water_z_at_worst_vertex": -0.19147407483732315,
+      "optical_density_above_worst_vertex": [
+        0.12577160357566997,
+        0.17493648974794693,
+        0.2241013759202238,
+        0.31949085525232973,
+        0.2764056642160135,
+        0.21177787766153625,
+        0.1263431069716273
+      ],
+      "raw_surface_sha256": "d4d6c86d9d7c2e95df7798afaaafe175ee452d9fbcc6f4f96d2d0746db5ad838",
+      "marker_density_sha256": "9a35113d39503cef722979758f83935b63c6f71e9232bbfa7a320d255a46f7f9"
+    },
+    {
+      "frame": 230,
+      "time_s": 9.583333333333334,
+      "maximum_scan_height_above_connected_water_m": -0.04411448162426493,
+      "vertices_exposed": 0,
+      "worst_vertex": 32678,
+      "worst_vertex_xyz": [
+        1.6971589893985382,
+        0.5565776347599046,
+        -0.207091866452863
+      ],
+      "water_z_at_worst_vertex": -0.16297738482859808,
+      "optical_density_above_worst_vertex": [
+        0.07485523667808752,
+        0.1431069639102962,
+        0.2113586911425107,
+        0.3478621456069339,
+        0.4259478453174298,
+        0.32938731812182664,
+        0.27715484125828443
+      ],
+      "raw_surface_sha256": "5edd97f61c4764be99d201295010db6a5e3cbaf97ac315e9addab931f7f86153",
+      "marker_density_sha256": "10cc6bb61496b07d197b6f882e51955c00d24761aed964d31313aab9484c143d"
+    },
+    {
+      "frame": 231,
+      "time_s": 9.625,
+      "maximum_scan_height_above_connected_water_m": -0.10048698040190232,
+      "vertices_exposed": 0,
+      "worst_vertex": 11651,
+      "worst_vertex_xyz": [
+        1.7172589054958558,
+        0.5823925534801327,
+        -0.21340202192008575
+      ],
+      "water_z_at_worst_vertex": -0.11291504151818343,
+      "optical_density_above_worst_vertex": [
+        0.5712121965934922,
+        0.6550187600359187,
+        0.7094814264548118,
+        0.8184067592925935,
+        0.9273320921303749,
+        0.7334640703795896,
+        0.4348025401245305
+      ],
+      "raw_surface_sha256": "f81a72b317abebf8d98b7212235b728ed58e8ceda5a23b91fad5583d1222a010",
+      "marker_density_sha256": "886be687005265d6497a718e1693c5d208a915e4fc933def5e7156ea4e44f61e"
+    },
+    {
+      "frame": 232,
+      "time_s": 9.666666666666666,
+      "maximum_scan_height_above_connected_water_m": -0.11912801252422534,
+      "vertices_exposed": 0,
+      "worst_vertex": 7640,
+      "worst_vertex_xyz": [
+        1.7599975117906723,
+        0.5917781113970856,
+        -0.21577234428021924
+      ],
+      "water_z_at_worst_vertex": -0.0966443317559939,
+      "optical_density_above_worst_vertex": [
+        0.6853095615532467,
+        0.8086242831727877,
+        0.8444862967135766,
+        0.8842571074732744,
+        0.9240279182329723,
+        0.9606474716640289,
+        0.9828564800705631
+      ],
+      "raw_surface_sha256": "8feafd0975db2a8c9a276473ee5aa27c33eb8da0c9e2b2686a15a92536b25f6a",
+      "marker_density_sha256": "6a0b7c8c3f8f5661ef0b3469dcf0e82fd2d7764c12e2103bc1189cf22cc67971"
+    },
+    {
+      "frame": 233,
+      "time_s": 9.708333333333334,
+      "maximum_scan_height_above_connected_water_m": -0.1240373380814011,
+      "vertices_exposed": 0,
+      "worst_vertex": 33022,
+      "worst_vertex_xyz": [
+        1.7897842704725708,
+        0.6256506104738464,
+        -0.22430413719100784
+      ],
+      "water_z_at_worst_vertex": -0.10026679910960673,
+      "optical_density_above_worst_vertex": [
+        0.7325418139380715,
+        0.8260316142980938,
+        0.9195214146581161,
+        0.9971524988246296,
+        0.9921532541608101,
+        0.9802501118398118,
+        0.8778128043565001
+      ],
+      "raw_surface_sha256": "085c4098aef4b42cf4a0fdcd73b5026851ed59d1a5efd260b269338ae304af66",
+      "marker_density_sha256": "8f9fb1044310b98f062f570919ddf691e0064d9ba30011baebff0a9ac3c46c3d"
+    },
+    {
+      "frame": 234,
+      "time_s": 9.75,
+      "maximum_scan_height_above_connected_water_m": -0.12012812200982048,
+      "vertices_exposed": 0,
+      "worst_vertex": 11982,
+      "worst_vertex_xyz": [
+        1.8003626818325922,
+        0.6369324360074524,
+        -0.22408881149567095
+      ],
+      "water_z_at_worst_vertex": -0.10396068948585047,
+      "optical_density_above_worst_vertex": [
+        0.7645985804476318,
+        0.848140552609269,
+        0.9316825247708995,
+        1.0,
+        1.0000000000000002,
+        0.991520789744829,
+        0.8519358924121112
+      ],
+      "raw_surface_sha256": "1328abb64787756f24003c58aa2a53e8982dd7c6ecb5a60752989f127e5407fc",
+      "marker_density_sha256": "69d3872c17aa37161a23e136c74e0f294da38a307471ccb360a4cc9548d7ac60"
+    },
+    {
+      "frame": 235,
+      "time_s": 9.791666666666666,
+      "maximum_scan_height_above_connected_water_m": -0.1253726967736558,
+      "vertices_exposed": 0,
+      "worst_vertex": 12145,
+      "worst_vertex_xyz": [
+        1.8231302832576721,
+        0.6515042417693463,
+        -0.22866227830947428
+      ],
+      "water_z_at_worst_vertex": -0.10328958153581846,
+      "optical_density_above_worst_vertex": [
+        0.8703684069855193,
+        0.9050993200243297,
+        0.9398302330631371,
+        0.9999999999999999,
+        1.0,
+        1.0,
+        0.9920229757002054
+      ],
+      "raw_surface_sha256": "b3312e09453a60f37071ce27adec4199b77126645b4ec59c1b1c42bbcecd765f",
+      "marker_density_sha256": "f1994eb45613a5fefee1974b0afd3b06aa96eb814f1961574a08c73fe5299ff6"
+    },
+    {
+      "frame": 236,
+      "time_s": 9.833333333333334,
+      "maximum_scan_height_above_connected_water_m": -0.13221614311420757,
+      "vertices_exposed": 0,
+      "worst_vertex": 12401,
+      "worst_vertex_xyz": [
+        1.8370461669483642,
+        0.6630310760759579,
+        -0.23369791860805905
+      ],
+      "water_z_at_worst_vertex": -0.10148177549385148,
+      "optical_density_above_worst_vertex": [
+        0.5738572625244074,
+        0.6637686898787608,
+        0.7536801172331219,
+        0.9335029719418363,
+        0.9996521222872254,
+        0.9988241155753016,
+        0.9920821877462115
+      ],
+      "raw_surface_sha256": "1acbb20590455dd446b0fd8f759e60fa04cdc52c6d7052883dea404484d34a37",
+      "marker_density_sha256": "cc630f9e2c582c9ef05068fe09a10ab928ed5fdd51bbe6e02aa01463cf98c2c1"
+    },
+    {
+      "frame": 237,
+      "time_s": 9.875,
+      "maximum_scan_height_above_connected_water_m": -0.14131093553285923,
+      "vertices_exposed": 0,
+      "worst_vertex": 12491,
+      "worst_vertex_xyz": [
+        1.8562426393405134,
+        0.6804508425812478,
+        -0.23681751394230005
+      ],
+      "water_z_at_worst_vertex": -0.09550657840944081,
+      "optical_density_above_worst_vertex": [
+        0.6967038109965433,
+        0.7532519663654623,
+        0.8098001217343771,
+        0.9228964324722106,
+        1.0,
+        1.0,
+        0.9957342989725161
+      ],
+      "raw_surface_sha256": "2d19e8be78e44c299a9b3e4357f66a6983e7d27e2fee227d8ab947c78b0d074e",
+      "marker_density_sha256": "adc928b4979b7255b8af908a272219ceb57ecbd4773cb37d4f61f47dd1049fd7"
+    },
+    {
+      "frame": 238,
+      "time_s": 9.916666666666666,
+      "maximum_scan_height_above_connected_water_m": -0.15270371090755958,
+      "vertices_exposed": 0,
+      "worst_vertex": 12495,
+      "worst_vertex_xyz": [
+        1.8669239174498933,
+        0.7038366623787942,
+        -0.23841491126889874
+      ],
+      "water_z_at_worst_vertex": -0.08571120036133917,
+      "optical_density_above_worst_vertex": [
+        0.531984680709743,
+        0.6111799186357437,
+        0.6903751565617444,
+        0.8487656324137395,
+        0.9829982337618236,
+        0.9919733275482956,
+        1.0
+      ],
+      "raw_surface_sha256": "f4d9b54f6245cb3e9397639779398d4a8b0cdb3d52eb988a94c47527afa716aa",
+      "marker_density_sha256": "4a74f6dcefa34049764cfa432573211c0331219b592a2ecdc4887135ebe528a0"
+    },
+    {
+      "frame": 239,
+      "time_s": 9.958333333333334,
+      "maximum_scan_height_above_connected_water_m": -0.15724084422935325,
+      "vertices_exposed": 0,
+      "worst_vertex": 12856,
+      "worst_vertex_xyz": [
+        1.8816035482614055,
+        0.7052769805995462,
+        -0.2407589731177459
+      ],
+      "water_z_at_worst_vertex": -0.08351812888839265,
+      "optical_density_above_worst_vertex": [
+        0.36638995048711803,
+        0.4342591326895022,
+        0.5125306914085149,
+        0.6690738088465336,
+        0.8256169262845588,
+        0.9146379122916385,
+        0.9958888482541843
+      ],
+      "raw_surface_sha256": "daea4565861e85bbe1ea7f3fea20fc1217e13b3f6dbc947de0791f05dd26c6c0",
+      "marker_density_sha256": "de5dc23061a9cf1a2f53995e5b7c64d3425c82beb37c3a710e4f3a5fae3ad37a"
+    },
+    {
+      "frame": 240,
+      "time_s": 10.0,
+      "maximum_scan_height_above_connected_water_m": -0.16110106113132794,
+      "vertices_exposed": 0,
+      "worst_vertex": 12676,
+      "worst_vertex_xyz": [
+        1.9005155355753498,
+        0.7301762954821527,
+        -0.2376848006604132
+      ],
+      "water_z_at_worst_vertex": -0.07658373952908527,
+      "optical_density_above_worst_vertex": [
+        0.5751864929330425,
+        0.6132751414054355,
+        0.6513637898778256,
+        0.727541086822609,
+        0.8025905952337288,
+        0.9095496847289357,
+        0.995079060102756
+      ],
+      "raw_surface_sha256": "b2442c72cf6557ad085cdd125dd3420389799bfa656a508eacde617a3a8c30b5",
+      "marker_density_sha256": "0ba0d6c09ef88af9bc1d3c480e770ffc8e2458d1ec8d80eb480a73d91fd21285"
+    },
+    {
+      "frame": 241,
+      "time_s": 10.041666666666666,
+      "maximum_scan_height_above_connected_water_m": -0.16147633912373868,
+      "vertices_exposed": 0,
+      "worst_vertex": 12765,
+      "worst_vertex_xyz": [
+        1.9156926780344528,
+        0.7403497797018694,
+        -0.2348127993912288
+      ],
+      "water_z_at_worst_vertex": -0.0733364602674901,
+      "optical_density_above_worst_vertex": [
+        0.36159508654871825,
+        0.42110986411251283,
+        0.4806246416763024,
+        0.5996541968038867,
+        0.7162579749901979,
+        0.8877876080654363,
+        0.9955209877309241
+      ],
+      "raw_surface_sha256": "c3e11a596a458e56d808a8a7d58f5808d4876d57b38f332c9a66fad93ffec3d7",
+      "marker_density_sha256": "49aeae727ed6dcd8e559f2fad24a97e0d495d303e38971eca65e0864db10706c"
+    },
+    {
+      "frame": 242,
+      "time_s": 10.083333333333334,
+      "maximum_scan_height_above_connected_water_m": -0.15860543599942958,
+      "vertices_exposed": 0,
+      "worst_vertex": 12676,
+      "worst_vertex_xyz": [
+        1.932837046017741,
+        0.7571993694789274,
+        -0.2292359852852972
+      ],
+      "water_z_at_worst_vertex": -0.07063054928586762,
+      "optical_density_above_worst_vertex": [
+        0.43214351702749376,
+        0.44428022060638517,
+        0.4564169241852764,
+        0.49210837771810295,
+        0.6658297752785654,
+        0.9264118716192623,
+        0.9842773988652095
+      ],
+      "raw_surface_sha256": "eb90a19feb6cb2b3bffb2c19930b8e9f0070ebc3cf0d454dcd6611883d61786b",
+      "marker_density_sha256": "ef400f577600761ac1bf8dd46fa2f73262d4fc1f7d329cde0871c5d2459ba148"
     },
     {
       "frame": 243,
       "time_s": 10.125,
-      "maximum_scan_height_above_connected_water_m": 0.12971655782106772,
-      "vertices_exposed": 2551,
-      "worst_vertex": 35883,
+      "maximum_scan_height_above_connected_water_m": -0.15218649431606052,
+      "vertices_exposed": 0,
+      "worst_vertex": 12765,
       "worst_vertex_xyz": [
-        1.62175451716743,
-        0.012270521518623734,
-        -0.14262990848423074
+        1.9451799566898504,
+        0.7637066783760954,
+        -0.2228336089900672
       ],
-      "water_z_at_worst_vertex": -0.27234646630529846,
+      "water_z_at_worst_vertex": -0.0706471146740067,
       "optical_density_above_worst_vertex": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
+        0.3701321186973257,
+        0.42211631579186637,
+        0.47410051288640703,
+        0.6221502684584936,
+        0.7876299049477891,
+        0.9900993287789013,
+        0.9215474987373533
       ],
-      "raw_surface_sha256": "305cc176b57ec7693424e387d3d7518d04d654970b9e07f507da85278bc13ca1",
-      "marker_density_sha256": "f1ecb83fd25597f19c884dbca6502db13928bb5d4d5ae1e008311c0179503c52"
+      "raw_surface_sha256": "c30f826c1b315f46e020a79283d31bde7b1e8716fb4548ba2c12d348b21222f0",
+      "marker_density_sha256": "83d0d84bdfda8598ce991e00f41120c9304ff17ddf161e3332a151cf9d044e7e"
     },
     {
       "frame": 244,
       "time_s": 10.166666666666666,
-      "maximum_scan_height_above_connected_water_m": 0.07448034143644716,
-      "vertices_exposed": 854,
-      "worst_vertex": 35883,
+      "maximum_scan_height_above_connected_water_m": -0.14448699661475567,
+      "vertices_exposed": 0,
+      "worst_vertex": 12676,
       "worst_vertex_xyz": [
-        1.6439792950401078,
-        0.025553556617947115,
-        -0.16384670742645965
+        1.9593710868840777,
+        0.7763111941952974,
+        -0.21404373717245495
       ],
-      "water_z_at_worst_vertex": -0.23832704886290682,
+      "water_z_at_worst_vertex": -0.0695567405576993,
       "optical_density_above_worst_vertex": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
+        0.5218333049009065,
+        0.6077164069643372,
+        0.6658852655877787,
+        0.782222982834657,
+        0.8985607000815401,
+        0.8803801066701057,
+        0.7910825383061588
       ],
-      "raw_surface_sha256": "c5ede50b6a59c1debc2711fe1f4d08b0c7c413ed0a0d2a293589c5b5892ea295",
-      "marker_density_sha256": "57d1f561fe033c86eac0f01cdecc48ffb6e03cb043cd93acfaddecf74da68604"
+      "raw_surface_sha256": "dcdc87276db733e1c75218fd785ff44df96a71c3d022ad9a72a8c2f92a54a7b6",
+      "marker_density_sha256": "eedcbb3afa7d80988a3fcbce3f7b48877b0c969ba960a50e906cfe04b34d7a7f"
     },
     {
       "frame": 245,
       "time_s": 10.208333333333334,
-      "maximum_scan_height_above_connected_water_m": 0.019045246940112864,
-      "vertices_exposed": 207,
-      "worst_vertex": 27868,
+      "maximum_scan_height_above_connected_water_m": -0.13407987113061554,
+      "vertices_exposed": 0,
+      "worst_vertex": 12676,
       "worst_vertex_xyz": [
-        1.641548443141633,
-        0.06943253328653343,
-        -0.1513027026368318
+        1.969773529698383,
+        0.783423037668741,
+        -0.20376232434909197
       ],
-      "water_z_at_worst_vertex": -0.17034794957694466,
+      "water_z_at_worst_vertex": -0.06968245321847642,
       "optical_density_above_worst_vertex": [
-        0.014126654409192679,
-        0.007309248650630618,
-        0.005919800434690315,
-        0.0031409040028097107,
-        0.0003620075709292244,
-        0.0,
-        0.0
+        0.4792388570734711,
+        0.5666380670057072,
+        0.6540372769379359,
+        0.8288356968024008,
+        0.8787390814370176,
+        0.8405963868414057,
+        0.8417201212931756
       ],
-      "raw_surface_sha256": "96d1c1cfe17816b12dce80eaa7c2e9d3f054ffc478cfd4262efab4f962ec7d5f",
-      "marker_density_sha256": "89cef8b0514b4ca17e3d14ddc982eabc5d6d3677d41146f0231d781bed81c211"
+      "raw_surface_sha256": "0ed115f01a5fd0050db11ec9b8cc80a06239ca25c40ae1cd6eb4aad24e205ae4",
+      "marker_density_sha256": "c6eaea1b1d60f7f6ae4b536d341e657b04e6522615672ddffa3bebcc2095fa07"
     },
     {
       "frame": 246,
       "time_s": 10.25,
-      "maximum_scan_height_above_connected_water_m": -0.004630371647189269,
+      "maximum_scan_height_above_connected_water_m": -0.12256663290120305,
       "vertices_exposed": 0,
-      "worst_vertex": 35610,
+      "worst_vertex": 12676,
       "worst_vertex_xyz": [
-        1.6648410504873585,
-        0.07735283855195565,
-        -0.17691178271252342
+        1.9777395415319412,
+        0.7891123484941641,
+        -0.1915514086335809
       ],
-      "water_z_at_worst_vertex": -0.17228141106533415,
+      "water_z_at_worst_vertex": -0.06898477573237784,
       "optical_density_above_worst_vertex": [
-        0.2574581885925481,
-        0.22185115781017595,
-        0.18624412702780693,
-        0.11503006546306273,
-        0.059149608560241394,
-        0.026806458831189425,
-        0.0010066388598769878
+        0.4449274703442088,
+        0.5300830111450232,
+        0.6152385519458302,
+        0.7169801743038803,
+        0.8061304371729017,
+        0.9163365570986965,
+        0.9477624678793711
       ],
-      "raw_surface_sha256": "7b0d6c7173ebf0c39d9b1c24cab4395a48f12e94d6033e9aeaa962525aac18de",
-      "marker_density_sha256": "d0d4a72f9214d9e17f0915f3ccd7dc7165dcee9543cc1598f72532580836d662"
+      "raw_surface_sha256": "5928ab4976b766379e061055fd6e5e0b07b4400d7503e6dbd87e44eed539e496",
+      "marker_density_sha256": "e296aeb36b7401b9437f942533f98d441c6592b41aafaccb640f0b11d05c971d"
     },
     {
       "frame": 247,
       "time_s": 10.291666666666666,
-      "maximum_scan_height_above_connected_water_m": -0.04130241160233489,
+      "maximum_scan_height_above_connected_water_m": -0.11062803021839326,
       "vertices_exposed": 0,
-      "worst_vertex": 35636,
+      "worst_vertex": 12587,
       "worst_vertex_xyz": [
-        1.6806818165005226,
-        0.0979848264236059,
-        -0.1964213415049192
+        1.9833900559212485,
+        0.7982495129046423,
+        -0.17712111175559514
       ],
-      "water_z_at_worst_vertex": -0.1551189299025843,
+      "water_z_at_worst_vertex": -0.06649308153720188,
       "optical_density_above_worst_vertex": [
-        0.5569220773808253,
-        0.5405679716072606,
-        0.5242138658336959,
-        0.4917174005994009,
-        0.45960088091983736,
-        0.41142610140049013,
-        0.23181564862733994
+        0.4938705205183541,
+        0.5655784410397233,
+        0.6372863615610926,
+        0.7807022026038248,
+        0.891658990314648,
+        0.9376598965803967,
+        0.9772472299304731
       ],
-      "raw_surface_sha256": "933584cd3732ef5e57362be81cd4ad06e36307d10d157e4b7283a4c69d85d77f",
-      "marker_density_sha256": "9b76c4b712df903dade1a2d6f37cd0f9df2c56f7cfad7617e382b2c194c82353"
+      "raw_surface_sha256": "b3bf86607bf93428a62391cde2fcac075dcbf7ba9a166ad6f8297b2a8716f069",
+      "marker_density_sha256": "b5b53b7691e9446cd46147f6905f61f0fdc93dd99faf412f2a000359d99914d5"
     },
     {
       "frame": 248,
       "time_s": 10.333333333333334,
-      "maximum_scan_height_above_connected_water_m": -0.08062550596111245,
+      "maximum_scan_height_above_connected_water_m": -0.09852584435922422,
       "vertices_exposed": 0,
-      "worst_vertex": 35816,
+      "worst_vertex": 12589,
       "worst_vertex_xyz": [
-        1.6952349221943934,
-        0.124343206838754,
-        -0.21679903387260263
+        1.9826610177353425,
+        0.8029570223700613,
+        -0.162693814482486
       ],
-      "water_z_at_worst_vertex": -0.13617352791149018,
+      "water_z_at_worst_vertex": -0.06416797012326177,
       "optical_density_above_worst_vertex": [
-        0.8133015079769224,
-        0.8185247091360578,
-        0.8227203935790104,
-        0.8299567753119719,
-        0.8371931570449329,
-        0.8526417690583961,
-        0.8718990822788605
+        0.5446655684044925,
+        0.6599070035554047,
+        0.7751484387063262,
+        0.8768756536671775,
+        0.9311302376322683,
+        1.0000000000000002,
+        1.0
       ],
-      "raw_surface_sha256": "96cc809d4efd802cb038c31cf5495a5380b9169b87bae24e563b75cf0c83aa39",
-      "marker_density_sha256": "df47bfe36dab8c608a2d397e3a653b0b2cd29967336184249a4f53ab2aea9401"
+      "raw_surface_sha256": "5e1f8fe1bd448fbf8203a5edd258302bbcf700fa80c370d3e99a6ec023cb5902",
+      "marker_density_sha256": "2e04201f83687644bc777ac12d408a09e487796f8b3b71eab59fc06d6edbdc92"
     },
     {
       "frame": 249,
       "time_s": 10.375,
-      "maximum_scan_height_above_connected_water_m": -0.11999071502544552,
+      "maximum_scan_height_above_connected_water_m": -0.08709606910698012,
       "vertices_exposed": 0,
-      "worst_vertex": 35816,
+      "worst_vertex": 12591,
       "worst_vertex_xyz": [
-        1.7115575422359146,
-        0.13722253397654827,
-        -0.24493433767351108
+        1.9798605743394977,
+        0.8063051570914119,
+        -0.14765477631143187
       ],
-      "water_z_at_worst_vertex": -0.12494362264806556,
+      "water_z_at_worst_vertex": -0.060558707204451744,
       "optical_density_above_worst_vertex": [
-        0.9123840113075089,
-        0.9314319022330312,
-        0.8951966960986327,
-        0.8227262838298333,
-        0.7502558715610301,
-        0.7102014399186714,
-        0.7038008430839621
+        0.37759588628596624,
+        0.48551050922254135,
+        0.5934251321591073,
+        0.8092543780322576,
+        0.9762417457751328,
+        0.9875940181989017,
+        0.947283982108982
       ],
-      "raw_surface_sha256": "10cc782a1dc4fceca57b6dd3952020100c189caccdf94e88ff464d3afb956d6d",
-      "marker_density_sha256": "1aca92c5c125225b9384f8b0be7134ffd5f0414d1f009837d15aca0d1a36bf16"
+      "raw_surface_sha256": "4ff31cdef207a6c71967435a2ea49672c04ab72d2f48924ac41b821d4ac80302",
+      "marker_density_sha256": "b2bdc44f49791e05355cb5fa30d80e6eab0515de1a0afc49d5af0e02fe1a11a7"
     },
     {
       "frame": 250,
       "time_s": 10.416666666666666,
-      "maximum_scan_height_above_connected_water_m": -0.12630969297622102,
+      "maximum_scan_height_above_connected_water_m": -0.07428224368125326,
       "vertices_exposed": 0,
-      "worst_vertex": 27790,
+      "worst_vertex": 12498,
       "worst_vertex_xyz": [
-        1.586128434630491,
-        -0.2870543023410463,
-        -0.19743573522839908
+        1.9908831184240356,
+        0.8045261536570304,
+        -0.1260343336489092
       ],
-      "water_z_at_worst_vertex": -0.07112604225217804,
+      "water_z_at_worst_vertex": -0.05175208996765594,
       "optical_density_above_worst_vertex": [
-        0.3090970512635106,
-        0.4157213258937569,
-        0.5223456005240031,
-        0.7047843857380416,
-        0.7978824560477645,
-        0.9375295615123507,
-        0.9602057864672866
+        0.6117861590630352,
+        0.691207373876219,
+        0.7462841204368247,
+        0.8437384601501867,
+        0.9411927998635451,
+        0.8923705888460983,
+        0.7123012996167318
       ],
-      "raw_surface_sha256": "bcfa34a1cfb5ad5674ab8c08930a432ca0f5590f784ed0394ec81274e327a8af",
-      "marker_density_sha256": "480acbd9c1148338127526dc54f31241e3cba34560e76b4049fa574bb43e65d5"
+      "raw_surface_sha256": "6d6d8bef454ff7008f6450c5ac6eec9c76384134aa611e4d3e2535335e093016",
+      "marker_density_sha256": "0caa927b9843ae2e0c352ded96cffe6cbeda29a5d1fb7e041333f874a3d298c0"
     },
     {
       "frame": 251,
       "time_s": 10.458333333333334,
-      "maximum_scan_height_above_connected_water_m": -0.11409652548302371,
+      "maximum_scan_height_above_connected_water_m": -0.059706592258804266,
       "vertices_exposed": 0,
-      "worst_vertex": 23712,
+      "worst_vertex": 12495,
       "worst_vertex_xyz": [
-        1.4881869744500251,
-        -0.30850520524091396,
-        -0.1728972257272149
+        1.9986197977512825,
+        0.7979033577389804,
+        -0.10516374568870279
       ],
-      "water_z_at_worst_vertex": -0.05880070024419117,
+      "water_z_at_worst_vertex": -0.04545715342989853,
       "optical_density_above_worst_vertex": [
-        0.5645229919926109,
-        0.659616828511368,
-        0.7547106650301332,
-        0.9448983380676551,
-        0.9969112489244235,
-        0.9903882672901677,
-        0.9900427878070641
+        0.5698200736691323,
+        0.7116649499820379,
+        0.8535098262949437,
+        0.9918423604652017,
+        0.9749746793845306,
+        0.9496731577635255,
+        0.47988046699688214
       ],
-      "raw_surface_sha256": "146daaee53bedcb21755d3b42ec783f4b6d22b681012502720b99174ac848286",
-      "marker_density_sha256": "f7220774a7b47aa3695375b2a0a128dd0308510a0f6b2ae9a60753c9a3b7365b"
+      "raw_surface_sha256": "b13034d5bed182a7e50d860bd17b7448b87af8b88776e398096ede8575746a03",
+      "marker_density_sha256": "47b0f061a8b4bb6284d4622d77d1020f84e8cd0d7979c74aef7e9a4c3c33a93e"
     },
     {
       "frame": 252,
       "time_s": 10.5,
-      "maximum_scan_height_above_connected_water_m": -0.09919263004516993,
+      "maximum_scan_height_above_connected_water_m": -0.03971256573883105,
       "vertices_exposed": 0,
-      "worst_vertex": 12508,
+      "worst_vertex": 12064,
       "worst_vertex_xyz": [
-        1.507931571628883,
-        -0.2896390879789237,
-        -0.14337217748797515
+        2.024904662672999,
+        0.8087747047958492,
+        -0.08510479344929817
       ],
-      "water_z_at_worst_vertex": -0.04417954744280522,
+      "water_z_at_worst_vertex": -0.045392227710467116,
       "optical_density_above_worst_vertex": [
-        0.5594071495440059,
-        0.6449509489493445,
-        0.7304947483546831,
-        0.9015823471653528,
-        0.9456019937158542,
-        0.9146548877633528,
-        0.9196575162854161
+        0.36037500987680526,
+        0.4877660181746842,
+        0.6151570264725522,
+        0.86993904306831,
+        0.8729235198758655,
+        0.48353296360021963,
+        0.1851218158827744
       ],
-      "raw_surface_sha256": "4bc10a97ed7c1b0f7b750d7e05f611c5594ec5cbe84a82c22105a2fb5b322feb",
-      "marker_density_sha256": "241962583a0eb35529beb98a966e72d4b0a29d52d9aeda496b0609592eac20a8"
+      "raw_surface_sha256": "462cc1b31ba9368aed847a9e1f45bfffcb824c5d1c2c66c95fddbadbdcc545de",
+      "marker_density_sha256": "ca64ea995443e67437ff9bebc68b676aa3d31b4ae365f18a017220e369afe794"
     },
     {
       "frame": 253,
       "time_s": 10.541666666666666,
-      "maximum_scan_height_above_connected_water_m": -0.07627955413862106,
+      "maximum_scan_height_above_connected_water_m": -0.035928633389202005,
       "vertices_exposed": 0,
-      "worst_vertex": 12504,
+      "worst_vertex": 12766,
       "worst_vertex_xyz": [
-        1.5201444026705273,
-        -0.274496583084656,
-        -0.11541679102478664
+        1.9824831108537997,
+        0.7842082506547968,
+        -0.07156177610072484
       ],
-      "water_z_at_worst_vertex": -0.03913723688616558,
+      "water_z_at_worst_vertex": -0.03563314271152283,
       "optical_density_above_worst_vertex": [
-        0.5356375300651539,
-        0.6254789222678626,
-        0.7153203144705865,
-        0.8950030988760037,
-        0.9886524752056876,
-        0.9766051310484932,
-        0.8429588620751801
+        0.7516431471038724,
+        0.8586142347133165,
+        0.9655853223227423,
+        0.8730678106826967,
+        0.7238296644061427,
+        0.4881026162270853,
+        0.21246068567085355
       ],
-      "raw_surface_sha256": "8f80c1cbb9d6ea9ac6ef04fc5ab8881c80dbebaa6a14bc490094992a4249c0a5",
-      "marker_density_sha256": "8ed60a2de23ef7ce71c59dc9d5e84fdee8468966ff0c0c21ae78df1817130676"
+      "raw_surface_sha256": "2c31cfe2aabcf17dea28b49e88ea70cc414a9138859fbbee8eea34cfc13904ef",
+      "marker_density_sha256": "9b6a80fa1b03020075807da2321c39f0d02f99b769d3bbcc7a2d34ee4ab6a56d"
+    },
+    {
+      "frame": 254,
+      "time_s": 10.583333333333334,
+      "maximum_scan_height_above_connected_water_m": 0.031676393113950124,
+      "vertices_exposed": 121,
+      "worst_vertex": 12068,
+      "worst_vertex_xyz": [
+        2.0051692714895233,
+        0.8065438369890338,
+        -0.042289511013812564
+      ],
+      "water_z_at_worst_vertex": -0.07396590412776269,
+      "optical_density_above_worst_vertex": [
+        0.6087968680807305,
+        0.7679582584239166,
+        0.927119648767116,
+        0.8226578978515756,
+        0.5926567883679988,
+        0.28198858608292726,
+        0.12699025030831218
+      ],
+      "raw_surface_sha256": "da15c5d84866649b048d38c4a3ca152ad6caf5087a1ab44afb424078dc2c05cb",
+      "marker_density_sha256": "feec693b27907bd2af15aa3eb4e942e465bba76c9a21a36af7f04c46692bfcd3"
+    },
+    {
+      "frame": 255,
+      "time_s": 10.625,
+      "maximum_scan_height_above_connected_water_m": 0.042444699902816393,
+      "vertices_exposed": 283,
+      "worst_vertex": 12070,
+      "worst_vertex_xyz": [
+        1.9929304050784848,
+        0.8044170534224322,
+        -0.021292814119661885
+      ],
+      "water_z_at_worst_vertex": -0.06373751402247828,
+      "optical_density_above_worst_vertex": [
+        0.5562898146484955,
+        0.6547293049332723,
+        0.7531687952180574,
+        0.9500477757876277,
+        0.705423835849731,
+        0.24015858899955714,
+        0.0319179813715566
+      ],
+      "raw_surface_sha256": "14a851a88c4a7d81f407014d3b9cbee776eef9a58a6330790c8603ebc1e552e3",
+      "marker_density_sha256": "66ad54e7bd41d87ff5a783820277e3f6b2bc2790bdfed74882d4b44733a834c6"
+    },
+    {
+      "frame": 256,
+      "time_s": 10.666666666666666,
+      "maximum_scan_height_above_connected_water_m": 0.04850216417969726,
+      "vertices_exposed": 683,
+      "worst_vertex": 12146,
+      "worst_vertex_xyz": [
+        1.9994833119122744,
+        0.7859808515972317,
+        0.0014814041130945532
+      ],
+      "water_z_at_worst_vertex": -0.047020760066602704,
+      "optical_density_above_worst_vertex": [
+        0.7949559146404133,
+        0.8067547020171463,
+        0.8185534893938785,
+        0.8421510641473446,
+        0.8205287848865702,
+        0.3980502132172327,
+        0.01644167506383933
+      ],
+      "raw_surface_sha256": "cca65300ccce65151debd67e741e8a28b9b42ba26c835e486e1af3b8186cdcb8",
+      "marker_density_sha256": "a759bc5a7d4cfa449e09b8b4f49efc8af208f049e711a1606687ec03217abebc"
+    },
+    {
+      "frame": 257,
+      "time_s": 10.708333333333334,
+      "maximum_scan_height_above_connected_water_m": 0.09061391300599965,
+      "vertices_exposed": 1210,
+      "worst_vertex": 11730,
+      "worst_vertex_xyz": [
+        2.0028308900241316,
+        0.8071990280403776,
+        0.021834979912304264
+      ],
+      "water_z_at_worst_vertex": -0.06877893309369539,
+      "optical_density_above_worst_vertex": [
+        0.719381192093436,
+        0.8827674518891521,
+        0.9781877754011575,
+        0.9345696665831016,
+        0.8909515577650472,
+        0.6604635124160152,
+        0.2327948702678268
+      ],
+      "raw_surface_sha256": "b6cf91a0513cfb8bc3cf16ca706cc577c04fd49c9bc3cc2250a2b8aca98651f5",
+      "marker_density_sha256": "f7f2f03fa7cbf341e1ea2fcfcc4a19072c25b8e3fbab1a3ac1c620348eff7e7f"
+    },
+    {
+      "frame": 258,
+      "time_s": 10.75,
+      "maximum_scan_height_above_connected_water_m": 0.15486316067777542,
+      "vertices_exposed": 2057,
+      "worst_vertex": 11980,
+      "worst_vertex_xyz": [
+        1.9945511102990423,
+        0.7791659282546951,
+        0.04442053577888891
+      ],
+      "water_z_at_worst_vertex": -0.11044262489888651,
+      "optical_density_above_worst_vertex": [
+        0.5549671112721365,
+        0.6972847127084218,
+        0.8396023141447195,
+        0.9143276398188073,
+        0.7241111783276479,
+        0.4387864860909048,
+        0.22214452816681754
+      ],
+      "raw_surface_sha256": "0919562b2a9ece189a9586defbf9431443c2fb00991657b55ee776c7a7ba61cc",
+      "marker_density_sha256": "8b2f1319ca932d5e8e255c58dfba07c55c75780b6625a94a1be9266c45b30e16"
+    },
+    {
+      "frame": 259,
+      "time_s": 10.791666666666666,
+      "maximum_scan_height_above_connected_water_m": 0.15573944275103568,
+      "vertices_exposed": 2534,
+      "worst_vertex": 7866,
+      "worst_vertex_xyz": [
+        2.0073799314299374,
+        0.7695990794866918,
+        0.05594483032429226
+      ],
+      "water_z_at_worst_vertex": -0.09979461242674341,
+      "optical_density_above_worst_vertex": [
+        0.6544400354634354,
+        0.7265310105366878,
+        0.7318090467913552,
+        0.7423651193006893,
+        0.7529211918100239,
+        0.48705130243335526,
+        0.1168072494618308
+      ],
+      "raw_surface_sha256": "3ba019fa3fa3084fa4470d516c34de93803db8669b8cb4e35c76638e2e4c275a",
+      "marker_density_sha256": "c328a10776ba8ce310d55e3c6fac2a28247ca69e7c279b399562579a1b5bd408"
+    },
+    {
+      "frame": 260,
+      "time_s": 10.833333333333334,
+      "maximum_scan_height_above_connected_water_m": 0.17537268900194997,
+      "vertices_exposed": 4341,
+      "worst_vertex": 7524,
+      "worst_vertex_xyz": [
+        1.9886388688124843,
+        0.7799905367949578,
+        0.07884839737261432
+      ],
+      "water_z_at_worst_vertex": -0.09652429162933565,
+      "optical_density_above_worst_vertex": [
+        0.6211785971792246,
+        0.774817474418742,
+        0.9284563516582593,
+        0.8249502393455543,
+        0.6679813630583321,
+        0.42970213440623817,
+        0.1832341795381908
+      ],
+      "raw_surface_sha256": "4199dd63af725b0d9d5729a687ad90e01ae00d6292bbe7ec3a6eabb3aeffdce6",
+      "marker_density_sha256": "d7a6589b78ffafba1e01f4c70e1bf8c2054fd9c0b9181572f85ff0de4d34481d"
+    },
+    {
+      "frame": 261,
+      "time_s": 10.875,
+      "maximum_scan_height_above_connected_water_m": 0.1674147961882902,
+      "vertices_exposed": 6193,
+      "worst_vertex": 7751,
+      "worst_vertex_xyz": [
+        1.9829743653124137,
+        0.7616769639047891,
+        0.08757488723368834
+      ],
+      "water_z_at_worst_vertex": -0.07983990895460184,
+      "optical_density_above_worst_vertex": [
+        0.703216959645876,
+        0.743932229290735,
+        0.7340071683548572,
+        0.7141570464831002,
+        0.6943069246113444,
+        0.4004831360627685,
+        0.055736612955288374
+      ],
+      "raw_surface_sha256": "01bfa9ba56bf7d5660ebb57a839ebbccb63ac06a6ca0861680e1d8ddc03333e6",
+      "marker_density_sha256": "57ac22932783de5515018204839f8cdde5baf0f5910c1f85d459eb523adba141"
+    },
+    {
+      "frame": 262,
+      "time_s": 10.916666666666666,
+      "maximum_scan_height_above_connected_water_m": 0.17436827974881677,
+      "vertices_exposed": 7549,
+      "worst_vertex": 7524,
+      "worst_vertex_xyz": [
+        1.9615071540799829,
+        0.767026922382968,
+        0.09990787981026875
+      ],
+      "water_z_at_worst_vertex": -0.07446039993854803,
+      "optical_density_above_worst_vertex": [
+        0.5742415222671503,
+        0.6677289618135982,
+        0.7612164013600462,
+        0.9481912804529262,
+        0.6703483745116295,
+        0.2471014325393627,
+        0.06926411018683085
+      ],
+      "raw_surface_sha256": "150548f099fa01e4b1eed8ce1d62e4b956c849c77a179189b74ce96067066d30",
+      "marker_density_sha256": "721e371499811e00395b8cc8196fb84967215281a2e9fa910088906bd0cbd739"
     }
   ],
   "surface": "Raw optical reconstruction of the 3D marker field with solid-ghost extension, before optical hole cutting. Only triangles in its largest connected tank-surface component are used. Per-vertex vertical rays intersect all overlapping triangles; detached drops are excluded. Positive signed distance denotes exposure. Values within the 0.03 m reconstruction spacing are subgrid estimates.",
@@ -302,5 +1454,5 @@
     0.045,
     0.06
   ],
-  "deepest_signed_exposure_m": -0.12630969297622102
+  "deepest_signed_exposure_m": -0.16147633912373868
 }

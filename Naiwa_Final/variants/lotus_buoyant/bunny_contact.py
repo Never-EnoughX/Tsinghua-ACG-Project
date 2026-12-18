@@ -381,8 +381,9 @@ def solve(incident=None,output=HERE/'cache/contact.npz',substeps=12,model=None,d
         model.report(summary,data)
     result=HERE/'results' if output.parent.resolve()==(HERE/'cache').resolve() else output.parent
     result.mkdir(exist_ok=True)
-    (result/(output.stem+'.json')).write_text(json.dumps(summary,indent=2),encoding='utf8')
-    print(json.dumps(summary,indent=2),flush=True)
+    payload=json.dumps(summary,indent=2,allow_nan=False)
+    (result/(output.stem+'.json')).write_text(payload,encoding='utf8')
+    print(payload,flush=True)
     return body,belly,toys,model,out,detail,pair_count
 
 

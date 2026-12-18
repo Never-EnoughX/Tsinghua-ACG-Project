@@ -29,16 +29,28 @@ def frog_vertices():
     return np.asarray(xyz),np.asarray(belly)
 
 
-def audit():
-    eye,look,lens=camera_pose()
-    if tuple(eye[:2])!=tuple(look[:2]) or eye[2]<=look[2]:raise ValueError('Expected a vertical downward camera.')
-    window={};minimum_bunny_size={};focal=WIDTH*lens/36.
+def audit(camera=camera_pose,identity=camera_id,width=WIDTH,height=HEIGHT):
+    """Bound every recorded physical state for a zero-roll 36 mm camera."""
+    eye,look,lens=camera()
+    if camera is camera_pose and (tuple(eye[:2])!=tuple(look[:2]) or eye[2]<=look[2]):
+        raise ValueError('Expected a vertical downward camera.')
+    forward=np.subtract(look,eye).astype(float)
+    if not np.isfinite(forward).all() or forward[2]>=0 or not lens>0.:
+        raise ValueError('The camera must look down into the tank.')
+    forward/=np.linalg.norm(forward)
+    right=np.cross(forward,[0.,0.,1.])
+    if np.linalg.norm(right)<1.e-10:right=np.array([1.,0.,0.])
+    right/=np.linalg.norm(right)
+    up=np.cross(right,forward)
+    window={};minimum_bunny_size={};focal=width*lens/36.
     def project(name,vertices,section='stage',i=0):
         if not len(vertices):return
-        z=eye[2]-vertices[:,2]
-        if z.min()<=.1:raise ValueError('Geometry reaches the camera clipping plane.')
-        x=WIDTH*.5+focal*(vertices[:,0]-eye[0])/z
-        y=HEIGHT*.5-focal*(vertices[:,1]-eye[1])/z
+        rel=vertices-eye
+        z=rel@forward
+        if not np.all(np.isfinite(rel)) or z.min()<=.1 or z.max()>=1200.:
+            raise ValueError(f'Invalid or clipped geometry at {section}/{i} ({name})')
+        x=width*.5+focal*(rel@right)/z
+        y=height*.5-focal*(rel@up)/z
         rectangle=np.array([x.min(),y.min(),x.max(),y.max()])
         if name.startswith('rabbit '):
             size=rectangle[2:]-rectangle[:2]
@@ -101,9 +113,9 @@ def audit():
                 corners=(centres[:,None]+signs[None]*half[:,None]).reshape(-1,3)
                 project('measured drops, conservative ellipsoid boxes',corners,section,i)
     limits=np.array([bounds for bounds,_ in window.values()])
-    margins=np.r_[limits[:,:2].min(0),[WIDTH,HEIGHT]-limits[:,2:].max(0)]
+    margins=np.r_[limits[:,:2].min(0),[width,height]-limits[:,2:].max(0)]
     if np.any(margins<=0):raise ValueError(f'Geometry outside the camera frame; margins {margins}.')
-    return dict(camera_id=camera_id(),pose=camera_pose(),dimensions=[WIDTH,HEIGHT],
+    return dict(camera_id=identity(),pose=camera(),dimensions=[width,height],
                 pixel_coordinates='x right, y down; extrema and margins are left, top, right, bottom',
                 recorded_states=state_count,film_frames=sum(n-1 for n in state_count.values()),
                 smallest_border_margins_px=margins.tolist(),

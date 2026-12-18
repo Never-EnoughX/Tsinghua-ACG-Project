@@ -10,11 +10,11 @@
   "minimum_clearance_to_wall_boxes_on_exterior_arc": 5.9045413744601705e-06,
   "radius": 0.01569257568397879,
   "captured_at_first_contact": {
-    "east glass": 1,
-    "north glass": 14,
-    "west glass": 5,
+    "south glass": 22,
     "gallery floor": 864,
-    "south glass": 22
+    "east glass": 1,
+    "west glass": 5,
+    "north glass": 14
   },
   "method": "Continuous apex and floor-intersection times for ballistics; 4kHz wall envelope sampling through the finite thickness after each exact outward crossing.",
   "passed": true

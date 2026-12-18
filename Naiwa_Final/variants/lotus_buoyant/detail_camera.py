@@ -5,14 +5,15 @@ import os
 
 
 # Positive Y looks toward the frog's face. Positive X sees the roll down its
-# right flank. The three bearings trade frontal separation against a view of
-# the water depression. All poses are in world metres and use a 36 mm sensor.
+# right flank. D looks across the blade toward the landing zone and keeps
+# all five toys in frame. Poses are in world metres with a 36 mm sensor.
 POSES = {
     "A": ((2.74631, 6.59304, 4.44571), (0.95316, -0.09909, 0.44571), 60.0),
     "B": ((3.98813, 4.98318, 5.72860), (0.92615, -0.11281, 0.37556), 54.5),
     "C": ((5.53307, 2.97933, 6.00703), (0.87235, -0.04738, 0.25231), 48.0),
+    "D": ((-1.610793, 5.316448, 6.786803), (0.361282, 0.034872, 0.62664), 52.2),
 }
-PRODUCTION_POSE = "B"
+PRODUCTION_POSE = "D"
 
 
 def pose_name():

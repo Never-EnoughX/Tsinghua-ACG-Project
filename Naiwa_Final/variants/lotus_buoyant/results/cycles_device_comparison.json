@@ -1,0 +1,21 @@
+{
+  "entry_sample": 54,
+  "source_size_px": [
+    2880,
+    2880
+  ],
+  "scope": "Same camera, 128 sample limit and physics. Full-resolution 8-bit RGB readback of the two Cycles PNGs after denoising.",
+  "cpu_sha256": "8343f05f38be4ed1a48b0243fbcc4475e84ead7b9f38f2badfeed611b2e9e7b2",
+  "h100_sha256": "7de6cea805c0bd3bd3ab3fbc7c36f755a550fd2788194ed1b7cd505ae93b7fd2",
+  "input_mesh_sha256": "6210c85b4428c8b24487ec1e0bc05bf23eb0e9c7a4a1750b642954210ed3ed9c",
+  "mean_abs_rgb_8bit": 0.09917197145061728,
+  "mean_signed_channel_difference": [
+    -0.07776801215277777,
+    0.053993778935185185,
+    -0.05250132619598766
+  ],
+  "psnr_db": 57.76438337213311,
+  "max_difference": 26,
+  "max_channel_p99": 1.0,
+  "fraction_pixels_over_8": 1.8566743827160494e-05
+}

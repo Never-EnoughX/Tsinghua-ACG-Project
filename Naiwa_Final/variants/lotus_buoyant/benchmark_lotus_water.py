@@ -29,7 +29,7 @@ def run_mode(a):
         if profile:ti.sync();return time.perf_counter()-start
     def step(profile):
         times=[]
-        times.append(stage(0,lambda:(sim.reset_grid(),sim.transfer_to_grid()),profile))
+        times.append(stage(0,lambda:(sim.reset_grid(),sim.scatter_markers()),profile))
         times.append(stage(1,lambda:(sim.classify(),sim.grid_forces(1/192,b.gravity),
                                      sim.extend_slip_velocity(),sim.divergence()),profile))
         times.append(stage(2,lambda:sim.pressure_solve(52),profile))

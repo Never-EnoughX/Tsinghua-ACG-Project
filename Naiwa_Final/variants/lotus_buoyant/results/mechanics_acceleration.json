@@ -1,0 +1,41 @@
+{
+  "source_sha256": "194a660d4b763fb1ce413af62425747a026f355530f88b507e12413207b5b046",
+  "start_step": 1536,
+  "fluid_steps": 96,
+  "body_sha256": "84f117eb46e68dab0abdb6684d9dbeb8dff297b82f957ff64d6e356734f37bc0",
+  "track_sha256": "7c001278e764c81f25cd5a75d2f9335ebe4f2140d0ba9e1e1bfeab37ee0d4b1c",
+  "maximum_reference_com_error_m": 0.0,
+  "mechanical_steps": 192,
+  "seconds_by_repeat": {
+    "brute": [
+      5.048355499748141,
+      4.856598199810833,
+      4.968969400040805,
+      5.053305900190026,
+      4.5777576002292335
+    ],
+    "bvh": [
+      4.845843399874866,
+      4.681737799663097,
+      4.53777219960466,
+      4.96889020036906,
+      4.889375499915332
+    ]
+  },
+  "median_seconds": {
+    "brute": 4.968969400040805,
+    "bvh": 4.845843399874866
+  },
+  "maximum_abs_error": {
+    "position": 0.0,
+    "quaternion": 0.0,
+    "velocity": 0.0,
+    "bunny_pos": 0.0,
+    "bunny_quat": 0.0,
+    "bunny_velocity": 0.0,
+    "leaf_vertices": 0.0,
+    "belly_grid_delta": 0.0
+  },
+  "speedup": 1.0254085800975572,
+  "scope": "CPU only. Body, five scans, nonlinear skin, reduced shell, contacts, water impulse application, and capture all timed. Measured water impulses and incident plane are held constant for both branches. One warmup per method. GPU fluid projection, rendering and disk excluded."
+}

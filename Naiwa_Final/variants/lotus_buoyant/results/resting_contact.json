@@ -1,0 +1,55 @@
+{
+  "rabbit": 5,
+  "window_display_s": [
+    19.5,
+    24.375
+  ],
+  "current": {
+    "contact_sha256": "7c001278e764c81f25cd5a75d2f9335ebe4f2140d0ba9e1e1bfeab37ee0d4b1c",
+    "pressure_sha256": "194a660d4b763fb1ce413af62425747a026f355530f88b507e12413207b5b046",
+    "evaluated_frame_intervals": 92,
+    "supported_intervals": 92,
+    "peak_frame_turn_deg": 0.19585655384183498,
+    "peak_interval_display_s": [
+      20.0,
+      20.05208333333333
+    ],
+    "turn_at_20_3125_s_deg": 0.09939858965033938,
+    "peak_turn_relative_to_belly_frame_deg": 0.16562592863698564,
+    "peak_com_step_in_body_frame_mm": 0.5842540430324195,
+    "peak_angular_speed_rad_s": 0.309114545583725,
+    "peak_applied_water_impulse_Ns_19_5_to_21": 0.17462000252283966,
+    "peak_impulse_applied_display_s": 19.654947916666668,
+    "film_samples_244_to_252": {
+      "display_s": [
+        20.20833333333333,
+        20.260416666666668,
+        20.3125,
+        20.36458333333333,
+        20.416666666666668,
+        20.46875,
+        20.52083333333333,
+        20.572916666666668,
+        20.625
+      ],
+      "turn_to_next_deg": [
+        0.16754483857743036,
+        0.09305030472246947,
+        0.09939858965033938,
+        0.08706093913509964,
+        0.10614361207455983,
+        0.08371208651184614,
+        0.08146587565361714,
+        0.06779507428160125,
+        0.08034200316557644
+      ]
+    }
+  },
+  "criteria": {
+    "continuously_supported": true,
+    "no_large_turn": true,
+    "no_large_relative_turn": true,
+    "no_pressure_spike": true
+  },
+  "passed": true
+}

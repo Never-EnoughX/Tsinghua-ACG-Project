@@ -12,6 +12,8 @@ def check(track,plant,out):
     with np.load(track) as toy,np.load(plant) as leaf,np.load(HERE/'cache/scan_closed.npz') as scan:
         xyz=toy['bunny_pos'];quat=toy['bunny_quat'];r=toy['bunny_radius'];visible=toy['bunny_visible']
         v=leaf['vertices'];tri=leaf['faces'];points=scan['vertices'];shell=scan['faces'];clock=toy['time']
+        if not (len(xyz)==len(quat)==len(visible)==len(clock)==len(v)) or not np.allclose(clock,leaf['time'],atol=1e-7,rtol=0):
+            raise ValueError("Leaf and rabbit timestamps do not match")
     tree=BVHTree.FromPolygons(points.tolist(),shell.tolist(),all_triangles=True)
     lo=points[shell].reshape(-1,3).min(0)
     hi=points[shell].reshape(-1,3).max(0)
@@ -51,9 +53,12 @@ def check(track,plant,out):
                                    separating_translation_upper_bound_m=b))
     data=dict(source_sha256=hashlib.sha256(track.read_bytes()).hexdigest(),leaf_sha256=hashlib.sha256(plant.read_bytes()).hexdigest(),
               exact_bvh_queries=probes,recorded_frames=len(clock),intersections=result,passed=not result,
-              method='Closed Stanford triangle mesh against every moving physical leaf triangle, 24 fps, triangle BVH after conservative bounding boxes.')
+              sample_rate_hz=float(1/np.median(np.diff(clock))),
+              method='Closed Stanford triangles against moving physical leaf triangles. Triangle BVH after conservative bounding boxes.')
     out.parent.mkdir(exist_ok=True,parents=True);out.write_text(json.dumps(data,indent=2),encoding='utf8')
     print(probes,'query poses;',len(result),'intersections;',result[:3])
+    if result:
+        raise ValueError(f'Rabbit and physical blade triangles crossed. See {out}.')
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--source',type=Path,default=HERE/'cache/contact.npz')

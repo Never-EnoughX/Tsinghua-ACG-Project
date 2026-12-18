@@ -51,16 +51,28 @@ def check(source,output,tolerance_m=0.):
             if len(ids):
                 tiles[i,j]=ids
     with np.load(source,allow_pickle=False) as track:
-        positions,quats,toy_pos,toy_quat,visible,radii,delta,clock=(
+        positions,quats,toy_pos,toy_quat,visible,radii,clock=(
             track[k] for k in ("position","quaternion","bunny_pos","bunny_quat","bunny_visible",
-                               "bunny_radius","belly_delta","time"))
+                               "bunny_radius","time"))
+        if "belly_delta_z" in track:
+            delta=track["belly_delta_z"]
+        else:
+            deformation=track["belly_delta"]
+            if np.any(deformation[:,:,:2]):
+                raise ValueError("Horizontal skin motion requires rebuilding the spatial index per step")
+            delta=deformation[:,:,2]
+    if not (len(clock)==len(delta)==len(positions)==len(quats)==len(toy_pos)==len(toy_quat)==len(visible)):
+        raise ValueError("Body and rabbit timestamps do not match")
     if len(belly_idx)!=delta.shape[1]:
         raise ValueError("Wrong frog skin")
+    if (not all(np.all(np.isfinite(a)) for a in (clock,positions,quats,toy_pos,toy_quat,radii,delta))
+            or np.any(np.diff(clock)<=0.) or not len(clock) or np.any(radii<=0)):
+        raise ValueError("Invalid geometry samples or physical time")
     rest=v[belly_idx].copy()
     probes=0
     hits=[]
     for f,now in enumerate(clock):
-        v[belly_idx]=rest+delta[f]
+        v[belly_idx,2]=rest[:,2]+delta[f]
         frog=rot(quats[f])
         for j in np.flatnonzero(visible[f]):
             transform=rot(toy_quat[f,j]).T @ frog

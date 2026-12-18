@@ -1,0 +1,70 @@
+{
+  "input_sha256": "c210ed1dfa3ae246f25259f447c5c3387338f82a641d1a8203528c4a9b2247c2",
+  "contact_sha256": "7c001278e764c81f25cd5a75d2f9335ebe4f2140d0ba9e1e1bfeab37ee0d4b1c",
+  "hardware": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "queries": 40,
+  "surface_states": 37,
+  "compiler_options": "-O3 -ffp-contract=off",
+  "one_time_tree_build_seconds": 0.030729399994015694,
+  "seconds_by_repeat": {
+    "bvh": [
+      0.00884969998151064,
+      0.007059700321406126,
+      0.007966300006955862,
+      0.005738700274378061,
+      0.00753350043669343,
+      0.008283500093966722,
+      0.006935200188308954,
+      0.008694200310856104,
+      0.008593900129199028
+    ],
+    "brute": [
+      0.012936600018292665,
+      0.011862999759614468,
+      0.010653299745172262,
+      0.013925599865615368,
+      0.012421300169080496,
+      0.01197069976478815,
+      0.013604099862277508,
+      0.012149599846452475,
+      0.01089269993826747
+    ],
+    "numpy": [
+      0.09345760010182858,
+      0.0992768001742661,
+      0.10065879998728633,
+      0.09515869989991188,
+      0.09517369978129864,
+      0.0975176002830267,
+      0.10121400002390146,
+      0.0962295001372695,
+      0.09763660002499819
+    ]
+  },
+  "median_seconds": {
+    "bvh": 0.007966300006955862,
+    "brute": 0.012149599846452475,
+    "numpy": 0.0975176002830267
+  },
+  "results": {
+    "bvh": {
+      "error_m": 3.0531133177191805e-16,
+      "exact_vertex_and_cell": true,
+      "vertices_tested": 101577
+    },
+    "brute": {
+      "error_m": 3.0531133177191805e-16,
+      "exact_vertex_and_cell": true,
+      "vertices_tested": 1409440
+    },
+    "numpy": {
+      "error_m": 0.0,
+      "exact_vertex_and_cell": true,
+      "vertices_tested": 1409440
+    }
+  },
+  "speedup_compiled_brute_over_bvh": 1.5251245667177884,
+  "speedup_numpy_over_bvh": 12.241266359273205,
+  "vertices_per_full_scan": 35236,
+  "timing_scope": "All selected production queries including fresh per-state tile bounds for BVH; identical compiled scalar leaf test for both native methods. Tree creation is reported separately. Python dispatch included; JIT, disk, rendering excluded."
+}

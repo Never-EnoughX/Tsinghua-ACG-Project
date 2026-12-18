@@ -3,6 +3,7 @@ import taichi as ti
 
 from water_deep import Tank as OriginalTank
 from tank_bounds import RIM_HEIGHT
+from stable_sums import StableTransfer,enabled
 
 
 @ti.data_oriented
@@ -12,6 +13,14 @@ class SlipTank(OriginalTank):
         self.wall_probe=ti.field(ti.f32,shape=(4,4))
         self.fast_pressure=True
         self.pressure_diagonal=ti.field(ti.f32,shape=self.shape)
+        self.stable=enabled()
+        self.reductions=StableTransfer(self) if self.stable else None
+
+    def scatter_markers(self):
+        if self.stable:
+            self.reductions.scatter()
+        else:
+            self.transfer_to_grid()
 
     @ti.kernel
     def cache_pressure_stencil(self):
@@ -65,6 +74,7 @@ class SlipTank(OriginalTank):
                     ti.atomic_add(self.wall_probe[side,3],1.)
 
     def wall_diagnostics(self):
+        if self.stable:self.reductions.check()
         self.wall_probe.fill(0.);self.wall_samples()
         return self.wall_probe.to_numpy()
 
@@ -94,7 +104,7 @@ class SlipTank(OriginalTank):
 
     def advance(self,dt,g,iterations):
         self.reset_grid()
-        self.transfer_to_grid()
+        self.scatter_markers()
         self.classify()
         self.grid_forces(dt,g)
         self.extend_slip_velocity()

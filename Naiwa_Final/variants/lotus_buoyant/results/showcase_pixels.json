@@ -1,0 +1,31 @@
+{
+  "source_sha256": [
+    "a7d9c09945c92d47b8631cae2f3b743f1c0dcf412e40582949ee5f28ad8e41d6",
+    "2d90e5b4699b8ba6a0856c857c46671d47976ec263f1cf0e2bc37192d5fb21f5"
+  ],
+  "reference_box_xyxy_px": [
+    1061,
+    1323,
+    1239,
+    1531
+  ],
+  "integer_match_xy_px": [
+    0,
+    0
+  ],
+  "mean_absolute_rgb_difference_at_match": 1.013621794871795,
+  "mean_absolute_rgb_difference_no_shift": 1.013621794871795,
+  "edge_pixels": 12994,
+  "estimated_edge_motion_xy_px": [
+    -0.23283373639887953,
+    0.33859349519979576
+  ],
+  "estimated_edge_motion_px": 0.4109222600408464,
+  "maximum_projected_vertex_motion_px": 0.46027357357370274,
+  "passed": true,
+  "manifest_sha256": "adbdc24b1958b732b7b31675d2955f620e10794ff9492464564f1b7cec5a9faa",
+  "first_frame": 390,
+  "display_s": 20.3125,
+  "camera_id": "showcase_09e2d37b7f0f8057f3b92c3ae7ca07ada4a3c5ceec4bb83675b5d968c10aa46b",
+  "scope": "Two consecutive unprocessed Cycles sources at native dimensions. Edge shift is a 2D translation estimate, not a per-vertex or mechanical measurement."
+}

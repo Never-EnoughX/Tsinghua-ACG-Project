@@ -23,9 +23,9 @@
     0.0,
     0.0
   ],
-  "peak_leaf_motion_from_first_frame_m": 0.12965659471264068,
+  "peak_leaf_motion_from_first_frame_m": 0.12872726366521775,
   "peak_leaf_motion_time_s": 1.0833333333333333,
-  "leaf_sha256": "834478fc609081a40b8ab7b7b4105aed4e35774b6b98e4f2b97ff92960139dff",
+  "leaf_sha256": "de25295d5385721a191d4ad2a24806e486f4d08b4dab951032272b0cc76d54f9",
   "exchange_sha256": "7e38f4c89e77e502744b626808c7461a6883d13c2e092bc628332cec1f2c7014",
   "method": "A swept sphere representing each FLIP marker tests both sides of moving triangles and the tapered petiole each liquid substep. FLIP velocity changes give the fluid momentum; the opposite normal impulse is distributed by triangle barycentrics or stem segment shape functions."
 }

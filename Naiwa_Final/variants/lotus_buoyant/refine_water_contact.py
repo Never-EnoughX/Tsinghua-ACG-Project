@@ -218,6 +218,8 @@ def main(cache,track,ready,result,raw,resume=False):
                preserved_already_audited_through=completed,
                counters_note='Recorded correction counts include the inherited optical audit and this run. On restart they exclude previously committed intermediate frames, whose geometry is kept byte-identical.')
     manifest=cache/'manifest.json'
+    if inherited.get('partial_source_audit'):
+        stats['counters_note']='Point count covers newly examined frames only. Frame-specific correction lists include the unchanged prefix.'
     meta['peak_detached_small_drops']=max(row['droplets'] for row in meta['frames'])
     meta['visible_spray']='Only current-frame detached particle groups, with their measured centers, covariance axes and equivalent radii.'
     temp=manifest.with_suffix('.refined')

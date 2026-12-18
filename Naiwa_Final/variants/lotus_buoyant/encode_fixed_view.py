@@ -72,7 +72,8 @@ def encode_view(renderer, camera, *, name, width, height, quality='HIGH', sample
     if direction.shape != (3,) or not np.isfinite(direction).all() or np.linalg.norm(direction) < 1.e-9:
         raise ValueError('Invalid camera viewing direction.')
     direction /= np.linalg.norm(direction)
-    if (renderer.WIDTH != width or height * 16 != width * 9
+    if (renderer.WIDTH != width or height != (getattr(renderer,'HEIGHT',None) or width * 9 // 16)
+            or min(width,height)<=0 or width%2 or height%2
             or (samples is not None and renderer.SAMPLES != samples)):
         raise ValueError('The camera renderer and encoder disagree on resolution or sampling.')
     tables = {section: renderer.inputs(section) for section in SECTIONS}

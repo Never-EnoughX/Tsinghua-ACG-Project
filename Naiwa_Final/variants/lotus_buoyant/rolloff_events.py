@@ -257,10 +257,19 @@ if __name__=='__main__':
     cli.add_argument('--natural',type=int,default=1)
     cli.add_argument('--dislodged',type=int,default=4)
     cli.add_argument('--partner',type=int,default=5)
+    cli.add_argument('--require-causal-check',action='store_true',help='Require isolated roll-off and a matching pair-disabled counterfactual')
     args=cli.parse_args()
     if args.track.resolve()==(HERE/'cache/contact.npz').resolve():
         args.water=args.water or HERE/'cache/water/water_gauges.npz'
         args.control=args.control or HERE/'cache/controls/pair_disabled.npz'
         args.control_water=args.control_water or HERE/'cache/controls/pair_water/water_gauges.npz'
-    print(json.dumps(measure(args.track,args.output,args.water,args.control,
-          natural=args.natural,dislodged=args.dislodged,partner=args.partner,unloaded=args.unloaded,control_water=args.control_water),indent=2))
+    result=measure(args.track,args.output,args.water,args.control,
+          natural=args.natural,dislodged=args.dislodged,partner=args.partner,unloaded=args.unloaded,control_water=args.control_water)
+    print(json.dumps(result,indent=2))
+    if args.require_causal_check:
+        comparison=result['counterfactual']
+        if (not comparison or not comparison['collision_caused_loss_of_support_verified']
+                or comparison['control_belly_normal_support_in_final_half_second_Ns']<=0
+                or result['rolls'][0]['other_toy_normal_impulse_between_seat_and_water_Ns']!=0
+                or result['rolls'][1]['other_toy_normal_impulse_between_seat_and_water_Ns']<=0):
+            raise ValueError('Natural and collision-driven roll-off were not both reproduced')

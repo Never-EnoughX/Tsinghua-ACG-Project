@@ -10,6 +10,8 @@ import numpy as np
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE))
 from check_glass import rot,triangle_hits,walls
+from tank_bounds import HALF_X, HALF_Y, BOTTOM
+from lotus_frame_inputs import sha
 from check_body_crossings import frog_mesh
 
 
@@ -35,15 +37,19 @@ def check(plant,track,entry,output):
         pos=d['position'];quat=d['quaternion'];clock=d['time']
         deform=d['belly_delta'] if 'belly_delta' in d else None
     with np.load(plant) as d:
+        leaf_clock=d['time']
         vertices=d['vertices'] if 'vertices' in d else d['leaf_vertices']
         stems=d[next(k for k in ('stem','leaf_stem','leaf_stem_nodes') if k in d)]
         faces=d['faces'] if 'faces' in d else d['leaf_triangles']
         radius=d['leaf_stem_radius'] if 'leaf_stem_radius' in d else d['stem_radius']
         if np.ndim(radius)>1:radius=radius[0]
-    if not entry and len(vertices)!=len(clock):raise ValueError('Plant and body clocks differ')
-    hits=[]
+    if (len(vertices)!=len(clock) or len(stems)!=len(clock) or len(leaf_clock)!=len(clock)
+            or not np.allclose(clock,leaf_clock,rtol=0,atol=1.e-6)
+            or not all(np.isfinite(x).all() for x in (pos,quat,vertices,stems,radius))):
+        raise ValueError('Plant and body clocks differ or data are missing')
+    hits=[]; clearance=np.full(3,np.inf)
     for i,t in enumerate(clock):
-        k=0 if entry and len(vertices)!=len(clock) else i
+        k=i
         a,sth=stem_mesh(stems[k],radius)
         verts=np.vstack((vertices[k],a));tris=np.vstack((faces,sth+len(vertices[k])))
         local=(verts-pos[i])@rot(quat[i])
@@ -53,8 +59,19 @@ def check(plant,track,entry,output):
         else:soft=BVHTree.FromPolygons((belly0+deform[i]).tolist(),belly_tri,all_triangles=True)
         sh=soft.overlap(tree)
         gh={name:n for name,(lo,hi) in walls().items() if (n:=triangle_hits(verts,tris,lo,hi))}
-        if bh or sh or gh:hits.append(dict(frame=i,time=float(t),body=len(bh),belly=len(sh),glass=gh))
-    result=dict(passed=not hits,frames=len(clock),plant=str(plant.name),track=str(track.name),intersections=hits)
+        if deform is not None:v[belly_idx]=belly0+deform[i]
+        posed=v@rot(quat[i]).T+pos[i]
+        distances=np.array([HALF_X-abs(posed[:,0]).max(),HALF_Y-abs(posed[:,1]).max(),posed[:,2].min()-BOTTOM])
+        if not np.isfinite(distances).all():raise ValueError('Invalid body geometry')
+        clearance=np.minimum(clearance,distances)
+        body_hits={}
+        if distances.min()<=0:
+            body_hits={name:n for name,(lo,hi) in walls().items() if (n:=triangle_hits(posed,tri,lo,hi))}
+        if bh or sh or gh or body_hits:
+            hits.append(dict(frame=i,time=float(t),body=len(bh),belly=len(sh),glass=gh,body_glass=body_hits))
+    result=dict(passed=not hits,frames=len(clock),plant=str(plant.name),track=str(track.name),intersections=hits,
+                entry=entry,track_sha256=sha(track),plant_sha256=sha(plant),
+                minimum_body_plane_clearances_m=dict(zip(('x_walls','y_walls','floor'),clearance.tolist())))
     output.parent.mkdir(parents=True,exist_ok=True);output.write_text(json.dumps(result,indent=2),encoding='utf8')
     print(f'{len(hits)} intersecting poses, first: {hits[:3]}',flush=True)
     if hits:raise ValueError('The plant intersects the frog or tank')

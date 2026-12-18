@@ -1,24 +1,23 @@
-# 斜视细节版
+# 固定斜视近景
 
-[观看 1080p 斜视成片](Naiwa_Lotus_Buoyant_Detail.mp4) · [侧面全景](Naiwa_Lotus_Buoyant_FixedSide.mp4) · [正俯拍](Naiwa_Lotus_Buoyant_Overhead.mp4)
+[打开 1080p 近景](Naiwa_Lotus_Buoyant_Detail.mp4)　[主片](Naiwa_Lotus_Buoyant_Showcase.mp4)　[侧面](Naiwa_Lotus_Buoyant_FixedSide.mp4)　[俯拍](Naiwa_Lotus_Buoyant_Overhead.mp4)
 
-[三幅原分辨率对照图](results/detail_stills/Detail_Contact.jpg)取自成片9.32、17.86与20.52秒，分别展示首次着腹、两兔碰撞与4号没入水下。
+这个机位侧重荷叶出口、蛙腹和入水区。新轨迹中第 4 只滚得较远，因此重新选了 [D 机位](detail_camera.py)。焦距 52.2 mm，俯角约 47°。相机从头到尾固定，同步保留主片的 468 帧与 24.375 秒时长，画幅为 1920 × 1080，Cycles 每像素最多 64 个样本。
 
-镜头以约42°俯角、54.5 mm 焦距，对着荷叶出口、蛙腹和东侧入水区。可以同时观察兔子转动、蛙腹受压以及入水后的水面响应。五只兔子的运动、荷叶形变和水面与另两部影片使用同一仿真。播放约17.84秒时，5号兔子撞到4号。约19.74秒时，4号兔子滚入开放水域。约20.99秒时，它开始持续浮在水面。
+![首次触腹、两兔碰撞以及第 4 只完全浸没的细节](results/detail_stills/Detail_Contact.jpg)
 
-成片为1920 × 1080，Cycles 每像素64次采样。物理时间共19.5秒，以0.8倍速呈现为24.375秒，固定帧率19.2 fps。片头144帧和五兔续段324帧使用同一机位。
+上图依次对应播放 9.32、17.86 和 20.52 秒。每幅图按一个源像素对应一个输出像素裁切。[裁切记录](results/detail_stills/Detail_Contact.json)保存源帧、坐标和校验值。第 4 只在约 18.91 秒进入开放水域，19.43 秒开始全身位于连通水面以下，约 20.83 秒达到持续漂浮判据。
 
-## 复现
+[取景检查](results/detail_framing.json)比较四个相机姿态和若干关键时刻的玻璃边缘遮挡。[逐帧视线测试](results/detail_sightlines.json)覆盖所有可见的兔子及其直接投影。直接投影不包含玻璃折射，水下形状仍需对照实际渲染。
 
-在本变体目录运行下列 PowerShell 命令。第一条 Python 命令可单独运行，检查分发的成片。随后三条从已有物理与水面缓存重新渲染、编码并核对。
+## 核对和重渲染
+
+在包含完整光学缓存的独立副本中运行。环境变量和工具版本见[项目说明](README.md)。
 
 ```powershell
-$py = "$env:LOCALAPPDATA\NaiwaACG\runtime\Scripts\python.exe"
-$blender = "$env:ProgramFiles\Blender Foundation\Blender 5.2\blender.exe"
 & $py verify_detail.py
-& $py render_detail.py --blender $blender
-& $blender -b --factory-startup --python-exit-code 1 -P encode_detail.py
-& $py verify_detail.py --render-directory .render_work/detail
+& $py produce.py --camera detail --blender $blender
+& $blender -b --factory-startup --python-exit-code 1 -P check_workstation_playback.py -- --view detail
 ```
 
-集群任务使用 `cluster_detail.py` 和 `cluster_detail.sbatch`。两段各自的源图清单存于 `results/detail_inputs/`。全片468帧的回读结果、电影时钟、相机与成片的 SHA-256 记录在[本机位的编码核验报告](results/detail_playback.json)。
+[编码记录](results/detail_playback.json)包含视频时钟、SHA-256 和逐帧解码误差。[本机复核](results/detail_workstation_readback.json)在取回 MP4 后独立检查画面连续性。

@@ -17,7 +17,7 @@ def read(path):
     return json.loads(path.read_text(encoding='utf8'))
 
 
-def check_stream(movie):
+def check_stream(movie,dimensions=(1920,1080)):
     moov=child(memoryview(movie.read_bytes()),b'moov')
     tracks=[child(value,b'mdia') for name,value in atoms(moov) if name==b'trak']
     video=next(stream for stream in tracks if child(stream,b'hdlr')[8:12]==b'vide')
@@ -25,19 +25,24 @@ def check_stream(movie):
     codec,sample=next(atoms(child(table,b'stsd')[8:]))
     width,height=struct.unpack_from('>HH',sample,24)
     count=struct.unpack_from('>I',child(table,b'stsz'),8)[0]
-    if (width,height,count)!=(1920,1080,468) or codec not in (b'avc1',b'avc3'):
-        raise ValueError('Expected 468 actual H.264 pictures in 1920 × 1080')
+    if (width,height,count)!=(*dimensions,468) or codec not in (b'avc1',b'avc3'):
+        raise ValueError(f'Expected 468 H.264 pictures in {dimensions}')
     return media_clock(movie,count)
 
 
-def verify(directory,expected_sha=None,render_directory=None):
-    from detail_camera import camera_pose
-    from render_detail import camera_id
+def verify(directory,expected_sha=None,render_directory=None,*,showcase=False):
+    if showcase:
+        from showcase_camera import camera_pose,camera_id,NAME,WIDTH,HEIGHT,SAMPLES
+    else:
+        from detail_camera import camera_pose,camera_id
+        from render_detail import WIDTH,SAMPLES
+        NAME,HEIGHT='Detail',WIDTH*9//16
+    label=NAME.lower()
     directory=Path(directory)
     cache=directory/'cache'
     results=directory/'results'
-    movie=directory/'Naiwa_Lotus_Buoyant_Detail.mp4'
-    proof=read(results/'detail_playback.json')
+    movie=directory/f'Naiwa_Lotus_Buoyant_{NAME}.mp4'
+    proof=read(results/f'{label}_playback.json')
     digest=sha(movie)
     if expected_sha and digest!=expected_sha.lower():raise ValueError('Transfer checksum differs from MP4')
     eye,focus,lens=camera_pose()
@@ -48,47 +53,60 @@ def verify(directory,expected_sha=None,render_directory=None):
     direction=proof['view_direction_world']
     if len(direction)!=3 or not all(math.isclose(a,b,abs_tol=1.e-7) for a,b in zip(direction,unit)):
         raise ValueError('Encoded view direction disagrees with physical camera')
-    ref=dict(file=movie.name,sha256=digest,frames=468,entry_frames=144,rabbit_frames=324,width=1920,height=1080,
-             samples=64,physical_fps=PHYSICAL_FPS,display_fps=str(DISPLAY_FPS),playback_speed=str(PLAYBACK_SPEED),
+    ref=dict(file=movie.name,sha256=digest,frames=468,entry_frames=144,rabbit_frames=324,width=WIDTH,height=HEIGHT,
+             samples=SAMPLES,physical_fps=PHYSICAL_FPS,display_fps=str(DISPLAY_FPS),playback_speed=str(PLAYBACK_SPEED),
              physical_seconds=468/PHYSICAL_FPS,display_seconds=float(468/DISPLAY_FPS),camera=pose,decoded_frames=468,
-             mp4_clock=check_stream(movie))
+             mp4_clock=check_stream(movie,(WIDTH,HEIGHT)))
     for key,value in ref.items():
         if proof.get(key)!=value:raise ValueError(f'Encoded data mismatch: {key}')
     scores=proof['psnr_db_by_frame']
     if len(scores)!=468 or any(not math.isfinite(v) or v<26 for v in scores) or proof['minimum_psnr_db']!=min(scores):
         raise ValueError('The 468 decoded-picture comparisons did not pass')
     shot=camera_id()
-    framing=read(results/'detail_framing.json')
-    if (framing['raster']!=[1920,1080] or not any(view['pose']==pose and view['events'] for view in framing['cameras'].values())):
-        raise ValueError('The selected oblique camera is absent from the projected geometry audit')
-    for name in ('cache/contact.npz','cache/lotus.npz','cache/scan_closed.npz','../../assets/naiwa/Naiwa.obj'):
-        if sha(directory/name)!=framing['sources'][name]:raise ValueError(f'Framing audit source mismatch for {name}')
+    framing=read(results/f'{label}_framing.json')
+    if showcase:
+        if (framing['dimensions']!=[WIDTH,HEIGHT] or framing['pose']!=pose or framing['camera_id']!=shot
+                or not framing['passed'] or framing['film_frames']!=468
+                or framing['recorded_states']!={'entry':145,'rabbit':325}
+                or min(framing['smallest_border_margins_px'])<.02*min(WIDTH,HEIGHT)):
+            raise ValueError('Incomplete, cropped or incorrect master camera')
+    else:
+        selected=framing['cameras'][framing['production_pose']]
+        if (framing['raster']!=[WIDTH,HEIGHT] or selected['pose']!=pose or not selected['events']):
+            raise ValueError('The selected oblique camera is absent from the projected geometry audit')
+        for name in ('cache/contact.npz','cache/lotus.npz','cache/scan_closed.npz','cache/entry_water/body_coupled.npz','../../assets/naiwa/Naiwa.obj'):
+            if sha(directory/name)!=framing['sources'][name]:raise ValueError(f'Framing audit source mismatch for {name}')
     hashes={}
     for section,count in [('entry',144),('rabbit',324)]:
         water=cache/('entry_water' if section=='entry' else 'water')
         track=water/'body_coupled.npz' if section=='entry' else cache/'contact.npz'
         leaf=water/'lotus.npz' if section=='entry' else cache/'lotus.npz'
-        scene=common_digest(section,shot,1920,64,water,track,leaf)
+        if showcase and framing['source_sha256'][section]!=dict(track=sha(track),leaf=sha(leaf),optical_manifest=sha(water/'manifest.json')):
+            raise ValueError(f'Camera bounds belong to another {section} simulation')
+        scenes={post:common_digest(section,shot,WIDTH,SAMPLES,water,track,leaf,post)
+                for post in ('OPENIMAGEDENOISE_GPU','OPENIMAGEDENOISE_CPU')}
         source=(Path(render_directory)/section/'lotus-render.json' if render_directory else
-                results/'detail_inputs'/(section+'.json'))
+                results/f'{label}_inputs'/(section+'.json'))
         rows=read(source)
         if set(rows)!={f'frame_{i:04d}.png' for i in range(count)}:raise ValueError(f'Incomplete {section} image sequence')
         optical=read(water/'manifest.json')['frames']
         if len(optical)!=count+1:raise ValueError(f'Wrong number of {section} optical states')
         for i in range(count):
             row=rows[f'frame_{i:04d}.png']
+            if row.get('denoiser') not in scenes:raise ValueError('Unknown Cycles denoising device')
+            scene=scenes[row['denoiser']]
             state=optical[i]
             name=f'F{i:04d}.npz'
             if state['index']!=i or state['file']!=name or abs(state['time']-i/PHYSICAL_FPS)>2e-5:
                 raise ValueError(f'Unexpected optical state in {section} frame {i}')
             water_hash=sha(water/name)
             expected=dict(frame=i,digest=frame_digest(scene,water_hash,i),water=name,water_sha256=water_hash,
-                          camera=pose[0],focus=pose[1],lens=pose[2],samples=64,cast_shadow=True,
-                          denoiser='OPENIMAGEDENOISE_GPU',renderer='Cycles')
+                          camera=pose[0],focus=pose[1],lens=pose[2],samples=SAMPLES,cast_shadow=True,
+                          renderer='Cycles')
             if any(row.get(key)!=value for key,value in expected.items()) or not re.fullmatch(r'[0-9a-f]{64}',row.get('png_sha256','')):
                 raise ValueError(f'Incorrect detailed Cycles input in {section} frame {i}')
         sheet=results/'detail_stills/Detail_Contact.jpg'
-        if section=='rabbit' and sheet.exists() and render_directory is None:
+        if not showcase and section=='rabbit' and render_directory is None:
             stills=read(sheet.with_suffix('.json'))
             if (stills['camera_id']!=shot or stills['sheet_jpg_sha256']!=sha(sheet) or stills['crop_scale']!=1 or
                     [r['frame'] for r in stills['frames']]!=[35,199,250]):
@@ -104,7 +122,7 @@ def verify(directory,expected_sha=None,render_directory=None):
     for key,path in [('contact_sha256',cache/'contact.npz'),('entry_water_manifest_sha256',cache/'entry_water/manifest.json'),
                      ('water_manifest_sha256',cache/'water/manifest.json')]:
         if proof[key]!=sha(path):raise ValueError(f'Different cached physical inputs for {key}')
-    return dict(sha256=digest,frames=468,dimensions=[1920,1080],samples=64,display_seconds=ref['display_seconds'],
+    return dict(sha256=digest,frames=468,dimensions=[WIDTH,HEIGHT],samples=SAMPLES,display_seconds=ref['display_seconds'],
                 display_fps=str(DISPLAY_FPS),camera_id=shot,minimum_decoded_psnr_db=min(scores),
                 input_manifests_sha256=hashes,mp4_clock=ref['mp4_clock'])
 

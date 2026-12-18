@@ -1,29 +1,29 @@
 {
-  "contact_sha256": "972cf01a1624fe6630956ba8224ea624733497dd20ab46d1ee116caaa453e3e3",
+  "contact_sha256": "7c001278e764c81f25cd5a75d2f9335ebe4f2140d0ba9e1e1bfeab37ee0d4b1c",
   "poses": 30,
   "triangles": 4512,
   "runs": [
     {
       "algorithm": "exhaustive",
       "seconds": [
-        37.252880699932575,
-        41.262150399852544,
-        40.60872570006177
+        24.997962600085884,
+        25.234551699832082,
+        24.811611599754542
       ],
-      "median_seconds": 40.60872570006177,
-      "exact_point_triangle_tests": 215723232,
-      "queried_points": 47811
+      "median_seconds": 24.997962600085884,
+      "exact_point_triangle_tests": 223497408,
+      "queried_points": 49534
     },
     {
       "algorithm": "grid",
       "seconds": [
-        0.13266149978153408,
-        0.11118760006502271,
-        0.11339369998313487
+        0.0953403003513813,
+        0.09112009964883327,
+        0.09739360027015209
       ],
-      "median_seconds": 0.11339369998313487,
-      "exact_point_triangle_tests": 533829,
-      "queried_points": 47811
+      "median_seconds": 0.0953403003513813,
+      "exact_point_triangle_tests": 532733,
+      "queried_points": 49534
     }
   ],
   "face_identity_mismatches": 0,
@@ -116,15 +116,15 @@
       3
     ],
     [
-      145,
+      144,
       3
     ],
     [
-      148,
+      147,
       3
     ],
     [
-      152,
+      151,
       3
     ],
     [
@@ -152,8 +152,8 @@
       4
     ]
   ],
-  "median_speedup": 358.1215332606797,
+  "median_speedup": 262.1972293768184,
   "same_result": true,
   "raw_samples_file": "lotus_query_samples.npz",
-  "raw_samples_sha256": "3239a0115082e23377338e977792426c4eec412bb3d05633ccb57f68190135a3"
+  "raw_samples_sha256": "372f9ebf63054beb84a748bddbaf2ddc836c2ce2064f795074cffbfbbbafbaa1"
 }

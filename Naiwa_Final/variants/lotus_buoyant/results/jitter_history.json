@@ -1,0 +1,168 @@
+{
+  "reported_jitter": {
+    "rabbit": 5,
+    "window_display_s": [
+      19.5,
+      24.375
+    ],
+    "current": {
+      "contact_sha256": "972cf01a1624fe6630956ba8224ea624733497dd20ab46d1ee116caaa453e3e3",
+      "pressure_sha256": "9386a56063b251f923bc0b78710747a7a6846ac5fdf3bb31fc7ffba9031dab51",
+      "evaluated_frame_intervals": 92,
+      "supported_intervals": 92,
+      "peak_frame_turn_deg": 3.4376431081172827,
+      "peak_interval_display_s": [
+        20.3125,
+        20.36458333333333
+      ],
+      "turn_at_20_3125_s_deg": 3.4376431081172827,
+      "peak_turn_relative_to_belly_frame_deg": 3.4546627202965268,
+      "peak_com_step_in_body_frame_mm": 11.136367974406062,
+      "peak_angular_speed_rad_s": 4.02877140045166,
+      "peak_applied_water_impulse_Ns_19_5_to_21": 9.061966855053152,
+      "peak_impulse_applied_display_s": 20.319010416666668,
+      "film_samples_244_to_252": {
+        "display_s": [
+          20.20833333333333,
+          20.260416666666668,
+          20.3125,
+          20.36458333333333,
+          20.416666666666668,
+          20.46875,
+          20.52083333333333,
+          20.572916666666668,
+          20.625
+        ],
+        "turn_to_next_deg": [
+          0.07526150516195997,
+          0.20645661527938164,
+          3.4376431081172827,
+          0.8953090410779008,
+          0.8057503426758431,
+          1.6458385024220221,
+          1.3004436052532853,
+          0.1621438063910875,
+          0.29820574078208967
+        ]
+      }
+    },
+    "criteria": {
+      "continuously_supported": true,
+      "no_large_turn": false,
+      "no_large_relative_turn": false,
+      "no_pressure_spike": false
+    },
+    "passed": false
+  },
+  "previous_pressure_fix": {
+    "rabbit": 5,
+    "window_display_s": [
+      19.5,
+      24.375
+    ],
+    "current": {
+      "contact_sha256": "cf5b40039a1d6b9e299f313b2ee29b4ce2c7e7f91bb1984a3c64f8078c702c80",
+      "pressure_sha256": "f5aff35bd1f3efe517bbedc5083d2e466fa0ce78885c78078d1bf32dc275a7ac",
+      "evaluated_frame_intervals": 92,
+      "supported_intervals": 92,
+      "peak_frame_turn_deg": 0.15213023742154866,
+      "peak_interval_display_s": [
+        20.416666666666668,
+        20.46875
+      ],
+      "turn_at_20_3125_s_deg": 0.11770450526530768,
+      "peak_turn_relative_to_belly_frame_deg": 0.09754548833276327,
+      "peak_com_step_in_body_frame_mm": 0.9967336088453408,
+      "peak_angular_speed_rad_s": 0.33038651943206787,
+      "peak_applied_water_impulse_Ns_19_5_to_21": 0.06198022122917649,
+      "peak_impulse_applied_display_s": 19.895833333333332,
+      "film_samples_244_to_252": {
+        "display_s": [
+          20.20833333333333,
+          20.260416666666668,
+          20.3125,
+          20.36458333333333,
+          20.416666666666668,
+          20.46875,
+          20.52083333333333,
+          20.572916666666668,
+          20.625
+        ],
+        "turn_to_next_deg": [
+          0.0658942609944404,
+          0.11116169795422941,
+          0.11770450526530768,
+          0.07564355361804008,
+          0.15213023742154866,
+          0.11075713355078405,
+          0.062496374526392465,
+          0.10055097982166684,
+          0.08409265807925763
+        ]
+      }
+    },
+    "criteria": {
+      "continuously_supported": true,
+      "no_large_turn": true,
+      "no_large_relative_turn": true,
+      "no_pressure_spike": true
+    },
+    "passed": true
+  },
+  "audited_release": {
+    "rabbit": 5,
+    "window_display_s": [
+      19.5,
+      24.375
+    ],
+    "current": {
+      "contact_sha256": "7c001278e764c81f25cd5a75d2f9335ebe4f2140d0ba9e1e1bfeab37ee0d4b1c",
+      "pressure_sha256": "194a660d4b763fb1ce413af62425747a026f355530f88b507e12413207b5b046",
+      "evaluated_frame_intervals": 92,
+      "supported_intervals": 92,
+      "peak_frame_turn_deg": 0.19585655384183498,
+      "peak_interval_display_s": [
+        20.0,
+        20.05208333333333
+      ],
+      "turn_at_20_3125_s_deg": 0.09939858965033938,
+      "peak_turn_relative_to_belly_frame_deg": 0.16562592863698564,
+      "peak_com_step_in_body_frame_mm": 0.5842540430324195,
+      "peak_angular_speed_rad_s": 0.309114545583725,
+      "peak_applied_water_impulse_Ns_19_5_to_21": 0.17462000252283966,
+      "peak_impulse_applied_display_s": 19.654947916666668,
+      "film_samples_244_to_252": {
+        "display_s": [
+          20.20833333333333,
+          20.260416666666668,
+          20.3125,
+          20.36458333333333,
+          20.416666666666668,
+          20.46875,
+          20.52083333333333,
+          20.572916666666668,
+          20.625
+        ],
+        "turn_to_next_deg": [
+          0.16754483857743036,
+          0.09305030472246947,
+          0.09939858965033938,
+          0.08706093913509964,
+          0.10614361207455983,
+          0.08371208651184614,
+          0.08146587565361714,
+          0.06779507428160125,
+          0.08034200316557644
+        ]
+      }
+    },
+    "criteria": {
+      "continuously_supported": true,
+      "no_large_turn": true,
+      "no_large_relative_turn": true,
+      "no_pressure_spike": true
+    },
+    "passed": true
+  },
+  "scope": "Same 19.5 s to end playback diagnostic on three separate physical solves. The pressure-only revision and this new contact and release setup have different trajectories. These comparisons are not a single-parameter ablation."
+}

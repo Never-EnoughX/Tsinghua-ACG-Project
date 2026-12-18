@@ -111,10 +111,24 @@ class Inspector:
             events=json.loads(events_file.read_text(encoding='utf8'))
             if events['track_sha256']!=str(late['contact_sha256']):
                 raise ValueError('Surfacing markers refer to a different simulation')
+            from immersion_timing import profile
             for event in events['bunnies']:
-                for field,label in [('submerged_t_s','没入水中'),('afloat_from_t_s','浮回水面')]:
-                    if field in event:
-                        self.scene.timeline_markers.new(f"{event['bunny']} 号{label}",frame=145+round(24*event[field]))
+                if not event['passed']:continue
+                water=profile(HERE/'results',event,events['track_sha256'])
+                for field,label in [('first_covered','完全没入'),('visible_return','浮回水面')]:
+                    self.scene.timeline_markers.new(f"{event['bunny']} 号{label}",frame=145+water[field])
+        timeline=HERE/'results/lotus_timeline.json'
+        if timeline.is_file():
+            track=json.loads(timeline.read_text(encoding='utf8'))
+            if track['contact_sha256']!=str(late['contact_sha256']):raise ValueError('Wrong impact markers')
+            for actor in track['bunnies']:
+                for key,label in [('touch_leaf','触叶'),('touch_belly','触腹')]:
+                    self.scene.timeline_markers.new(f"{actor['bunny']} 号{label}",
+                        frame=1+actor[key]['nearest_source_frame_zero_based'])
+            for event in track['pair_impacts']:
+                if {event['a'],event['b']}=={4,5}:
+                    self.scene.timeline_markers.new('4、5 号相撞',frame=1+event['moment']['nearest_source_frame_zero_based'])
+                    break
         for o in self.scene.objects:
             if o.type=='EMPTY':o.empty_display_size=.001
             if o.select_get():o.select_set(False)

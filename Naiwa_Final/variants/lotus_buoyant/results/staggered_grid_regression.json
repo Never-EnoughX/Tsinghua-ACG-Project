@@ -1,0 +1,18 @@
+{
+  "runtime": {
+    "version": "1.7.4",
+    "arch": "cuda",
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "grid": [
+    289,
+    289
+  ],
+  "steps": 144,
+  "max_abs_difference_from_numpy": {
+    "height": 3.122502256758253e-16,
+    "u": 6.516055056637882e-16,
+    "v": 6.38378239159465e-16
+  },
+  "relative_integral_error": 0.0
+}

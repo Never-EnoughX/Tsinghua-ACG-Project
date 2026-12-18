@@ -3,8 +3,10 @@ import numpy as np
 import taichi as ti
 
 from belly_fluid import BellyTank
+from gap_pressure import TrappedFilms
 from replay_entry_water import Tank
 from body_deep import matrix
+from stable_sums import fixed,unpack
 
 
 @ti.data_oriented
@@ -29,10 +31,20 @@ class RotatingTank(BellyTank):
         self.bound=float(np.linalg.norm(np.maximum(abs(scan['origin']),abs(high))))
         self.impulse=ti.Vector.field(3,ti.f32,shape=5)
         self.moment=ti.Vector.field(3,ti.f32,shape=5)
+        if self.stable:
+            self.summed_J=ti.Vector.field(3,ti.i64,shape=5)
+            self.summed_T=ti.Vector.field(3,ti.i64,shape=5)
         self.faces_wet=ti.field(ti.i32,shape=5)
         self.depth_residual=ti.field(ti.f32,shape=5)
         self.deep_markers=ti.field(ti.i32,shape=5)
         self.radius=radius
+        self.trapped_films=TrappedFilms(self)
+
+    def pressure_solve(self, iterations):
+        # Grid forces have already acted. Exclude whole sealed sub-grid
+        # components before both projection and solid traction integration.
+        self.trapped_films.separate()
+        return super().pressure_solve(iterations)
 
     def prepare_rabbit_poses(self,track):
         times=track['time']
@@ -112,6 +124,10 @@ class RotatingTank(BellyTank):
 
     @ti.kernel
     def sample_rabbit_pressure(self, gravity_step:ti.f32):
+        if ti.static(self.stable):
+            for k in range(5):
+                self.summed_J[k]=ti.Vector.zero(ti.i64,3)
+                self.summed_T[k]=ti.Vector.zero(ti.i64,3)
         for I in ti.grouped(self.cell):
             if self.cell[I]==2:
                 p=self.dx_origin+(I+.5)*self.dx
@@ -137,9 +153,20 @@ class RotatingTank(BellyTank):
                                         face_pressure+=.5*side*gravity_step
                                     impulse=-side*e*face_pressure*(1000.*self.dx**3)
                                     face=p+.5*self.dx*side*e
-                                    ti.atomic_add(self.impulse[j],impulse)
-                                    ti.atomic_add(self.moment[j],(face-self.rcenter[j]).cross(impulse))
+                                    angular=(face-self.rcenter[j]).cross(impulse)
+                                    if ti.static(self.stable):
+                                        if ti.abs(impulse).max()<=64. and ti.abs(angular).max()<=64.:
+                                            ti.atomic_add(self.summed_J[j],fixed(impulse))
+                                            ti.atomic_add(self.summed_T[j],fixed(angular))
+                                        else:self.reductions.error[None]=1
+                                    else:
+                                        ti.atomic_add(self.impulse[j],impulse)
+                                        ti.atomic_add(self.moment[j],angular)
                                     ti.atomic_add(self.faces_wet[j],1)
+        if ti.static(self.stable):
+            for k in range(5):
+                self.impulse[k]=unpack(self.summed_J[k])
+                self.moment[k]=unpack(self.summed_T[k])
 
     @ti.kernel
     def sample_marker_clearance(self):

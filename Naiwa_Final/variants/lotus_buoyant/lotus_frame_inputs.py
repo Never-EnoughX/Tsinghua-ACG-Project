@@ -11,7 +11,7 @@ from entry_inputs import entry_files
 HERE=Path(__file__).resolve().parent
 RASTER=['cache/plant_material/blade_pigment.png','cache/plant_material/blade_relief.png']
 SCENE=['render_lotus.py','plant_mesh.py','plant_look.py','leaf_atlas.py','lotus_geometry.py','lotus_binding.py','lotus_side_camera.py',
-       'tank_stage.py','wall_optics.py','render_bunnies.py','lotus_frame_inputs.py',
+       'tank_stage.py','wall_optics.py','render_bunnies.py','lotus_frame_inputs.py','showcase_stage.py',
        '../tank_entry_v3/render_entry.py','../tank_entry_v2/render_entry.py','../tank_entry/render_entry.py',
        '../tank_entry_v3/tank_bounds.py','../../build_film.py','../../assets/naiwa/Naiwa.obj',
        '../../assets/naiwa/Naiwa.mtl','../../assets/naiwa/Naiwa_Albedo.png','cache/scan_closed.npz',
@@ -25,6 +25,11 @@ def sha(path):
 def common_digest(section,shot,width,samples,water,track,leaf,post='OPENIMAGEDENOISE_GPU'):
     digest=hashlib.sha256()
     camera=['lotus_rabbit_camera.py'] if (section,shot)==('rabbit','film') else []
+    for name in ('showcase','fixed_side','detail','overhead'):
+        if shot.startswith(name+'_'):
+            camera.extend([name+'_camera.py','render_'+name+'.py'])
+            if name!='fixed_side':camera.append('render_fixed_side.py')
+            break
     for p in [*(HERE/name for name in (*SCENE,*camera)),water/'water_gauges.npz',track,leaf]:
         if p is not None:digest.update(bytes.fromhex(sha(p)))
     digest.update(json.dumps([section,shot,width,samples,post],separators=(',',':')).encode())
