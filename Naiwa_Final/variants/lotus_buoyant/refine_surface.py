@@ -3,19 +3,9 @@
 Consumes the archived 3-D FLIP result; this is a rendering reconstruction, and
 does not change either body pose or simulated particle motion. Only NumPy is needed.
 """
-import argparse
-import hashlib
-import json
-import shutil
 from pathlib import Path
 
 import numpy as np
-
-
-HERE = Path(__file__).resolve().parent
-ORIGINAL = HERE.parent / 'tank_entry/cache/water'
-OUT = HERE / 'cache/water'
-
 
 def blur(field, sigma):
     radius = int(np.ceil(2.7 * sigma))
@@ -104,56 +94,6 @@ def measure_shape(density, origin, step, p, radius, marker_volume):
     ratio = np.sqrt(val[-1] / max(1.e-10,.5*(val[0]+val[1])))
     return vec[:,-1],1. + reliable*min(max(ratio-1.,0.),1.2)
 
-
-def detect(source, manifest, levels, measurement_path):
-    half = np.asarray(manifest['tank_half_extents']); step=manifest['mesh_spacing']
-    origin = np.asarray(manifest['mesh_origin']); gauge_origin=np.array([levels['x'][0],levels['y'][0]])
-    gauge_cell = levels['x'][1]-levels['x'][0]
-    signature = hashlib.sha256((source/'manifest.json').read_bytes()).hexdigest()
-    moments = None
-    if measurement_path.is_file():
-        with np.load(measurement_path, allow_pickle=False) as data:
-            if str(data['source_sha256']) == signature:
-                moments = (data['offsets'], data['axis'], data['aspect'])
-    offsets = [0]
-    all_frames=[]; totals=dict(raw=0, wall_contact=0, surface_contact=0, raw_nearwall=0)
-    memo = {}
-    for f,row in enumerate(manifest['frames']):
-        name=row['file']
-        if name not in memo:
-            with np.load(source/name) as mesh:
-                memo[name]=(mesh['drops'].copy(),mesh['radii'].copy())
-        pos, radii=memo[name]
-        wall=np.min(half-np.abs(pos[:,:2]),axis=1)
-        level=sample(levels['height'][f],pos[:,:2],gauge_origin,gauge_cell)
-        wet_wall = wall < (radii + .5*step)
-        wet_surface = pos[:,2]-radii < level + .20*step
-        totals['raw']+=len(pos);totals['wall_contact']+=int(wet_wall.sum())
-        totals['surface_contact']+=int((wet_surface & ~wet_wall).sum())
-        totals['raw_nearwall']+=int((wall<.08).sum())
-        keep = ~(wet_wall|wet_surface)
-        p,r = pos[keep],radii[keep]
-        axes=[];aspect=[]
-        if moments is not None:
-            lo, hi = moments[0][f:f+2]
-            if hi-lo != len(r):
-                raise ValueError(f'Archived density measurements disagree at frame {f}.')
-            axes, aspect = moments[1][lo:hi], moments[2][lo:hi]
-        elif len(r):
-            with np.load(source/'.density'/('D'+name[1:])) as data:
-                density=data['density']
-                for point,radius in zip(p,r):
-                    a,s=measure_shape(density,origin,step,point,radius,manifest['marker_volume'])
-                    axes.append(a);aspect.append(s)
-        all_frames.append(dict(p=p,r=r,axis=np.array(axes).reshape(-1,3),aspect=np.array(aspect)))
-        offsets.append(offsets[-1]+len(r))
-    if moments is None:
-        np.savez_compressed(measurement_path, source_sha256=signature, offsets=np.array(offsets),
-                            axis=np.concatenate([o['axis'] for o in all_frames]),
-                            aspect=np.concatenate([o['aspect'] for o in all_frames]))
-    return all_frames,totals
-
-
 def track(frames, fps):
     # One-to-one nearest prediction. Use a ballistic next observation to seed a
     # new track; once linked, the preceding measured velocity disambiguates it.
@@ -236,55 +176,3 @@ def arrays(row):
                 drop_axis=np.asarray([o[2] for o in row],np.float32).reshape(-1,3),
                 drop_aspect=np.asarray([o[3] for o in row],np.float32),
                 drop_id=np.asarray([o[4] for o in row],np.int32))
-
-
-def run(source, dest, measurement_path):
-    dest.mkdir(parents=True,exist_ok=True)
-    m=json.loads((source/'manifest.json').read_text(encoding='utf8')); rows=m['frames'];half=np.asarray(m['tank_half_extents']);cell=.045
-    with np.load(source/'water_gauges.npz') as gauges: frames,totals=detect(source,m,gauges,measurement_path)
-    tracks=track(frames,m['fps']); out,spray=outputs(frames,tracks,half,m['fps'])
-    print('tracks',len(tracks),spray, flush=True)
-    names=list(dict.fromkeys(r['file'] for r in rows)); infos={}
-    for n in names:
-        with np.load(source/n) as data: infos[n]=graph(data['vertices'],half,cell)
-    stats=[];memo={}
-    for f,row in enumerate(rows):
-        name=row['file']
-        if name in memo:
-            stats.append({**memo[name],'index':f,'time':row['time']});continue
-        with np.load(source/name) as data:
-            v=data['vertices'];faces=data['faces']
-        now=infos[name];before=infos[rows[max(0,f-1)]['file']];after=infos[rows[min(len(rows)-1,f+1)]['file']]
-        v2=condition_surface(v,now,before,after,half,cell)
-        drop=arrays(out[f]); np.savez_compressed(dest/name,vertices=v2,faces=faces,**drop)
-        nextinfo=graph(v2,half,cell)
-        valid=now[1]>.95
-        old_hi=now[2]-blur(now[2],1.05);new_hi=nextinfo[2]-blur(nextinfo[2],1.05)
-        local_wall=np.abs(v[:,0]-half[0])<.003
-        rr={**row,'droplets':len(drop['radii']), 'max_z':float(v2[:,2].max()),
-            'all_water_max_z':max(float(v2[:,2].max()),float(np.max(drop['drops'][:,2]+drop['radii'])) if len(drop['radii']) else -np.inf),
-            'right_wall_q95_z':float(np.quantile(v2[local_wall,2],.95)),
-            'wall_q95_delta':float(np.quantile(v2[local_wall,2],.95)-np.quantile(v[local_wall,2],.95)),
-            'single_surface_highpass_rms_before':float(np.sqrt(np.mean(old_hi[valid]**2))),
-            'single_surface_highpass_rms_after':float(np.sqrt(np.mean(new_hi[valid]**2))),
-            'max_vertical_mesh_correction':float(np.abs(v2[:,2]-v[:,2]).max())}
-        stats.append(rr);memo[name]=rr
-    for n in ('body_coupled.npz','water_gauges.npz'):
-        shutil.copyfile(source/n,dest/n)
-    spray.update({k:int(v) for k,v in totals.items()});spray['visible_nearwall']=int(spray['visible_nearwall'])
-    spray['rendered_drop_frame_observations']=sum(r['droplets'] for r in stats)
-    spray['source_method']='Centroids from archived FLIP density components; subgrid resolved covariance, trajectory matching with gravity and volume continuity. No re-seeding. Wall/surface-touching, short-lived and inconsistent tracks excluded from independent free-spray instances.'
-    spray['surface_method']='Binned height reconstruction on graph-like portions. Preserve overhangs and sharp slopes, bound geometric correction to 0.040 and apply temporal subcell correction only to quiescent fixed-world patches.'
-    spray['rms_wall_q95_change']=float(np.sqrt(np.mean([r['wall_q95_delta']**2 for r in stats])))
-    spray['mean_highpass_before']=float(np.mean([r['single_surface_highpass_rms_before'] for r in stats[16:]]))
-    spray['mean_highpass_after']=float(np.mean([r['single_surface_highpass_rms_after'] for r in stats[16:]]))
-    m['frames']=stats;m['peak_detached_small_drops']=max(r['droplets'] for r in stats);m['surface_and_spray_revision']=spray
-    (dest/'manifest.json').write_text(json.dumps(m,indent=2),encoding='utf8')
-    print(json.dumps(spray),flush=True)
-
-
-if __name__=='__main__':
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--source',type=Path,default=ORIGINAL);p.add_argument('--output',type=Path,default=OUT)
-    p.add_argument('--measured-shapes', type=Path, default=HERE/'drop_observation_shapes.npz',
-                   help='Archived covariance measurements from the original FLIP densities. Regenerated if missing.')
-    args=p.parse_args();run(args.source,args.output,args.measured_shapes)

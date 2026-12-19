@@ -69,10 +69,10 @@ def verify(directory,expected_sha=None,render_directory=None):
         leaf=water/'lotus.npz' if section=='entry' else cache/'lotus.npz'
         if framing['source_sha256'][section]!={'track':sha(track),'leaf':sha(leaf),'optical_manifest':sha(water/'manifest.json')}:
             raise ValueError(f'Different {section} geometric inputs in the framing audit')
-        scenes={post:common_digest(section,shot,1280,40,water,track,leaf,post)
-                for post in ('OPENIMAGEDENOISE_GPU','OPENIMAGEDENOISE_CPU')}
         local_manifest=(Path(render_directory)/section/'lotus-render.json' if render_directory else
                         results/'overhead_inputs'/(section+'.json'))
+        scenes={post:common_digest(section,shot,1280,40,water,track,leaf,post,source_manifest=None if render_directory else local_manifest)
+                for post in ('OPENIMAGEDENOISE_GPU','OPENIMAGEDENOISE_CPU')}
         rows=read(local_manifest)
         if set(rows)!={f'frame_{i:04d}.png' for i in range(n)}:
             raise ValueError(f'The {section} source sequence is incomplete')

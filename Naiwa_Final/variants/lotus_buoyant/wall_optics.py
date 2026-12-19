@@ -10,7 +10,7 @@ from mathutils import Vector
 from mathutils.geometry import delaunay_2d_cdt
 
 HERE=Path(__file__).resolve().parent
-sys.path.insert(0,str(HERE.parent/'tank_entry_v3'))
+sys.path.insert(0,str(HERE))
 from tank_bounds import HALF_X,HALF_Y,RIM_HEIGHT,BOTTOM
 
 
@@ -110,8 +110,6 @@ def make_water(data,axes,gauges,materials,floor,flat=False):
 
 
 def measured_spray(data,density_path,raw_path,meta):
-    from pathlib import Path
-    sys.path.insert(0,str(HERE.parent/'tank_entry_v2'))
     from refine_surface import measure_shape
     d=data['drops'];external=data.get('drop_external',np.zeros(len(d),bool))
     with np.load(raw_path) as raw:centers=raw['drops'];radii=raw['radii']

@@ -83,10 +83,10 @@ def verify(directory,expected_sha=None,render_directory=None,*,showcase=False):
         leaf=water/'lotus.npz' if section=='entry' else cache/'lotus.npz'
         if showcase and framing['source_sha256'][section]!=dict(track=sha(track),leaf=sha(leaf),optical_manifest=sha(water/'manifest.json')):
             raise ValueError(f'Camera bounds belong to another {section} simulation')
-        scenes={post:common_digest(section,shot,WIDTH,SAMPLES,water,track,leaf,post)
-                for post in ('OPENIMAGEDENOISE_GPU','OPENIMAGEDENOISE_CPU')}
         source=(Path(render_directory)/section/'lotus-render.json' if render_directory else
                 results/f'{label}_inputs'/(section+'.json'))
+        scenes={post:common_digest(section,shot,WIDTH,SAMPLES,water,track,leaf,post,source_manifest=None if render_directory else source)
+                for post in ('OPENIMAGEDENOISE_GPU','OPENIMAGEDENOISE_CPU')}
         rows=read(source)
         if set(rows)!={f'frame_{i:04d}.png' for i in range(count)}:raise ValueError(f'Incomplete {section} image sequence')
         optical=read(water/'manifest.json')['frames']

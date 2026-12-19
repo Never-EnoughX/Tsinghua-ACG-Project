@@ -10,7 +10,7 @@ import time
 
 import numpy as np
 
-from replay_entry_water import HERE, ENTRY, atomic_npz
+from replay_entry_water import HERE, atomic_npz
 from belly_fluid import BellyMap
 from wall_surface import reconstruct
 from wet_skin import Skin
@@ -22,7 +22,7 @@ from check_overflow import validate
 
 def initialize(contact):
     global deformation,bunnies,scan_archive
-    with np.load(ENTRY/"cache/geometry/skin_sdf.npz") as field:
+    with np.load(HERE/"cache/geometry/skin_sdf.npz") as field:
         deformation=BellyMap(contact,dict(field))
     with np.load(contact) as state:
         bunnies={k:state[k] for k in ("bunny_radius","bunny_pos","bunny_quat","bunny_visible")} if "bunny_com" in state else None
@@ -161,7 +161,7 @@ def mesh(raw,dest,contact,workers,only_extract=False,checkpoint_frame=None,froze
         checkpoint=wait_json(raw/f'.restart_F{checkpoint_frame:04d}'/'ready.json')
         if checkpoint['steps']!=checkpoint_frame*8 or Path(checkpoint['raw']).resolve()!=raw.resolve():
             raise ValueError('Wrong online geometry checkpoint')
-        meta=json.loads((ENTRY/'cache/water_low/manifest.json').read_text(encoding='utf8'))
+        meta=json.loads((HERE/'cache/geometry/tank.json').read_text(encoding='utf8'))
         meta.update(frames=checkpoint_frame+1,contact_sha256=digest)
     if meta.get("contact_sha256")!=digest:
         raise RuntimeError("The FLIP run and optical surface reconstruction use different contact archives")

@@ -8,8 +8,7 @@ import sys
 import numpy as np
 
 HERE=Path(__file__).resolve().parent
-ENTRY=HERE.parent/"tank_entry_v3"
-sys.path.insert(0,str(ENTRY))
+sys.path.insert(0,str(HERE))
 from wet_skin import interp
 from body_deep import matrix
 from tank_bounds import HALF_X,HALF_Y,BOTTOM,RIM_HEIGHT

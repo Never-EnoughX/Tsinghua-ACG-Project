@@ -9,7 +9,7 @@ import shutil
 import subprocess
 
 import numpy as np
-from replay_entry_water import HERE,ENTRY
+from replay_entry_water import HERE
 import water_surface as base
 from wall_surface import reconstruct
 from finite_spray import condition

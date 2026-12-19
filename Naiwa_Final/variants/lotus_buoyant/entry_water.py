@@ -4,13 +4,9 @@ The MAC pressure and particle-grid transfers are shared with the project solver.
 This version uses moving six-DOF solid boundaries, reflects at every tank wall,
 and exports the entire unsliced three-dimensional water-air interface.
 """
-import argparse
-import importlib
-import json
 import math
 from pathlib import Path
 import sys
-import time
 
 import numpy as np
 import taichi as ti
@@ -19,7 +15,6 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT))
 from impact_water import LocalWater
-from impact_mesh import _march, _taubin
 
 
 @ti.data_oriented
@@ -231,88 +226,3 @@ class ReconstructionGrid:
         if not len(valid) or valid[-1]+2>=g.shape[2]:
             raise RuntimeError('Droplets left the allocated air grid, extend the vertical domain.')
         return g[:,:,:valid[-1]+3]
-
-
-def write_npz(path,**arrays):
-    temp=path.with_suffix('.partial')
-    with temp.open('wb') as f:
-        np.savez_compressed(f,**arrays)
-    temp.replace(path)
-
-
-def solve(output,dx=.045,duration=4.,fps=24,substeps=8):
-    from body_entry import TankBody
-    started=time.monotonic()
-    ti.init(arch=ti.cuda,default_fp=ti.f32,enable_fallback=False,offline_cache=False,kernel_profiler=True)
-    body=TankBody(); geo=body.sample_geometry()
-    sim=Tank(dx,*geo); volume=ReconstructionGrid(sim)
-    dt=1/(fps*substeps)
-    z=sim.lo[2]+(np.arange(sim.shape[2])+.5)*dx
-    warm=np.maximum(-z/dx,0.)*body.gravity*dt
-    initial=np.ascontiguousarray(np.broadcast_to(warm,sim.shape),dtype=np.float32)
-    sim.pressure.from_numpy(initial);sim.scratch.from_numpy(initial)
-    output.mkdir(parents=True,exist_ok=True)
-    densities=output/'.density';densities.mkdir(exist_ok=True)
-    zero=lambda xy: np.zeros(len(xy))
-    surface=zero
-    frames=round(duration*fps)+1
-    pose_data={k:[] for k in ('time','position','quaternion','velocity','angular_velocity','roll_deg',
-               'pitch_deg','immersed_volume','hull_bottom','measured_level_at_body','water_force','water_torque')}
-    entries=[]; wave_data=[]; active=False; initial_calm=None
-    meta=dict(dx=dx,mesh_spacing=volume.step,mesh_origin=volume.origin.tolist(),tank_half_extents=(sim.extent/2).tolist(),
-        bottom=sim.bottom,marker_volume=sim.particle_volume,particles=sim.n,grid=list(sim.shape),
-        marker_spacing=sim.spacing,fps=fps,duration=duration,frames=frames,substeps=substeps,pressure_iterations=52,
-        gpu=ti.lang.impl.get_runtime().prog.get_kernel_profiler_device_name(),
-        coupling='Hydrostatics and drag on distributed submerged volumes sample a robust incident elevation plane fitted to the simulated nearby free surface. The rigid motion sets full linear plus angular solid face velocities in the projected 3D FLIP grid. Local pressure traction is not fed back directly. All tank walls are impermeable.')
-    (densities/'run.json').write_text(json.dumps(meta,indent=2),encoding='utf8')
-    print('3D water',sim.n,'markers',meta['gpu'],'frames',frames,flush=True)
-    for f in range(frames):
-        for s in range(substeps if f else 0):
-            body.step(dt,surface_height=surface)
-            if not active and body.hull_bottom()<.16:
-                active=True
-            if active:
-                sim.set_pose(body)
-                sim.advance(dt,body.gravity,meta['pressure_iterations'])
-        pos,q=body.pose();tilt=body.tilt(); tm=f/fps
-        if active:
-            raw=sim.surface_gauge()
-            surface=extrapolate_incident_surface(sim,raw,body)
-        else:
-            raw=np.zeros(tuple(sim.wet_xy))
-        wave_data.append(raw.astype(np.float32))
-        for k,v in zip(pose_data,(tm,pos,q,body.velocity,body.omega,*tilt,body.immersed_volume,
-                                    body.hull_bottom(),surface(pos[None,:2])[0],body.last_water_force,body.last_water_torque)):
-            pose_data[k].append(np.array(v,copy=True))
-        if not active and initial_calm is not None:
-            source=initial_calm
-        else:
-            data=volume.sample()
-            # PNG-like quantization of *density* for compact handoff. Values
-            # around the chosen 0.45 isovalue have resolution 1/255.
-            values=np.clip(np.rint(data*255),0,255).astype(np.uint8)
-            source=f'D{f:04d}.npz'
-            write_npz(densities/source,density=values)
-            if not active:
-                initial_calm=source
-        entries.append({'index':f,'time':tm,'density':source})
-        (densities/'frames.json').write_text(json.dumps(entries),encoding='utf8')
-        if f%8==0:
-            print(f'water frame {f+1}/{frames} at {tm:.3f}s elapsed {time.monotonic()-started:.1f}s',flush=True)
-    pose_data={k:np.stack(v) for k,v in pose_data.items()}
-    pose_data.update(ellipsoid_centers=geo[0],ellipsoid_radii=geo[1])
-    write_npz(output/'body_coupled.npz',**pose_data)
-    write_npz(output/'water_gauges.npz',x=sim.x,y=sim.y,time=pose_data['time'],height=np.stack(wave_data))
-    meta['solve_seconds']=time.monotonic()-started
-    (densities/'run.json').write_text(json.dumps(meta,indent=2),encoding='utf8')
-    print('finished coupled solve',meta['solve_seconds'],flush=True)
-
-
-if __name__=='__main__':
-    cli=argparse.ArgumentParser(description=__doc__)
-    cli.add_argument('--output',type=Path,default=HERE/'cache/water')
-    cli.add_argument('--dx',type=float,default=.045)
-    cli.add_argument('--seconds',type=float,default=4.)
-    cli.add_argument('--substeps',type=int,default=8)
-    args=cli.parse_args()
-    solve(args.output,args.dx,args.seconds,substeps=args.substeps)

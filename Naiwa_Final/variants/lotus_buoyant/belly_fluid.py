@@ -4,7 +4,7 @@ from pathlib import Path
 import numpy as np
 import taichi as ti
 
-from replay_entry_water import ENTRY, Tank
+from replay_entry_water import Tank
 
 
 class BellyMap:

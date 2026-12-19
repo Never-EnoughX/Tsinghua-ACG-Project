@@ -7,7 +7,7 @@ import sys
 import numpy as np
 
 HERE=Path(__file__).resolve().parent
-sys.path.insert(0,str(HERE.parent/'tank_entry_v3'))
+sys.path.insert(0,str(HERE))
 from entry_camera import rotate
 from tank_bounds import BOTTOM_GLASS_THICKNESS,BOTTOM,GALLERY_FLOOR,GLASS_THICKNESS,HALF_X,HALF_Y,RIM_HEIGHT
 from lotus_frame_inputs import sha

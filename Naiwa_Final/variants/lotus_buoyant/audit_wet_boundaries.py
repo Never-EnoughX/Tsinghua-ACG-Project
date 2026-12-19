@@ -8,7 +8,7 @@ import numpy as np
 from mathutils.bvhtree import BVHTree
 
 HERE=Path(__file__).resolve().parent
-sys.path[:0]=[str(HERE),str(HERE.parent/'tank_entry_v3')]
+sys.path.insert(0, str(HERE))
 from audit_render_boundaries import check_near_skin,droplet_probes,REGIONS,rotation
 from lotus_frame_inputs import sha
 from refine_water_contact import load_topology
@@ -131,4 +131,3 @@ if __name__=='__main__':
     ap.add_argument('--samples',type=int,default=1000)
     args=ap.parse_args(sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else [])
     audit(args.out,args.samples)
-

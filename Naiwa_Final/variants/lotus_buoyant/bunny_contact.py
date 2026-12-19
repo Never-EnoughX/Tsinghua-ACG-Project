@@ -9,8 +9,6 @@ import sys
 import numpy as np
 
 HERE=Path(__file__).resolve().parent
-ENTRY=HERE.parent/'tank_entry_v3'
-sys.path.insert(0,str(ENTRY))
 from body_deep import TankBody, matrix, quat_product, spin
 
 FPS=24
@@ -190,8 +188,7 @@ class Toy:
 
 
 def entry_body_file():
-    rebuilt=HERE/'cache/entry_water/body_coupled.npz'
-    return rebuilt if rebuilt.is_file() else ENTRY/'cache/water_low/body_coupled.npz'
+    return HERE/'cache/entry_water/body_coupled.npz'
 
 
 def load_float():

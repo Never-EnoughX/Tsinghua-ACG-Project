@@ -9,7 +9,7 @@ import time
 import numpy as np
 import taichi as ti
 
-from replay_entry_water import HERE, ENTRY, Tank, TankBody, atomic_npz, cuda, finish_cuda
+from replay_entry_water import HERE, Tank, TankBody, atomic_npz, cuda, finish_cuda
 from water_deep import ReconstructionGrid, extrapolate_incident_surface
 from tank_bounds import SIDE_NAMES, RIM_HEIGHT, GLASS_THICKNESS, GALLERY_FLOOR
 from body_deep import matrix
@@ -128,7 +128,7 @@ def solve(args):
             raise ValueError("Expected trajectory starting at zero with 24 frames/s")
     else:
         times=np.arange(round(args.seconds*24)+1)/24.
-    with np.load(ENTRY/"cache/geometry/skin_sdf.npz") as field:
+    with np.load(HERE/"cache/geometry/skin_sdf.npz") as field:
         geometry=dict(field)
     belly=None
     if track is None:
@@ -156,7 +156,7 @@ def solve(args):
     volume=ReconstructionGrid(sim) if args.surface else None
     output=args.output
     output.mkdir(parents=True,exist_ok=True)
-    archive=json.loads((ENTRY/"cache/water_low/manifest.json").read_text(encoding="utf8"))
+    archive=json.loads((HERE/"cache/geometry/tank.json").read_text(encoding="utf8"))
     retained=("dx","mesh_spacing","mesh_origin","tank_half_extents","bottom","marker_volume","marker_spacing",
               "fps","substeps","pressure_iterations","density_ratio","exterior_motion")
     info={key:archive[key] for key in retained}
@@ -233,9 +233,9 @@ def solve(args):
             name=f"D{f:04d}.npz"
             # Preserve the exact released seam snapshot. Future samples come
             # directly from the replayed liquid, including all residual waves.
-            if f==0 and (ENTRY/"cache/raw_low/.density/D0144.npz").exists():
+            if f==0 and (HERE/".work/entry_raw/.density/D0144.npz").exists():
                 import shutil
-                shutil.copyfile(ENTRY/"cache/raw_low/.density/D0144.npz",density/name)
+                shutil.copyfile(HERE/".work/entry_raw/.density/D0144.npz",density/name)
             else:
                 values=np.uint8(np.clip(np.rint(volume.sample()*255),0,255))
                 atomic_npz(density/name,True,density=values)

@@ -20,7 +20,7 @@
 
 ## 运行和查看
 
-项目保留了早期试验。当前版本的入口是本目录的 [produce.py](produce.py)，所有命令均在本目录执行。保留两级上方的 `Naiwa_Final/assets` 和相邻的 `tank_entry*` 目录。推荐 Python 3.11、Taichi 1.7.4 和 Blender 5.2.2。Windows 上可以使用下列 PowerShell 设置。
+本目录是唯一场景，统一入口为 [produce.py](produce.py)。以下命令均在本目录执行。流体、奶蛙和玻璃水槽模块已合并到这里，公共代码、模型与环境光仍在上两级的 [Naiwa_Final](../../)。推荐 Python 3.11、Taichi 1.7.4 和 Blender 5.2.2。Windows 上可以使用下列 PowerShell 设置。
 
 ```powershell
 $py = "$env:LOCALAPPDATA\NaiwaACG\runtime\Scripts\python.exe"
@@ -33,6 +33,13 @@ $blender = "$env:ProgramFiles\Blender Foundation\Blender 5.2\blender.exe"
 - **核对文件**　完整本地版本运行 `release_manifest.py`。纯 Git 副本省略 `cache/{entry_water,water}/F####.npz` 和 `cache/entry_restart.npz`，使用 `release_manifest.py --allow-sparse`。此时仍检查成片和归档记录，不能重验缺失的 470 个水面文件。部分拷贝的水面会被拒绝。
 - **复核数值**　`produce.py --check-only` 在独立的临时目录运行，保留发布时的结果。加 `--refresh-evidence` 才会就地更新检查记录。仿真模式会写入新结果，使用独立副本。
 - **回读影片**　`check_workstation_playback.py` 用 Blender 解码，完整检查会写入一份新的机器回读记录。分发版已有本机回读结果。
+
+## 源码和输入
+
+- [body_deep.py](body_deep.py) 计算奶蛙运动。[entry_water.py](entry_water.py) 和 [water_deep.py](water_deep.py) 实现粒子与网格更新，[slip_tank.py](slip_tank.py) 处理固壁。
+- [cache/geometry/tank.json](cache/geometry/tank.json) 仅保存建立水槽需要的网格和物理参数。同目录的 SDF 和表面采样来自奶蛙模型。重新仿真从这些输入出发，无需加载其他场景的运动轨迹。
+- [render_entry.py](render_entry.py) 组织玻璃水槽和水体材质，调用 [render_entry_base.py](render_entry_base.py) 和 [render_entry_surface.py](render_entry_surface.py) 中的 Blender 工具函数。
+- 原片和逐帧记录保持不变。[render_provenance.json](results/render_provenance.json) 记录归档帧表及迁移前后的源码摘要。仅验证原始帧表时使用历史摘要，并检查迁移后的源码。新渲染和断点续渲始终使用当前源码摘要。
 
 ## 从物理状态到画面
 

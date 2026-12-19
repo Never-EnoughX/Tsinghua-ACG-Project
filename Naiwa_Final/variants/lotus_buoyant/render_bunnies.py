@@ -1,7 +1,6 @@
 """Render the 24 fps glass-tank continuation from the independent physics caches."""
 import argparse
 import hashlib
-import importlib.util
 import json
 import itertools
 from pathlib import Path
@@ -15,11 +14,8 @@ from mathutils.kdtree import KDTree
 
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
-ENTRY=HERE.parent/'tank_entry_v3'
-sys.path[:0]=[str(HERE),str(ENTRY),str(ROOT)]
-spec=importlib.util.spec_from_file_location('clear_vessel_scene',ENTRY/'render_entry.py')
-vessel=importlib.util.module_from_spec(spec)
-spec.loader.exec_module(vessel)
+sys.path[:0]=[str(HERE),str(ROOT)]
+import render_entry as vessel
 base=vessel.base
 import studio_prop
 from tank_bounds import BOTTOM,GALLERY_FLOOR
@@ -102,7 +98,7 @@ def run(args):
     if max(indices)>=len(art['time'])-1 or min(indices)<0:
         raise ValueError('Requested frame outside the continuation')
     meta=json.loads((cache/'manifest.json').read_text(encoding='utf8')) if not args.layout and not args.stream else None
-    source_cache=ENTRY/'cache/water_low' if args.layout else cache
+    source_cache=HERE/'cache/entry_water' if args.layout else cache
     gauge=args.stream if args.stream else source_cache/'water_gauges.npz'
     with np.load(gauge,allow_pickle=False) as z:
         wx,wy,height=z['x'],z['y'],z['height']

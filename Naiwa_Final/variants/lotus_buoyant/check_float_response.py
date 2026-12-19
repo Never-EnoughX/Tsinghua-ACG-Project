@@ -7,8 +7,7 @@ import sys
 import numpy as np
 
 HERE=Path(__file__).resolve().parent
-ENTRY=HERE.parent/'tank_entry_v3'
-sys.path.insert(0,str(ENTRY))
+sys.path.insert(0,str(HERE))
 from body_deep import matrix
 from tank_bounds import BOTTOM,HALF_X,HALF_Y
 
@@ -16,7 +15,7 @@ from tank_bounds import BOTTOM,HALF_X,HALF_Y
 def check():
     with np.load(HERE/'cache/contact.npz') as f:
         p,q,c,t,b,impulses=(f[k] for k in ('position','quaternion','local_com','time','belly_delta','contact_impulse'))
-    with np.load(ENTRY/'cache/water_low/body_coupled.npz') as f:
+    with np.load(HERE/'cache/entry_water/body_coupled.npz') as f:
         start_error=float(np.max(abs(p[0]-f['position'][-1])))
         quat_error=float(np.max(abs(q[0]-f['quaternion'][-1])))
     with np.load(HERE/'cache/unloaded/body_coupled.npz') as f:

@@ -1,0 +1,23 @@
+{
+  "dx": 0.045,
+  "mesh_spacing": 0.03,
+  "mesh_origin": [
+    -2.6999999999999997,
+    -2.07,
+    -2.16
+  ],
+  "tank_half_extents": [
+    2.6999999999999997,
+    2.07
+  ],
+  "bottom": -2.16,
+  "marker_volume": 1.618718405985599e-05,
+  "particles": 2983160,
+  "marker_spacing": 0.025280898876404494,
+  "fps": 24,
+  "duration": 6.0,
+  "substeps": 8,
+  "pressure_iterations": 52,
+  "density_ratio": 0.54,
+  "exterior_motion": "A marker crossing a finite rim is removed from tank particle-grid transfers exactly once and follows gravity to the exterior gallery floor at z=-2.53."
+}

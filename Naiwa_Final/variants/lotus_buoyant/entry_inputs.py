@@ -5,7 +5,6 @@ import json
 
 HERE=Path(__file__).resolve().parent
 ASSETS=HERE.parents[1]/'assets/naiwa'
-OLDER=HERE.parent
 
 
 def entry_files(cache,full=True):
@@ -22,9 +21,9 @@ def entry_stamp(cache,width,samples,angle,legacy,physics=None):
     digest=hashlib.sha256()
     physics=physics or cache
     sources=(Path(__file__),HERE/'render_entry_film.py',HERE/'tank_stage.py',
-             OLDER/'tank_entry_v3/render_entry.py',OLDER/'tank_entry_v2/render_entry.py',
-             OLDER/'tank_entry/render_entry.py',OLDER/'tank_entry_v3/entry_camera.py',
-             OLDER/'tank_entry_v3/tank_bounds.py',HERE.parents[1]/'build_film.py',physics/'body_coupled.npz',
+             HERE/'render_entry.py',HERE/'render_entry_surface.py',
+             HERE/'render_entry_base.py',HERE/'entry_camera.py',
+             HERE/'tank_bounds.py',HERE.parents[1]/'build_film.py',physics/'body_coupled.npz',
              physics/'water_gauges.npz',ASSETS/'Naiwa.obj',ASSETS/'Naiwa.mtl',ASSETS/'Naiwa_Albedo.png')
     for path in sources:digest.update(path.read_bytes())
     manifest=cache/'manifest.json'

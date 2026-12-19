@@ -36,9 +36,6 @@ def shared_files(folder):
     """Include modules and source meshes loaded from outside this variant."""
     project=folder.parents[1]
     paths=[project/'requirements.txt',project/'scene.json',*project.glob('*.py')]
-    for name in ('tank_entry','tank_entry_v2','tank_entry_v3'):
-        paths.extend((folder.parent/name).glob('*.py'))
-    paths.extend((folder.parent/'tank_entry_v3/cache/geometry').glob('*.npz'))
     paths.extend(project/'assets'/name for name in
                  ('bunny/bunny.ply','lighting/forest.exr','naiwa/Naiwa.obj','naiwa/Naiwa.mtl','naiwa/Naiwa_Albedo.png'))
     return {file.relative_to(project).as_posix():sha(file) for file in sorted(paths)}
@@ -253,4 +250,3 @@ def main():
 
 if __name__=='__main__':
     main()
-

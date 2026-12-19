@@ -1,7 +1,7 @@
 """Resolve the liquid/air boundary at reflecting glass from volumetric marker density."""
 import numpy as np
 from impact_mesh import _march,_taubin
-from mesh_entry_water import isolate_drops
+from water_surface import isolate_drops
 
 
 def blur(a,coeff):

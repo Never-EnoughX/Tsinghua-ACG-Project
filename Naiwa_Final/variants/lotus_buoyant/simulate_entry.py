@@ -6,7 +6,7 @@ import time
 import numpy as np
 import taichi as ti
 
-from replay_entry_water import HERE,ENTRY,Tank,TankBody,cuda,atomic_npz,finish_cuda
+from replay_entry_water import HERE,Tank,TankBody,cuda,atomic_npz,finish_cuda
 from bunny_water import save_json,surface_plane
 from water_deep import extrapolate_incident_surface
 from stable_sums import reconstruction,METHOD
@@ -19,7 +19,7 @@ def solve():
     cuda();opened=time.monotonic()
     out=HERE/'.work/entry_raw';index=out/'.density';index.mkdir(parents=True,exist_ok=True)
     public=HERE/'cache/entry_water';public.mkdir(parents=True,exist_ok=True)
-    with np.load(ENTRY/'cache/geometry/skin_sdf.npz') as f:sim=Tank(.045,dict(f),2.16,9.)
+    with np.load(HERE/'cache/geometry/skin_sdf.npz') as f:sim=Tank(.045,dict(f),2.16,9.)
     volume=reconstruction(sim);body=TankBody()
     body.center_of_mass[0]+=.97
     body.velocity[0]=-.84
@@ -28,7 +28,7 @@ def solve():
     z=sim.lo[2]+(np.arange(sim.shape[2])+.5)*sim.dx
     initial=np.ascontiguousarray(np.broadcast_to(np.maximum(-z/sim.dx,0)*body.gravity/192,sim.shape),dtype=np.float32)
     sim.pressure.from_numpy(initial);sim.scratch.from_numpy(initial)
-    meta=json.loads((ENTRY/'cache/water_low/manifest.json').read_text())
+    meta=json.loads((HERE/'cache/geometry/tank.json').read_text())
     meta={k:meta[k] for k in ('dx','mesh_spacing','mesh_origin','tank_half_extents','bottom','marker_volume','particles',
           'marker_spacing','fps','duration','substeps','pressure_iterations','density_ratio','exterior_motion')}
     meta.update(frames=145,grid=list(sim.shape),recording_air_top=sim.air_top,gpu=ti.lang.impl.get_runtime().prog.get_kernel_profiler_device_name(),

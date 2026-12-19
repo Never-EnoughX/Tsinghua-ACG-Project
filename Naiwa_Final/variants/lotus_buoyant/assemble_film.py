@@ -11,7 +11,6 @@ import numpy as np
 
 
 HERE = Path(__file__).resolve().parent
-ENTRY = HERE.parent / "tank_entry_v3"
 WIDTH, HEIGHT, FPS = 1280, 720, 24
 
 

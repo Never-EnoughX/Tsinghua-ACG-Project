@@ -15,11 +15,6 @@ def prepare(target):
     paths=[*root.glob('*.py'),root/'scene.json',*HERE.glob('*.py'),*HERE.glob('*.cpp')]
     # Some scene modules locate their input files relative to the script.
     # Preserve that structure and keep every writable output in a separate tree.
-    for sibling in ('tank_entry','tank_entry_v2','tank_entry_v3'):
-        folder=HERE.parent/sibling
-        paths.extend(folder.glob('*.py'))
-        paths.extend(folder.glob('*.npz'))
-    paths.extend((HERE.parent/'tank_entry_v3/cache/geometry').glob('*'))
     paths.extend((root/'assets').rglob('*'))
     paths.extend((HERE/'results').glob('*.json'))
     paths.extend((HERE/'results').glob('*.npz'))
@@ -50,4 +45,3 @@ def check_copy(options):
         child=[sys.executable,str(run/'produce.py'),*options,'--refresh-evidence']
         subprocess.run(child,cwd=run,env=dict(os.environ,PYTHONDONTWRITEBYTECODE='1'),check=True)
     print('Completed in a private review directory. The released evidence is unchanged.',flush=True)
-

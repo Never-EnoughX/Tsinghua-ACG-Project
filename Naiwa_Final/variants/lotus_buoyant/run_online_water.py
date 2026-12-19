@@ -13,7 +13,7 @@ import taichi as ti
 
 from bunny_water import restore,save_json,body_at_end,surface_plane
 from belly_fluid import BellyMap
-from replay_entry_water import HERE,ENTRY,atomic_npz,cuda,finish_cuda
+from replay_entry_water import HERE,atomic_npz,cuda,finish_cuda
 from rotating_water_solids import RotatingTank
 from body_deep import matrix
 from water_deep import extrapolate_incident_surface
@@ -25,7 +25,7 @@ from water_plant_contact import PlantContact
 class LiveGlassWater:
     def __init__(self,pose,template,checkpoint,out,seconds,surface=True,resume=None):
         cuda()
-        with np.load(ENTRY/'cache/geometry/skin_sdf.npz') as file:geom=dict(file)
+        with np.load(HERE/'cache/geometry/skin_sdf.npz') as file:geom=dict(file)
         with np.load(HERE/'cache/bunny_fluid_skin.npz') as file:scan=dict(file)
         with np.load(template) as reference:
             for k in ('belly_grid_x','belly_grid_y','belly_grid_height'):
@@ -47,7 +47,7 @@ class LiveGlassWater:
         self.received_J=[];self.received_T=[];self.received_time=[]
         self.frameJ=np.zeros((5,3));self.frameT=np.zeros((5,3));self.frameW=np.zeros(5,dtype=int)
         self.render_J=[];self.render_T=[];self.render_faces=[]
-        opening=json.loads((ENTRY/'cache/water_low/manifest.json').read_text(encoding='utf8'))
+        opening=json.loads((HERE/'cache/geometry/tank.json').read_text(encoding='utf8'))
         keys=('dx','mesh_spacing','mesh_origin','tank_half_extents','bottom','marker_volume','marker_spacing','fps',
               'substeps','pressure_iterations','density_ratio','exterior_motion')
         self.meta={k:opening[k] for k in keys}

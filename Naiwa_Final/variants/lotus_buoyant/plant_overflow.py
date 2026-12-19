@@ -7,7 +7,7 @@ import numpy as np
 from mathutils.bvhtree import BVHTree
 
 HERE=Path(__file__).resolve().parent
-sys.path.insert(0,str(HERE));sys.path.insert(0,str(HERE.parent/'tank_entry_v3'))
+sys.path.insert(0,str(HERE))
 from check_overflow import flight_position
 
 def evaluate(cache,trim):

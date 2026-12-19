@@ -32,6 +32,14 @@ class ObservationTests(unittest.TestCase):
             prepare_trial.prepare(HERE/'.work'/'inside')
         inputs={p.relative_to(HERE).as_posix() for p in prepare_trial.files() if p.is_relative_to(HERE)}
         self.assertIn('cache/scan_closed.npz',inputs)
+        self.assertTrue({'cache/geometry/tank.json','cache/geometry/skin_sdf.npz',
+                         'cache/geometry/skin_surface.npz','water_deep.py','entry_water.py',
+                         'body_deep.py','render_entry.py','render_entry_surface.py',
+                         'render_entry_base.py'}.issubset(inputs))
+        for path in prepare_trial.files():
+            self.assertTrue(path.is_file(),path)
+            if path.is_relative_to(HERE.parent):
+                self.assertTrue(path.is_relative_to(HERE),path)
         self.assertIn('cache/lotus_elastic_basis.npz',inputs)
         self.assertTrue({'cache/contact.npz','cache/entry_restart.npz','cache/lotus.npz'}.isdisjoint(inputs))
         self.assertFalse(any(p.startswith(('results/','.work/','cache/water/','cache/entry_water/'))
@@ -39,6 +47,17 @@ class ObservationTests(unittest.TestCase):
         self.assertEqual(showcase_camera.camera_pose()[:2],trial_camera.camera_pose()[:2])
         self.assertLess(trial_camera.camera_pose()[2],showcase_camera.camera_pose()[2])
         self.assertNotEqual(trial_camera.camera_id(),showcase_camera.camera_id())
+
+    def test_only_released_input_tables_select_historical_sources(self):
+        from lotus_frame_inputs import archived_sources
+        self.assertFalse(archived_sources(None))
+        pub=HERE/'results/showcase_inputs/entry.json'
+        self.assertIn('render_entry.py',archived_sources(pub))
+        with tempfile.TemporaryDirectory() as tmp:
+            changed=Path(tmp)/pub.parent.name/pub.name
+            changed.parent.mkdir()
+            changed.write_bytes(pub.read_bytes()+b' ')
+            self.assertFalse(archived_sources(changed))
 
     def test_repeat_evidence_cannot_replace_the_movie_track(self):
         trials=report('rebuild_comparison')
@@ -148,4 +167,3 @@ class ObservationTests(unittest.TestCase):
 
 
 if __name__=='__main__':unittest.main()
-

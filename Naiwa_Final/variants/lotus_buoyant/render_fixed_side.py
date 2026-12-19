@@ -71,7 +71,7 @@ class FrameInputs(dict):
         raise ValueError(f'Unrecognized Cycles denoiser device: {denoiser}')
 
 
-def inputs(section):
+def inputs(section,*,source_manifest=None):
     entry = section == 'entry'
     water = HERE / ('cache/entry_water' if entry else 'cache/water')
     track = water/'body_coupled.npz' if entry else HERE/'cache/contact.npz'
@@ -103,8 +103,8 @@ def inputs(section):
     if (len(rows)!=len(times) or any(int(r['index'])!=i or abs(float(r['time'])-times[i])>2.e-5
                                     for i,r in enumerate(rows))):
         raise ValueError(f'{section}: the optical water frame sequence is not contiguous.')
-    common=common_digest(section,camera_id(),WIDTH,SAMPLES,water,track,leaf)
-    expected=FrameInputs(common_digest(section,camera_id(),WIDTH,SAMPLES,water,track,leaf,'OPENIMAGEDENOISE_CPU'))
+    common=common_digest(section,camera_id(),WIDTH,SAMPLES,water,track,leaf,source_manifest=source_manifest)
+    expected=FrameInputs(common_digest(section,camera_id(),WIDTH,SAMPLES,water,track,leaf,'OPENIMAGEDENOISE_CPU',source_manifest=source_manifest))
     for i,row in enumerate(rows[:-1]):
         filename=f'F{i:04d}.npz'
         if row['file']!=filename:raise ValueError(f'Unexpected water frame filename {row["file"]}')

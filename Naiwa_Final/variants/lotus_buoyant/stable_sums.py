@@ -10,8 +10,6 @@ from pathlib import Path
 import sys
 
 import taichi as ti
-ENTRY=str(Path(__file__).resolve().parent.parent/'tank_entry_v3')
-if ENTRY not in sys.path:sys.path.insert(0,ENTRY)
 from water_deep import ReconstructionGrid as BaseDensity
 
 SCALE=4294967296.0
@@ -107,4 +105,3 @@ class StableDensity(BaseDensity):
 
 def reconstruction(sim):
     return StableDensity(sim) if sim.stable else BaseDensity(sim)
-

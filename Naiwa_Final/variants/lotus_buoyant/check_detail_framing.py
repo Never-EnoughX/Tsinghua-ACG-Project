@@ -7,7 +7,7 @@ from mathutils.bvhtree import BVHTree
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-sys.path[:0] = [str(HERE), str(HERE.parent / "tank_entry_v3")]
+sys.path.insert(0, str(HERE))
 from detail_camera import POSES, PRODUCTION_POSE
 from entry_camera import rotate
 from lotus_frame_inputs import sha

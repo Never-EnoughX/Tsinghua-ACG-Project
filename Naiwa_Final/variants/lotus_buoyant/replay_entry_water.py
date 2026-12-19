@@ -15,8 +15,6 @@ import numpy as np
 import taichi as ti
 
 HERE = Path(__file__).resolve().parent
-ENTRY = HERE.parent / "tank_entry_v3"
-sys.path.insert(0, str(ENTRY))
 from body_deep import TankBody
 from slip_tank import SlipTank as Tank
 
@@ -29,7 +27,7 @@ def cuda():
 
 
 def make_tank(cls=Tank):
-    with np.load(ENTRY/"cache/geometry/skin_sdf.npz") as mesh:
+    with np.load(HERE/"cache/geometry/skin_sdf.npz") as mesh:
         return cls(.045, mesh, 2.16, 9.)
 
 
@@ -46,9 +44,9 @@ def replay(path):
     sim = make_tank()
     body = TankBody()
     dt = 1 / 192
-    with np.load(ENTRY/"cache/water_low/body_coupled.npz") as saved:
+    with np.load(HERE/"cache/entry_water/body_coupled.npz") as saved:
         poses = dict(saved)
-    with np.load(ENTRY/"cache/water_low/water_gauges.npz") as saved:
+    with np.load(HERE/"cache/entry_water/water_gauges.npz") as saved:
         original_gauge = saved["height"][-1]
     z = sim.lo[2]+(np.arange(sim.shape[2])+.5)*sim.dx
     initial = np.ascontiguousarray(np.broadcast_to(np.maximum(-z/sim.dx,0)*body.gravity*dt,sim.shape),dtype=np.float32)

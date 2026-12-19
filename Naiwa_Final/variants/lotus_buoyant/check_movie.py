@@ -9,7 +9,6 @@ import numpy as np
 
 
 HERE=Path(__file__).resolve().parent
-ENTRY=HERE.parent/"tank_entry_v3"
 sys.path.insert(0,str(HERE))
 from assemble_film import entry_frames
 

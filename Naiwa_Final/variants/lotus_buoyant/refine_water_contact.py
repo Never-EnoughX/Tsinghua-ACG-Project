@@ -12,8 +12,6 @@ from mathutils.bvhtree import BVHTree
 
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE))
-ENTRY=HERE.parent/'tank_entry_v3'
-sys.path.insert(0,str(ENTRY))
 from audit_render_boundaries import inside_actual,rotation
 from correct_face_contact import outside_nearby
 from wet_skin import Skin
@@ -160,7 +158,7 @@ def main(cache,track,ready,result,raw,resume=False):
                 row.update(vertices=len(verified['vertices']),triangles=len(verified['faces']),droplets=len(verified['drops']))
     release(completed)
     lower=vertices.min(axis=0)-.015; upper=vertices.max(axis=0)+.015
-    with np.load(ENTRY/'cache/geometry/skin_sdf.npz') as z:
+    with np.load(HERE/'cache/geometry/skin_sdf.npz') as z:
         base=Skin(dict(z),np.zeros(3),np.eye(3))
     for i,row in enumerate(meta['frames']):
         if i<=completed:continue

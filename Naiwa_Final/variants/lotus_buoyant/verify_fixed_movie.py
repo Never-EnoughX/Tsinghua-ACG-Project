@@ -22,8 +22,8 @@ def verify_inputs(folder):
     eye,focus,lens=camera_pose()
     tables={}
     for section,count in [('entry',144),('rabbit',324)]:
-        expected=inputs(section)
         manifest=folder/(section+'.json')
+        expected=inputs(section,source_manifest=manifest)
         rows=read(manifest)
         if len(expected)!=count or set(rows)!={f'frame_{i:04d}.png' for i in range(count)}:
             raise ValueError(f'{section} must have exactly {count} source frames')

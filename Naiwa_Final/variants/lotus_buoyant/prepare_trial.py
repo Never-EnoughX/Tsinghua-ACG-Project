@@ -11,6 +11,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 SCENE = HERE.relative_to(ROOT)
 INPUTS = (
+    'geometry/skin_sdf.npz', 'geometry/skin_surface.npz', 'geometry/geometry.json', 'geometry/tank.json',
     'bunny_fluid_skin.npz', 'lotus_elastic_basis.npz', 'lotus_reference.npz',
     'plant_rest_render.npz', 'pressure_predictor.npz', 'rolloff_body_sdf.npz',
     'scan_closed.json', 'scan_closed.npz', 'skin.npz',
@@ -27,14 +28,6 @@ def files():
                  'lighting/license.txt', 'naiwa/Naiwa.obj', 'naiwa/Naiwa.mtl',
                  'naiwa/Naiwa_Albedo.png'):
         yield ROOT/'assets'/name
-    for name in ('tank_entry', 'tank_entry_v2', 'tank_entry_v3'):
-        shared = HERE.parent/name
-        yield from shared.glob('*.py')
-        yield from shared.glob('*.npz')
-        for folder in ('geometry', 'water_low', 'water'):
-            for f in (shared/'cache'/folder).glob('*'):
-                if f.is_file() and f.suffix in {'.npz', '.json'} and not f.name.startswith(('F', '.')):
-                    yield f
     for f in HERE.iterdir():
         if f.is_file() and f.suffix in {'.py', '.cpp', '.cmd', '.sbatch'}:
             if f.name != 'test_delivery.py':  # Its fixtures live in the released results.

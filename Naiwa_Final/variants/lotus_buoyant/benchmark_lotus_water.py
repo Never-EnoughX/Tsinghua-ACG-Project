@@ -10,7 +10,7 @@ from pathlib import Path
 import json
 import numpy as np
 import taichi as ti
-from replay_entry_water import HERE,ENTRY,Tank,finish_cuda
+from replay_entry_water import HERE,Tank,finish_cuda
 from bunny_water import restore,body_at_end
 
 GROUPS=('particle_to_grid','grid_forces','pressure_52','projection','grid_to_particle')
@@ -20,7 +20,7 @@ def run_mode(a):
     ti.init(arch=ti.cuda if a.mode=='cuda' else ti.cpu,default_fp=ti.f32,
             cpu_max_num_threads=threads,enable_fallback=False,offline_cache=True,
             offline_cache_file_path=str(HERE/'.work/bench_taichi'),kernel_profiler=True)
-    with np.load(ENTRY/'cache/geometry/skin_sdf.npz') as geom:sim=Tank(.045,dict(geom),2.16,4.5)
+    with np.load(HERE/'cache/geometry/skin_sdf.npz') as geom:sim=Tank(.045,dict(geom),2.16,4.5)
     b,_=body_at_end();sim.set_pose(b)
     sim.sim_time[None]=1/192
     def stage(i,fn,profile):

@@ -8,7 +8,7 @@ import taichi as ti
 
 from belly_fluid import BellyMap
 from bunny_contact import RADII, figurine_masses, unit_scan_volume
-from replay_entry_water import ENTRY, HERE, TankBody, cuda, finish_cuda
+from replay_entry_water import HERE, TankBody, cuda, finish_cuda
 from rotating_water_solids import RotatingTank
 
 
@@ -36,7 +36,7 @@ def exclude_initial_solid_interior(sim: ti.template()) -> ti.i32:
 
 def run(seconds, job):
     cuda()
-    g = dict(np.load(ENTRY / 'cache/geometry/skin_sdf.npz'))
+    g = dict(np.load(HERE / 'cache/geometry/skin_sdf.npz'))
     scan = dict(np.load(HERE / 'cache/bunny_fluid_skin.npz'))
     sim = RotatingTank(.045, g, 2.16, 1.35, BellyMap(HERE/'cache/pressure_predictor.npz',g), scan, RADII)
     # Moving the other solid away keeps the diagnostic water scene isolated.
