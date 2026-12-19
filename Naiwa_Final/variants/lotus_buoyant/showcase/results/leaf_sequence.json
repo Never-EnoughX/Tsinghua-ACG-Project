@@ -1,0 +1,97 @@
+{
+  "passed": true,
+  "sections": [
+    {
+      "vertices": 2305,
+      "faces": 4512,
+      "frames": 145,
+      "face_and_uv_sha256": "ce3d322aefaad9f56b3ff360f0a51da0253629b724304b4d89352b12ba89db39",
+      "minimum_area_ratio": 0.9935483209850265,
+      "maximum_first_edge_ratio": 1.0425071435116968,
+      "samples": [
+        {
+          "frame": 0,
+          "min_area_ratio": 0.9999999999999946,
+          "max_edge_ratio": 1.0000000000000044
+        },
+        {
+          "frame": 10,
+          "min_area_ratio": 0.9999999999999946,
+          "max_edge_ratio": 1.0000000000000044
+        },
+        {
+          "frame": 20,
+          "min_area_ratio": 0.9999999999999946,
+          "max_edge_ratio": 1.0000000000000044
+        },
+        {
+          "frame": 29,
+          "min_area_ratio": 0.9999999999999946,
+          "max_edge_ratio": 1.0000000000000044
+        },
+        {
+          "frame": 144,
+          "min_area_ratio": 0.9999999947294511,
+          "max_edge_ratio": 1.0000000019024264
+        }
+      ],
+      "reversed_face_samples": 0,
+      "min_cosine_in_material_frame": 0.9961076342675279,
+      "min_edge_ratio": 0.9894225829953832,
+      "max_edge_ratio": 1.0463140196913636,
+      "file_sha256": "f234faf33715dfa6a5aed93a197cc1d942a305377ab6093e98b9d6db3cfcafd6"
+    },
+    {
+      "vertices": 2305,
+      "faces": 4512,
+      "frames": 325,
+      "face_and_uv_sha256": "ce3d322aefaad9f56b3ff360f0a51da0253629b724304b4d89352b12ba89db39",
+      "minimum_area_ratio": 0.9619584155198238,
+      "maximum_first_edge_ratio": 1.0441466806932778,
+      "samples": [
+        {
+          "frame": 0,
+          "min_area_ratio": 0.9999773275811517,
+          "max_edge_ratio": 1.000004918739574
+        },
+        {
+          "frame": 10,
+          "min_area_ratio": 0.9904738138192326,
+          "max_edge_ratio": 1.0090419525474943
+        },
+        {
+          "frame": 20,
+          "min_area_ratio": 0.9996346050408245,
+          "max_edge_ratio": 1.0026048027196797
+        },
+        {
+          "frame": 29,
+          "min_area_ratio": 0.9983328489785737,
+          "max_edge_ratio": 1.0055040840260456
+        },
+        {
+          "frame": 324,
+          "min_area_ratio": 0.9999660062792002,
+          "max_edge_ratio": 1.0000039868512083
+        }
+      ],
+      "reversed_face_samples": 0,
+      "min_cosine_in_material_frame": 0.9954655212420754,
+      "min_edge_ratio": 0.9571986253811489,
+      "max_edge_ratio": 1.0466358531747035,
+      "file_sha256": "a91572593b3c5bd954268b6d1419c548b82104e10c6b93328ce0b842b3f96da8"
+    }
+  ],
+  "join": {
+    "leaf_max_abs_m": 1.1890978957040943e-07,
+    "stem_max_abs_m": 1.1616875372766344e-07,
+    "body_max_abs_by_field": {
+      "position": 0.0,
+      "quaternion": 0.0,
+      "velocity": 0.0,
+      "angular_velocity": 0.0
+    },
+    "identical_water_mesh": true
+  },
+  "description": "All three edges of every leaf triangle and its area normal relative to the corresponding rest triangle, after removing the rigid hub rotation. Counts include the shared seam state in each section."
+}

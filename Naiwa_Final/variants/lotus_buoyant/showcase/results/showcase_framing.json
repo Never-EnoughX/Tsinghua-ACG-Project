@@ -1,0 +1,409 @@
+{
+  "camera_id": "showcase_50e450c11884d2eda472dd7acbaab6f5a6e94be9909bf160b6ba81f999cc94e2",
+  "pose": [
+    [
+      -2.90819045,
+      9.50925826,
+      17.87050808
+    ],
+    [
+      -0.25103065,
+      -0.3676198,
+      0.68368808
+    ],
+    79.0
+  ],
+  "dimensions": [
+    2880,
+    2880
+  ],
+  "pixel_coordinates": "x right, y down; extrema and margins are left, top, right, bottom",
+  "recorded_states": {
+    "entry": 145,
+    "rabbit": 325
+  },
+  "film_frames": 468,
+  "smallest_border_margins_px": [
+    265.18337732782174,
+    158.907277447242,
+    265.18354722984714,
+    174.73198650184895
+  ],
+  "per_bunny_minimum_projected_box_width_height_px": {
+    "rabbit 1": [
+      111.40501096030891,
+      107.10320513697457
+    ],
+    "rabbit 2": [
+      105.5428605476211,
+      119.0866941961167
+    ],
+    "rabbit 3": [
+      102.83598497266371,
+      100.18407408220446
+    ],
+    "rabbit 4": [
+      109.48596484320558,
+      126.71707518841527
+    ],
+    "rabbit 5": [
+      116.29243521790363,
+      103.05412259278
+    ]
+  },
+  "component_pixel_extents": {
+    "glass tank and foot envelope": {
+      "rectangle": [
+        265.18337732782174,
+        766.2141284996306,
+        2326.2432681383407,
+        2705.268013498151
+      ],
+      "at_section_and_frame": [
+        [
+          "stage",
+          0
+        ],
+        [
+          "stage",
+          0
+        ],
+        [
+          "stage",
+          0
+        ],
+        [
+          "stage",
+          0
+        ]
+      ]
+    },
+    "complete planter and small plants": {
+      "rectangle": [
+        2177.381494042542,
+        1544.2962303688719,
+        2614.816452770153,
+        2146.2576311735784
+      ],
+      "at_section_and_frame": [
+        [
+          "stage",
+          0
+        ],
+        [
+          "stage",
+          0
+        ],
+        [
+          "stage",
+          0
+        ],
+        [
+          "stage",
+          0
+        ]
+      ]
+    },
+    "Naiwa full body": {
+      "rectangle": [
+        487.08173354394546,
+        174.73151994160366,
+        1644.0783267615518,
+        2047.4445018011086
+      ],
+      "at_section_and_frame": [
+        [
+          "entry",
+          0
+        ],
+        [
+          "entry",
+          0
+        ],
+        [
+          "entry",
+          99
+        ],
+        [
+          "entry",
+          29
+        ]
+      ]
+    },
+    "giant lotus, both surfaces": {
+      "rectangle": [
+        1342.515217490552,
+        1054.8750460525575,
+        2183.235604625614,
+        1667.8166590477288
+      ],
+      "at_section_and_frame": [
+        [
+          "rabbit",
+          155
+        ],
+        [
+          "rabbit",
+          13
+        ],
+        [
+          "rabbit",
+          95
+        ],
+        [
+          "entry",
+          58
+        ]
+      ]
+    },
+    "complete deforming petiole": {
+      "rectangle": [
+        1759.6667001894532,
+        1381.7491819953368,
+        2386.058191926968,
+        1932.0067906854101
+      ],
+      "at_section_and_frame": [
+        [
+          "rabbit",
+          186
+        ],
+        [
+          "rabbit",
+          155
+        ],
+        [
+          "entry",
+          59
+        ],
+        [
+          "entry",
+          60
+        ]
+      ]
+    },
+    "free liquid surface": {
+      "rectangle": [
+        293.47446427614045,
+        815.6098369268616,
+        2294.3690550471874,
+        2468.7080788932485
+      ],
+      "at_section_and_frame": [
+        [
+          "entry",
+          79
+        ],
+        [
+          "entry",
+          76
+        ],
+        [
+          "entry",
+          87
+        ],
+        [
+          "entry",
+          75
+        ]
+      ]
+    },
+    "connected wet and dry glass panels": {
+      "rectangle": [
+        276.66347424909804,
+        643.5305686073077,
+        2341.604479472273,
+        2655.928376584532
+      ],
+      "at_section_and_frame": [
+        [
+          "entry",
+          77
+        ],
+        [
+          "entry",
+          46
+        ],
+        [
+          "entry",
+          46
+        ],
+        [
+          "entry",
+          0
+        ]
+      ]
+    },
+    "measured drops, conservative ellipsoid boxes": {
+      "rectangle": [
+        306.0395197279888,
+        158.907277447242,
+        2401.8748663002634,
+        2405.0463218005198
+      ],
+      "at_section_and_frame": [
+        [
+          "entry",
+          52
+        ],
+        [
+          "entry",
+          52
+        ],
+        [
+          "entry",
+          71
+        ],
+        [
+          "entry",
+          104
+        ]
+      ]
+    },
+    "rabbit 1": {
+      "rectangle": [
+        516.1553064966472,
+        1299.468995323836,
+        1818.0585358458975,
+        1686.7692144817233
+      ],
+      "at_section_and_frame": [
+        [
+          "rabbit",
+          313
+        ],
+        [
+          "rabbit",
+          4
+        ],
+        [
+          "rabbit",
+          4
+        ],
+        [
+          "rabbit",
+          62
+        ]
+      ]
+    },
+    "rabbit 2": {
+      "rectangle": [
+        576.1485327822559,
+        1208.9483892196981,
+        1792.827400005955,
+        1704.892050316631
+      ],
+      "at_section_and_frame": [
+        [
+          "rabbit",
+          324
+        ],
+        [
+          "rabbit",
+          46
+        ],
+        [
+          "rabbit",
+          46
+        ],
+        [
+          "rabbit",
+          324
+        ]
+      ]
+    },
+    "rabbit 3": {
+      "rectangle": [
+        548.4986541452737,
+        1223.1509143985377,
+        1853.1686062909337,
+        1530.6782540178422
+      ],
+      "at_section_and_frame": [
+        [
+          "rabbit",
+          317
+        ],
+        [
+          "rabbit",
+          88
+        ],
+        [
+          "rabbit",
+          88
+        ],
+        [
+          "rabbit",
+          324
+        ]
+      ]
+    },
+    "rabbit 4": {
+      "rectangle": [
+        708.8045234363371,
+        1286.6284919634547,
+        1701.2799987828585,
+        1690.6658405316343
+      ],
+      "at_section_and_frame": [
+        [
+          "rabbit",
+          317
+        ],
+        [
+          "rabbit",
+          130
+        ],
+        [
+          "rabbit",
+          130
+        ],
+        [
+          "rabbit",
+          291
+        ]
+      ]
+    },
+    "rabbit 5": {
+      "rectangle": [
+        585.2534264352328,
+        1230.4710396506262,
+        1858.394106039843,
+        1490.6599705286117
+      ],
+      "at_section_and_frame": [
+        [
+          "rabbit",
+          324
+        ],
+        [
+          "rabbit",
+          172
+        ],
+        [
+          "rabbit",
+          172
+        ],
+        [
+          "rabbit",
+          191
+        ]
+      ]
+    }
+  },
+  "source_sha256": {
+    "entry": {
+      "track": "508cc096ae1522ec1477731584c3b0da050a0cf1aee63230e89fea408862cfab",
+      "leaf": "f234faf33715dfa6a5aed93a197cc1d942a305377ab6093e98b9d6db3cfcafd6",
+      "optical_manifest": "98552753288c1102f10c8f9efdf4088817985ba870ad01681e8d89ccdd2700b2"
+    },
+    "rabbit": {
+      "track": "c1d7973d8593271952562e3d46b0114f8b7890271cb51ec6f7a1244e5c3155d0",
+      "leaf": "a91572593b3c5bd954268b6d1419c548b82104e10c6b93328ce0b842b3f96da8",
+      "optical_manifest": "0f4e8cfa3a9ff5d392493a7f9e3734f95c9c26576730f1a31416e1bc29b06fd6"
+    }
+  },
+  "scope": "Direct camera projection before water or glass refraction; rabbit box sizes are geometric and do not account for foreground occlusion.",
+  "passed": true,
+  "camera_inside_studio": true
+}

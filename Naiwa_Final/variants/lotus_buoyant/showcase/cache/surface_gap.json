@@ -1,0 +1,80 @@
+{
+  "method": "Bidirectional minimum over all closed vertices against trilinear signed field at the end of each tested physics substep. Up to 160 largest events per pair. Not exact triangle distances.",
+  "checks": [
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "events": 1554,
+      "checked": 160,
+      "peak": {
+        "step": 1539,
+        "impulse_Ns": 5.709203042505429,
+        "gap_mm": 1.480703108656677
+      },
+      "max_gap_mm": 1.5044457701430607,
+      "min_gap_mm": 1.4388541763304938
+    },
+    {
+      "pair": [
+        3,
+        1
+      ],
+      "events": 271,
+      "checked": 160,
+      "peak": {
+        "step": 4379,
+        "impulse_Ns": 1.0171935439606499,
+        "gap_mm": 1.499608530001063
+      },
+      "max_gap_mm": 1.5003970633415993,
+      "min_gap_mm": 1.3949375317095762
+    },
+    {
+      "pair": [
+        4,
+        2
+      ],
+      "events": 192,
+      "checked": 160,
+      "peak": {
+        "step": 4045,
+        "impulse_Ns": 3.0170373174285485,
+        "gap_mm": 1.508042587947002
+      },
+      "max_gap_mm": 1.508042587947002,
+      "min_gap_mm": 1.4929254214905774
+    },
+    {
+      "pair": [
+        5,
+        3
+      ],
+      "events": 35,
+      "checked": 35,
+      "peak": {
+        "step": 4514,
+        "impulse_Ns": 0.9337935393455864,
+        "gap_mm": 1.4749259497347842
+      },
+      "max_gap_mm": 1.5000259380937517,
+      "min_gap_mm": 1.4749259497347842
+    },
+    {
+      "pair": [
+        5,
+        4
+      ],
+      "events": 86,
+      "checked": 86,
+      "peak": {
+        "step": 3224,
+        "impulse_Ns": 12.507577995241867,
+        "gap_mm": 1.2201963577084096
+      },
+      "max_gap_mm": 1.5815606716123793,
+      "min_gap_mm": 1.0024677631304135
+    }
+  ]
+}

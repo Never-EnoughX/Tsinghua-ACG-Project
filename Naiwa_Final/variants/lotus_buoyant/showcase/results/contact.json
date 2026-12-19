@@ -1,0 +1,359 @@
+{
+  "source_pose": "lotus_buoyant/cache/entry_water/body_coupled.npz",
+  "seconds": 13.5,
+  "fps": 24,
+  "microsteps": 16,
+  "gravity": 9.81,
+  "frog_mass": 1126.1489356799998,
+  "bunny_mass": [
+    19.14374343894737,
+    19.958263844372485,
+    19.548175491270563,
+    19.14374343894737,
+    19.958263844372485
+  ],
+  "maximum_seam_deformation": 0.0,
+  "peak_belly_dent": 0.11921738088130951,
+  "intertoy_contact_steps": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1673,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      350,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      222,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      47,
+      101,
+      0
+    ]
+  ],
+  "events": [
+    {
+      "id": 1,
+      "departure": 0.16,
+      "first_contact": 1.4244791666666665,
+      "peak_relative_gap": 0.0,
+      "world_rise_after_compression": 0.0,
+      "airborne_world_rise": 0.0,
+      "separation": null,
+      "recontact": null,
+      "bounce_apex": null,
+      "first_contact_belly_weight": 0.9835138225112046,
+      "max_normal_impulse": 19.681656243937585,
+      "end_world_center": [
+        2.4730087512849743,
+        0.31625826995955275,
+        -0.2108158415921321
+      ],
+      "max_rotation_after_impact_degrees": 179.76563628096864,
+      "final_support_regions_within_4mm": [],
+      "final_world_spin_rad_s": 0.16900469299144727,
+      "final_relative_spin_rad_s": 0.16792630756704127,
+      "final_actual_scan_points_within_3mm": 0,
+      "final_support_transverse_span_m": 0.0,
+      "final_support_longitudinal_span_m": 0.0,
+      "final_support_longitudinal_fraction": 0.0,
+      "final_body_quaternion_wxyz": [
+        0.04715010704330136,
+        -0.6868241487973819,
+        -0.6650807051025195,
+        -0.2893390947225981
+      ],
+      "peak_sampled_constraint_projection_m": 0.000738796285975084,
+      "tank_contact_microsteps": [
+        0,
+        0,
+        208,
+        0,
+        0
+      ],
+      "final_clearance_per_region": {
+        "hindquarters": null,
+        "forepaws_chest": null,
+        "ventral_base": null,
+        "left_flank": null,
+        "right_flank": null,
+        "head_ears": null
+      }
+    },
+    {
+      "id": 2,
+      "departure": 1.91,
+      "first_contact": 2.9869791666666665,
+      "peak_relative_gap": 0.0,
+      "world_rise_after_compression": 0.0,
+      "airborne_world_rise": 0.0,
+      "separation": null,
+      "recontact": null,
+      "bounce_apex": null,
+      "first_contact_belly_weight": 0.0,
+      "max_normal_impulse": 33.56525692896677,
+      "end_world_center": [
+        2.169899016638419,
+        0.5054331989604851,
+        -0.19542806740600888
+      ],
+      "max_rotation_after_impact_degrees": 176.74946982981677,
+      "final_support_regions_within_4mm": [],
+      "final_world_spin_rad_s": 0.46215607956006116,
+      "final_relative_spin_rad_s": 0.46100859386229154,
+      "final_actual_scan_points_within_3mm": 0,
+      "final_support_transverse_span_m": 0.0,
+      "final_support_longitudinal_span_m": 0.0,
+      "final_support_longitudinal_fraction": 0.0,
+      "final_body_quaternion_wxyz": [
+        0.17390574523186564,
+        -0.5664178634717154,
+        -0.7465793289582503,
+        -0.30256718475032174
+      ],
+      "peak_sampled_constraint_projection_m": 0.0005574422611004592,
+      "tank_contact_microsteps": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_clearance_per_region": {
+        "hindquarters": null,
+        "forepaws_chest": null,
+        "ventral_base": null,
+        "left_flank": null,
+        "right_flank": null,
+        "head_ears": null
+      }
+    },
+    {
+      "id": 3,
+      "departure": 3.66,
+      "first_contact": 4.809895833333333,
+      "peak_relative_gap": 0.0,
+      "world_rise_after_compression": 0.0,
+      "airborne_world_rise": 0.0,
+      "separation": null,
+      "recontact": null,
+      "bounce_apex": null,
+      "first_contact_belly_weight": 0.8834279946594747,
+      "max_normal_impulse": 33.76508255877125,
+      "end_world_center": [
+        2.503519324554592,
+        -0.08987827227023576,
+        -0.21359957358017506
+      ],
+      "max_rotation_after_impact_degrees": 179.9829948814906,
+      "final_support_regions_within_4mm": [],
+      "final_world_spin_rad_s": 0.4152926462715087,
+      "final_relative_spin_rad_s": 0.41409605058782,
+      "final_actual_scan_points_within_3mm": 0,
+      "final_support_transverse_span_m": 0.0,
+      "final_support_longitudinal_span_m": 0.0,
+      "final_support_longitudinal_fraction": 0.0,
+      "final_body_quaternion_wxyz": [
+        -0.26507562800664,
+        -0.622123910814133,
+        0.7312218434919362,
+        -0.0895062379416569
+      ],
+      "peak_sampled_constraint_projection_m": 0.0009786034472604387,
+      "tank_contact_microsteps": [
+        0,
+        0,
+        648,
+        0,
+        0
+      ],
+      "final_clearance_per_region": {
+        "hindquarters": null,
+        "forepaws_chest": null,
+        "ventral_base": null,
+        "left_flank": null,
+        "right_flank": null,
+        "head_ears": null
+      }
+    },
+    {
+      "id": 4,
+      "departure": 5.41,
+      "first_contact": 6.453125,
+      "peak_relative_gap": 0.0,
+      "world_rise_after_compression": 0.0,
+      "airborne_world_rise": 0.0,
+      "separation": null,
+      "recontact": null,
+      "bounce_apex": null,
+      "first_contact_belly_weight": 0.8894387696965936,
+      "max_normal_impulse": 13.557821788126816,
+      "end_world_center": [
+        1.8172056151289004,
+        0.19341289503561465,
+        -0.22188949305043565
+      ],
+      "max_rotation_after_impact_degrees": 176.92679153007535,
+      "final_support_regions_within_4mm": [],
+      "final_world_spin_rad_s": 0.30840188205229563,
+      "final_relative_spin_rad_s": 0.30875590032029926,
+      "final_actual_scan_points_within_3mm": 0,
+      "final_support_transverse_span_m": 0.0,
+      "final_support_longitudinal_span_m": 0.0,
+      "final_support_longitudinal_fraction": 0.0,
+      "final_body_quaternion_wxyz": [
+        0.3782800150309561,
+        -0.20807437373984441,
+        -0.8920451110809362,
+        -0.13365928706061242
+      ],
+      "peak_sampled_constraint_projection_m": 0.002850283039414898,
+      "tank_contact_microsteps": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_clearance_per_region": {
+        "hindquarters": null,
+        "forepaws_chest": null,
+        "ventral_base": null,
+        "left_flank": null,
+        "right_flank": null,
+        "head_ears": null
+      }
+    },
+    {
+      "id": 5,
+      "departure": 7.16,
+      "first_contact": 8.549479166666666,
+      "peak_relative_gap": 0.0,
+      "world_rise_after_compression": 0.0,
+      "airborne_world_rise": 0.0,
+      "separation": null,
+      "recontact": null,
+      "bounce_apex": null,
+      "first_contact_belly_weight": 0.17217113988079008,
+      "max_normal_impulse": 62.07778154786631,
+      "end_world_center": [
+        2.477123361775365,
+        -0.48333686238627477,
+        -0.21741959128375563
+      ],
+      "max_rotation_after_impact_degrees": 176.74251359193434,
+      "final_support_regions_within_4mm": [],
+      "final_world_spin_rad_s": 0.4209437484919463,
+      "final_relative_spin_rad_s": 0.41931129506786696,
+      "final_actual_scan_points_within_3mm": 0,
+      "final_support_transverse_span_m": 0.0,
+      "final_support_longitudinal_span_m": 0.0,
+      "final_support_longitudinal_fraction": 0.0,
+      "final_body_quaternion_wxyz": [
+        0.19321752143582435,
+        -0.38132526514912285,
+        -0.8822848291504732,
+        -0.1970571283157965
+      ],
+      "peak_sampled_constraint_projection_m": 3.7482383342689546e-05,
+      "tank_contact_microsteps": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_clearance_per_region": {
+        "hindquarters": null,
+        "forepaws_chest": null,
+        "ventral_base": null,
+        "left_flank": null,
+        "right_flank": null,
+        "head_ears": null
+      }
+    }
+  ],
+  "incident_source": "cache/contact_online_fluid.npz",
+  "incident_sha256": "d579e9aa9f4ecb0b0b83667a6b5f37f9f8bff85c86da2c41ce9f584d15ed497f",
+  "contact_archive_sha256": "c1d7973d8593271952562e3d46b0114f8b7890271cb51ec6f7a1244e5c3155d0",
+  "model": "Six-DOF uniform molded scanned shell, tensor integrated over original triangles, inertial world angular momentum, unilateral multipoint contact and Coulomb friction, paired contact torque, rolling resistance at a finite compressed footprint, damped cubic-spline tissue on the six-mode elastic membrane, and floating-body reactions.",
+  "bunny_displacement_m3": [
+    0.02392967929868421,
+    0.024947829805465605,
+    0.024435219364088205,
+    0.02392967929868421,
+    0.024947829805465605
+  ],
+  "bunny_mean_density_kg_m3": [
+    800.0000000000001,
+    800.0,
+    799.9999999999999,
+    800.0000000000001,
+    800.0
+  ],
+  "release_model": "Gravity release from rest above a moving blade. See lotus_contact_events for measured launch and departure data.",
+  "tissue": {
+    "node_pitch": 0.055,
+    "node_mass": 1.1059999999999999,
+    "foundation": 145.0,
+    "cubic_foundation": 5250.0,
+    "damping": 14.0,
+    "tension": 81.25,
+    "maxwell_stiffness_ratio": 7.0,
+    "stress_relaxation_seconds": 0.16,
+    "bulk_generalized_mass": [
+      14.0,
+      14.0,
+      14.0,
+      14.0,
+      14.0,
+      39.199999999999996
+    ],
+    "fast_impact_restitution": 0.65
+  },
+  "mesh_sha256": "6c7bc3eb3efeac8f0fea5e1d1999ac8270ae133123ed77dc5f4d63a6f5dab387",
+  "pressure_file_sha256": null,
+  "contact_geometry": "closed Stanford mesh, original vertices preserved, complete six-region shell available for pressure and scan clearance",
+  "coupling": "Present body geometry sets fluid velocity boundaries. Measured Eulerian pressure and torque are applied to each real body with one 1/192 s fluid-step lag; mechanical contact advances at 384 Hz.",
+  "maximum_raw_visible_surface_projection_m": [
+    0.0012620055010821518,
+    0.001286180558003801,
+    0.0012599807896818349,
+    0.002397072727178727,
+    0.001259724675024686
+  ],
+  "projections_over_45mm_per_bunny": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "rejected_sidewall_height_queries_per_bunny": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

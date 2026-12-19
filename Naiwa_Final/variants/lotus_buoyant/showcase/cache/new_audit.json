@@ -1,0 +1,131 @@
+{
+  "simulation_time_s": 13.5,
+  "bunnies": [
+    {
+      "id": 1,
+      "first_touch_movie_s": 9.2806,
+      "last_touch_movie_s": 9.8926,
+      "max_loaded_tilt_deg": 119.62,
+      "loaded_inverted_total_s": 0.0,
+      "longest_loaded_inverted_s": 0.0,
+      "longest_loaded_slow_inverted_s": 0.0,
+      "slow_inverted_samples": 0,
+      "max_consecutive_head_only_frames": 0,
+      "support_regions_seen": [
+        "hindquarters",
+        "left_flank",
+        "right_flank",
+        "head_ears"
+      ],
+      "final_center_z_m": -0.2108
+    },
+    {
+      "id": 2,
+      "first_touch_movie_s": 11.2337,
+      "last_touch_movie_s": 12.2331,
+      "max_loaded_tilt_deg": 135.95,
+      "loaded_inverted_total_s": 0.0026,
+      "longest_loaded_inverted_s": 0.0026,
+      "longest_loaded_slow_inverted_s": 0.0,
+      "slow_inverted_samples": 0,
+      "max_consecutive_head_only_frames": 0,
+      "support_regions_seen": [
+        "hindquarters",
+        "forepaws_chest",
+        "left_flank"
+      ],
+      "final_center_z_m": -0.1954
+    },
+    {
+      "id": 3,
+      "first_touch_movie_s": 13.5124,
+      "last_touch_movie_s": 14.1146,
+      "max_loaded_tilt_deg": 170.84,
+      "loaded_inverted_total_s": 0.16146,
+      "longest_loaded_inverted_s": 0.16146,
+      "longest_loaded_slow_inverted_s": 0.0,
+      "slow_inverted_samples": 0,
+      "max_consecutive_head_only_frames": 6,
+      "support_regions_seen": [
+        "head_ears"
+      ],
+      "final_center_z_m": -0.2136
+    },
+    {
+      "id": 4,
+      "first_touch_movie_s": 15.5664,
+      "last_touch_movie_s": 19.3555,
+      "max_loaded_tilt_deg": 105.4,
+      "loaded_inverted_total_s": 0.0,
+      "longest_loaded_inverted_s": 0.0,
+      "longest_loaded_slow_inverted_s": 0.0,
+      "slow_inverted_samples": 0,
+      "max_consecutive_head_only_frames": 2,
+      "support_regions_seen": [
+        "forepaws_chest",
+        "ventral_base",
+        "left_flank",
+        "head_ears"
+      ],
+      "final_center_z_m": -0.2219
+    },
+    {
+      "id": 5,
+      "first_touch_movie_s": 18.1868,
+      "last_touch_movie_s": 18.7402,
+      "max_loaded_tilt_deg": 163.1,
+      "loaded_inverted_total_s": 0.21875,
+      "longest_loaded_inverted_s": 0.14062,
+      "longest_loaded_slow_inverted_s": 0.0,
+      "slow_inverted_samples": 0,
+      "max_consecutive_head_only_frames": 6,
+      "support_regions_seen": [
+        "head_ears"
+      ],
+      "final_center_z_m": -0.2174
+    }
+  ],
+  "substeps": 5184,
+  "bunny4_5_total_normal_Ns": 76.64776810434967,
+  "bunny4_5_first_contact_movie_s": 17.9427,
+  "criteria": "Gravity up versus rotated local +Z. Inverted >=135 deg. Slow spin <0.35 rad/s. Belly impulse >1e-7 N s. Durations in physical seconds. Head only estimates use 24 Hz frame clearance <3 mm and the interval impulse, not measured region forces.",
+  "bunny4_frame_177": {
+    "tilt": 53.6,
+    "near_regions": [
+      "forepaws_chest",
+      "ventral_base",
+      "left_flank"
+    ],
+    "support_span_m": [
+      0.07119879126548767,
+      0.1518995761871338
+    ]
+  },
+  "bunny4_frame_208": {
+    "tilt": 55.6,
+    "near_regions": [
+      "forepaws_chest",
+      "left_flank"
+    ],
+    "support_span_m": [
+      0.023816335946321487,
+      0.0658368319272995
+    ]
+  },
+  "bunny4_frame_244": {
+    "tilt": 53.7,
+    "near_regions": [],
+    "support_span_m": [
+      0.0,
+      0.0
+    ]
+  },
+  "bunny4_frame_324": {
+    "tilt": 132.7,
+    "near_regions": [],
+    "support_span_m": [
+      0.0,
+      0.0
+    ]
+  }
+}

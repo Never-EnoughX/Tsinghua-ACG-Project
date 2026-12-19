@@ -1,0 +1,23 @@
+{
+  "contact_sha256": "c1d7973d8593271952562e3d46b0114f8b7890271cb51ec6f7a1244e5c3155d0",
+  "exchange_sha256": "09a410fc07f2d94832adf32997de47b3dfa89a1db7b110d15e2d6a3ab96d90f7",
+  "leaf_sha256": "a91572593b3c5bd954268b6d1419c548b82104e10c6b93328ce0b842b3f96da8",
+  "water_manifest_sha256": "0f4e8cfa3a9ff5d392493a7f9e3734f95c9c26576730f1a31416e1bc29b06fd6",
+  "entry_manifest_sha256": "98552753288c1102f10c8f9efdf4088817985ba870ad01681e8d89ccdd2700b2",
+  "solver_sha256": "e2349c280e5cafc9e0df5da2109b1e427474e1af7798ed151be67dfc60cf5140",
+  "optical_hashes_sha256": "4a2c2c3730197c926521495221ec8e079ed25c8bfe7106ba9a0b5054472026e1",
+  "particles": 2983160,
+  "resumed_at_rabbit_samples": [],
+  "final_solver_timing_interval_s": [
+    0.0,
+    13.5
+  ],
+  "source": "Forward coupled solve with 384 Hz mechanics and 192 Hz fluid exchange. Each image comes from one 24 Hz physical sample.",
+  "physical_states": {
+    "entry": 145,
+    "rabbit": 325,
+    "shared": 1,
+    "unique": 469,
+    "encoded": 468
+  }
+}
