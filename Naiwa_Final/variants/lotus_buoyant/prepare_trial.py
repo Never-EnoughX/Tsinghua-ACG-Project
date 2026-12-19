@@ -6,6 +6,7 @@ or published measurements. The original project is never modified.
 import argparse
 from pathlib import Path
 import shutil
+from scene_layout import source_files
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
@@ -28,10 +29,9 @@ def files():
                  'lighting/license.txt', 'naiwa/Naiwa.obj', 'naiwa/Naiwa.mtl',
                  'naiwa/Naiwa_Albedo.png'):
         yield ROOT/'assets'/name
-    for f in HERE.iterdir():
-        if f.is_file() and f.suffix in {'.py', '.cpp', '.cmd', '.sbatch'}:
-            if f.name != 'test_delivery.py':  # Its fixtures live in the released results.
-                yield f
+    for f in source_files(HERE):
+        if f.name != 'test_delivery.py':  # Requires published results.
+            yield f
     for name in INPUTS:
         yield HERE/'cache'/name
 
@@ -44,8 +44,8 @@ def prepare(dest):
     plan = {}
     for src in files():
         relative = src.relative_to(ROOT)
-        if relative == SCENE/'showcase_camera.py':
-            src = HERE/'trial_camera.py'
+        if relative == SCENE/'rendering/showcase_camera.py':
+            src = HERE/'rendering/trial_camera.py'
         if not src.is_file() or not src.resolve().is_relative_to(ROOT):
             raise ValueError(f'Absent or external input: {src}')
         plan[relative] = src

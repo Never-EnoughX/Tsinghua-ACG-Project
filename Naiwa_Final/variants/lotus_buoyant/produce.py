@@ -37,7 +37,7 @@ def run():
     args=p.parse_args()
     if args.from_entry and not args.simulate:p.error('--from-entry requires --simulate')
     if args.check_only and not args.simulate and not args.refresh_evidence:
-        from review_copy import check_copy
+        from checks.review_copy import check_copy
         return check_copy(sys.argv[1:])
     env=dict(os.environ,OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1',LOTUS_BLENDER=args.blender,PYTHONUTF8='1')
     if args.stable_sums:env['NAIWA_STABLE_SUMS']='1'
@@ -48,92 +48,92 @@ def run():
         command=[args.blender,'-b','--factory-startup','--python-exit-code','1','-P',str(HERE/script)]
         subprocess.run(command+(['--',*map(str,options)] if options else []),cwd=HERE,env=env,check=True)
     if args.simulate:
-        py('support_search.py')
+        py('dynamics/support_search.py')
         checkpoint='cache/entry_restart.npz'
         if args.from_entry:
-            py('simulate_entry.py')
-            py('mesh_entry_rolloff.py')
+            py('fluid/simulate_entry.py')
+            py('geometry/mesh_entry_rolloff.py')
             shutil.copyfile(HERE/'.work/restart.npz',HERE/checkpoint)
         if not (HERE/checkpoint).is_file():
             p.error('Missing entry restart. Use --simulate --from-entry to regenerate it.')
-        py('run_online_water.py','--checkpoint',checkpoint,'--output','.work/lotus_main','--seconds','13.5','--checkpoint-frames','168')
-        py('run_online_water.py','--checkpoint',checkpoint,'--no-surface','--no-rabbits','--seconds','13.5','--output','cache/unloaded',
+        py('fluid/run_online_water.py','--checkpoint',checkpoint,'--output','.work/lotus_main','--seconds','13.5','--checkpoint-frames','168')
+        py('fluid/run_online_water.py','--checkpoint',checkpoint,'--no-surface','--no-rabbits','--seconds','13.5','--output','cache/unloaded',
            '--track','cache/unloaded/no_rabbit.npz','--exchange','cache/unloaded/pressure_exchange.npz')
         (HERE/'cache/controls').mkdir(parents=True,exist_ok=True)
-        py('run_online_water.py','--checkpoint',checkpoint,'--no-surface','--disable-pair','5','4','--seconds','13.5',
+        py('fluid/run_online_water.py','--checkpoint',checkpoint,'--no-surface','--disable-pair','5','4','--seconds','13.5',
            '--resume','.work/lotus_main/.restart_F0168','--output','cache/controls/pair_water',
            '--track','cache/controls/pair_disabled.npz','--exchange','cache/controls/pair_exchange.npz')
-        py('run_online_water.py','--checkpoint',checkpoint,'--no-surface','--omit-fifth','--seconds','13.5',
+        py('fluid/run_online_water.py','--checkpoint',checkpoint,'--no-surface','--omit-fifth','--seconds','13.5',
            '--resume','.work/lotus_main/.restart_F0168','--output','cache/controls/four_water',
            '--track','cache/controls/four.npz','--exchange','cache/controls/four_exchange.npz')
-        py('mesh_bunny_water.py','--raw','.work/lotus_main')
-        blender('refine_water_contact.py','--raw','.work/lotus_main')
-    py('check_figurine_material.py')
-    py('check_lotus_load.py')
-    py('check_leaf_recovery.py')
-    py('check_pressure_exchange.py')
-    py('check_drop_sequence.py')
-    py('check_resting_contact.py','--output','results/resting_contact.json')
-    py('check_projected_motion.py')
-    py('check_lotus_contact.py','--source','cache/contact.npz','--leaf','cache/lotus.npz','--output','results/lotus_scan_clearance.json')
-    py('summarize_lotus_contact.py')
-    py('rolloff_events.py','--water','cache/water/water_gauges.npz','--control','cache/controls/pair_disabled.npz',
+        py('geometry/mesh_bunny_water.py','--raw','.work/lotus_main')
+        blender('geometry/refine_water_contact.py','--raw','.work/lotus_main')
+    py('checks/check_figurine_material.py')
+    py('checks/check_lotus_load.py')
+    py('checks/check_leaf_recovery.py')
+    py('checks/check_pressure_exchange.py')
+    py('checks/check_drop_sequence.py')
+    py('checks/check_resting_contact.py','--output','results/resting_contact.json')
+    py('checks/check_projected_motion.py')
+    py('checks/check_lotus_contact.py','--source','cache/contact.npz','--leaf','cache/lotus.npz','--output','results/lotus_scan_clearance.json')
+    py('measurements/summarize_lotus_contact.py')
+    py('measurements/rolloff_events.py','--water','cache/water/water_gauges.npz','--control','cache/controls/pair_disabled.npz',
        '--control-water','cache/controls/pair_water/water_gauges.npz','--natural','1','--dislodged','4','--partner','5',
        '--require-causal-check')
-    py('check_resurfacing.py','--required','1','2','3','4')
+    py('checks/check_resurfacing.py','--required','1','2','3','4')
     if args.simulate:
-        py('measure_immersions.py')
-        py('audit_bunny_water.py')
-        py('record_physics.py','--raw','.work/lotus_main')
-    py('lotus_timeline.py')
+        py('measurements/measure_immersions.py')
+        py('checks/audit_bunny_water.py')
+        py('measurements/record_physics.py','--raw','.work/lotus_main')
+    py('measurements/lotus_timeline.py')
     if optical_cache_available():
-        py('check_leaf_sequence.py')
-        py('check_showcase_framing.py')
+        py('checks/check_leaf_sequence.py')
+        py('checks/check_showcase_framing.py')
     elif not args.check_only or args.simulate:
         p.error('Missing water meshes. Restore both sequences or use --simulate --from-entry.')
     else:
         print('No optical meshes in this checkout. The exact entry-to-rabbit seam was not retested.',flush=True)
     if args.substeps:
-        py('audit_substeps.py','--blender',args.blender)
-        blender('check_visible_support.py','--archive','.work/substep_review/substeps.npz')
+        py('checks/audit_substeps.py','--blender',args.blender)
+        blender('checks/check_visible_support.py','--archive','.work/substep_review/substeps.npz')
     if args.geometry_checks:
         for leaf,track,name,opts in (
             ('cache/entry_water/lotus.npz','cache/entry_water/body_coupled.npz','entry_character_plant',['--entry']),
             ('cache/lotus.npz','cache/contact.npz','character_plant',[])):
-            blender('check_plant_geometry.py','--plant',leaf,'--track',track,'--output',f'results/{name}.json',*opts)
-        blender('check_body_crossings.py','--tolerance-mm','0')
-        py('check_glass.py','--floor-tolerance-mm','0')
-        blender('check_pairs.py')
-        blender('check_leaf_triangles.py')
+            blender('checks/check_plant_geometry.py','--plant',leaf,'--track',track,'--output',f'results/{name}.json',*opts)
+        blender('checks/check_body_crossings.py','--tolerance-mm','0')
+        py('checks/check_glass.py','--floor-tolerance-mm','0')
+        blender('checks/check_pairs.py')
+        blender('checks/check_leaf_triangles.py')
         for view in ('showcase','detail'):
-            blender('check_sightlines.py','--view',view,'--resolution','32')
+            blender('checks/check_sightlines.py','--view',view,'--resolution','32')
         if optical_cache_available():
-            blender('audit_wet_boundaries.py')
+            blender('checks/audit_wet_boundaries.py')
             for section in ('entry','rabbit'):
-                blender('check_liquid_triangles.py','--section',section)
+                blender('checks/check_liquid_triangles.py','--section',section)
             for stage,prefix,plant in [('entry_water','entry_','entry_water/lotus.npz'),('water','','lotus.npz')]:
-                py('audit_plant_water.py','--water','cache/'+stage,'--leaf','cache/'+plant,'--out',f'results/{prefix}plant_water.json')
+                py('checks/audit_plant_water.py','--water','cache/'+stage,'--leaf','cache/'+plant,'--out',f'results/{prefix}plant_water.json')
     if (args.geometry_checks or (args.camera=='detail' and not args.check_only)) and optical_cache_available():
-        blender('check_detail_framing.py')
+        blender('checks/check_detail_framing.py')
     if (args.geometry_checks or (args.camera=='overhead' and not args.check_only)) and optical_cache_available():
-        py('check_overhead_framing.py')
+        py('checks/check_overhead_framing.py')
     if args.benchmarks:
-        py('benchmark_support.py')
-        py('bench_lotus_lookup.py','--source','cache/contact.npz','--leaf','cache/lotus.npz',
+        py('benchmarks/benchmark_support.py')
+        py('benchmarks/bench_lotus_lookup.py','--source','cache/contact.npz','--leaf','cache/lotus.npz',
            '--samples','results/lotus_query_samples.npz')
-        py('benchmark_mechanics.py')
-        py('benchmark_lotus_water.py','--checkpoint','cache/entry_restart.npz')
+        py('benchmarks/benchmark_mechanics.py')
+        py('benchmarks/benchmark_lotus_water.py','--checkpoint','cache/entry_restart.npz')
     if args.geometry_checks and args.substeps:
-        py('verify_physics.py',*(['--require-meshes'] if optical_cache_available() else []))
+        py('checks/verify_physics.py',*(['--require-meshes'] if optical_cache_available() else []))
     if args.check_only:return
     camera=args.camera
     work=Path(env.get('NAIWA_'+camera.upper()+'_WORK',HERE/'.render_work'/camera)).resolve()
     env['NAIWA_'+camera.upper()+'_WORK']=str(work)
-    py(f'render_{camera}.py','--blender',args.blender)
+    py(f'rendering/render_{camera}.py','--blender',args.blender)
     # Fixed-side's local worker already encodes a complete two-section run.
     if camera!='fixed_side':
-        blender(f'encode_{camera}.py')
-    py('publish_view.py',camera,'--work',work)
+        blender(f'film/encode_{camera}.py')
+    py('film/publish_view.py',camera,'--work',work)
 
 
 if __name__=='__main__':run()

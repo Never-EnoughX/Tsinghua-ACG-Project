@@ -12,13 +12,15 @@
 
 ## 从哪里看起
 
+[源码导航](Naiwa_Final/variants/lotus_buoyant/README.md#源码导航)按运行顺序列出文件。直接看实现可从 [力学](Naiwa_Final/variants/lotus_buoyant/dynamics/) · [流体](Naiwa_Final/variants/lotus_buoyant/fluid/) · [水面重建](Naiwa_Final/variants/lotus_buoyant/geometry/) · [Blender 渲染](Naiwa_Final/variants/lotus_buoyant/rendering/) · [视频编码](Naiwa_Final/variants/lotus_buoyant/film/) 开始。
+
 唯一场景在 [lotus_buoyant](Naiwa_Final/variants/lotus_buoyant/)。用 [Inspect_Lotus.cmd](Naiwa_Final/variants/lotus_buoyant/Inspect_Lotus.cmd) 可以在 Blender 中逐帧查看。入水和兔子阶段共用本目录的求解代码，入口为 [produce.py](Naiwa_Final/variants/lotus_buoyant/produce.py)。
 
 | 内容 | 入口 |
 | --- | --- |
-| 复现与核查 | [本地操作说明](Naiwa_Final/variants/lotus_buoyant/README.md) · [数值、图像和局限](Naiwa_Final/variants/lotus_buoyant/AUDIT.md) · [项目入口](Naiwa_Final/variants/lotus_buoyant/produce.py) |
-| 叶片与接触 | [荷叶模态和叶柄](Naiwa_Final/variants/lotus_buoyant/lotus_contact.py) · [刚体与弹性腹面](Naiwa_Final/variants/lotus_buoyant/rotating_contact.py) · [物理子步](Naiwa_Final/variants/lotus_buoyant/online_bunnies.py) |
-| 水体与耦合 | [PIC/FLIP](Naiwa_Final/variants/lotus_buoyant/water_deep.py) · [固壁压力投影](Naiwa_Final/variants/lotus_buoyant/slip_tank.py) · [水压反馈](Naiwa_Final/variants/lotus_buoyant/rotating_water_solids.py) |
+| 复现与核查 | [本地操作说明](Naiwa_Final/variants/lotus_buoyant/README.md) · [数值、图像和局限](Naiwa_Final/variants/lotus_buoyant/docs/AUDIT.md) · [项目入口](Naiwa_Final/variants/lotus_buoyant/produce.py) |
+| 叶片与接触 | [荷叶模态和叶柄](Naiwa_Final/variants/lotus_buoyant/dynamics/lotus_contact.py) · [刚体与弹性腹面](Naiwa_Final/variants/lotus_buoyant/dynamics/rotating_contact.py) · [物理子步](Naiwa_Final/variants/lotus_buoyant/dynamics/online_bunnies.py) |
+| 水体与耦合 | [PIC/FLIP](Naiwa_Final/variants/lotus_buoyant/fluid/water_deep.py) · [固壁压力投影](Naiwa_Final/variants/lotus_buoyant/fluid/slip_tank.py) · [水压反馈](Naiwa_Final/variants/lotus_buoyant/fluid/rotating_water_solids.py) |
 | 数值对照 | [滚落原因](Naiwa_Final/variants/lotus_buoyant/results/rolloff_events.json) · [沉浮](Naiwa_Final/variants/lotus_buoyant/results/resurfacing.json) · [片尾抖动](Naiwa_Final/variants/lotus_buoyant/results/jitter_history.json) |
 | 期中材料 | [PDF](Midterm_Report/Midterm%20report.pdf) · [中英文 LaTeX 工作稿与配图](Midterm_Report/Lotus_Update/) |
 

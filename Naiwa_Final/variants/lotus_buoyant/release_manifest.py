@@ -13,9 +13,10 @@ from pathlib import Path
 import re
 
 import numpy as np
-from lotus_frame_inputs import sha
-from render_queue import VIEWS
-from verify_physics import check as check_physics, check_visibility, require
+from scene_layout import source_files
+from film.lotus_frame_inputs import sha
+from cluster.render_queue import VIEWS
+from checks.verify_physics import check as check_physics, check_visibility, require
 
 HERE=Path(__file__).resolve().parent
 MOVIES={v:f'Naiwa_Lotus_Buoyant_{title}.mp4' for v,title in VIEWS.items()}
@@ -125,10 +126,10 @@ def check_experiments(folder):
 
 def included(folder,view):
     camera=view+'_'
-    for file in folder.iterdir():
-        if not file.is_file():continue
-        if file.name==MOVIES[view] or file.suffix in ('.py','.cpp','.cmd','.sbatch','.md'):
-            yield file
+    yield folder/MOVIES[view]
+    yield from source_files(folder)
+    yield folder/'README.md'
+    yield from (folder/'docs').glob('*.md')
     for parent in ('cache','results'):
         for file in (folder/parent).rglob('*'):
             if not file.is_file():continue
@@ -146,7 +147,7 @@ def included(folder,view):
 
 def verify_view(folder,view,create=False,allow_sparse=False):
     folder=folder.resolve()
-    receipt=folder/REPORTS[view]
+    receipt=folder/'receipts'/REPORTS[view]
     label=MOVIES[view]
     movie=folder/label
     evidence=folder/'results'/f'{view}_playback.json'
@@ -192,7 +193,7 @@ def verify_view(folder,view,create=False,allow_sparse=False):
             row=read(images/(section.lower()+'.json'))[f'frame_{i}.png']
             require(sha(image)==row['png_sha256'],f'The still {image.name} differs from the Cycles source')
     if view=='detail':
-        from detail_camera import camera_id
+        from rendering.detail_camera import camera_id
         angles=read(folder/'results/detail_sightlines.json')
         require(angles['contact_sha256']==sha(folder/'cache/contact.npz') and
                 angles['leaf_sha256']==sha(folder/'cache/lotus.npz'),'Wrong simulation for detail camera')
@@ -205,18 +206,19 @@ def verify_view(folder,view,create=False,allow_sparse=False):
     if allow_sparse and meshes==0 and not create:
         # Recheck the MP4 stream directly, even when a clone omitted the large
         # optical files. The full renderer verification is recorded, not rerun.
-        from verify_detail import check_stream
+        from checks.verify_detail import check_stream
         require(check_stream(movie,(detail['width'],detail['height']))==detail['mp4_clock'],'Bad H.264 clock')
         verified=None
     else:
         require(meshes==470, 'Full optical archive needed to recreate the release receipt')
-        checker=importlib.import_module('verify_fixed_movie' if view=='fixed_side' else 'verify_'+view)
+        checker=importlib.import_module('checks.verify_fixed_movie' if view=='fixed_side' else 'checks.verify_'+view)
         verified=checker.verify(folder)
     if create:
         data=dict(phase='final',view=view,files=len(paths),verified=verified,counts=counts,denoisers=device,
                   sha256=dict(sorted(paths.items())),shared_sha256_from_naiwa_final=shared,
                   optional_in_git='cache/{entry_water,water}/F####.npz and cache/entry_restart.npz',
                   scope='Current solve, source code, validation reports, encoded view and images. Excludes workspaces, other films and historical calibration runs.')
+        receipt.parent.mkdir(exist_ok=True)
         part=receipt.with_suffix('.writing')
         part.write_text(json.dumps(data,indent=2,ensure_ascii=False,allow_nan=False),encoding='utf8')
         part.replace(receipt)

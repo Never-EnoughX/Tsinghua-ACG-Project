@@ -11,33 +11,81 @@
     "showcase_inputs/rabbit.json": "adbdc24b1958b732b7b31675d2955f620e10794ff9492464564f1b7cec5a9faa"
   },
   "sources": {
-    "render_entry.py": {
-      "rendered_sha256": "2be39e9ce080dd0be5adaf9372ef8277f56d637024b83f2148874af4bcf4e5fb",
-      "merged_sha256": "89955b75cbcc9c1ec548a2692af60ab3896442e6ecb45fdc817fd987046a99c5"
+    "rendering/leaf_atlas.py": {
+      "rendered_sha256": "3168ac9d9b5105fb9551f078ea26cd740f0a8a6b70da9faa4068f6e02cbb6dad",
+      "merged_sha256": "e8e24fe3ba2f42f3298348450d5e946ebd60a1e3e2d0650830be563d89c5c64f"
     },
-    "render_entry_surface.py": {
-      "rendered_sha256": "2654bdb33cf487af8393f5970283653abce440ad2a73fac0e5210967c8597b4e",
-      "merged_sha256": "f96a349ae6ae223868e1ef023caf1cd3845f7b8382c2c8a4b2eb136f0801f435"
+    "dynamics/lotus_binding.py": {
+      "rendered_sha256": "c450fba27ddffe300bad2d860f1929a86402f5e5b7308117253089fc1daa8786",
+      "merged_sha256": "e460d71ca1b8e535290d66cb65366009ea6cd6219501a56b6be2468ca7024c9a"
     },
-    "render_entry_base.py": {
-      "rendered_sha256": "8272b7e20c50879bc58c7033f4a670abb373e808b53a506567713e7e96a281f6",
-      "merged_sha256": "92ccf5010e852945177dbc9c6ae3fdf6992cf3298225bfe558c0a49d06276fcd"
-    },
-    "render_fixed_side.py": {
-      "rendered_sha256": "6d1c866c4e6a3f5e603c6df35d464eba77cdc095df59a9f59f800d8b61255c79",
-      "merged_sha256": "30a8e97b0aa60350ae9f7e4cb8507cf2f768da0c7662173bb90ef061bf42dd6a"
-    },
-    "lotus_frame_inputs.py": {
+    "film/lotus_frame_inputs.py": {
       "rendered_sha256": "d9d6f2368fb3cb7b4c67102ef1f6809e763966d6ffbcc5bb7898922a34d1cba1",
-      "merged_sha256": "787668975261374afd630466b954dd179e1237301232bf1d3c3ff751e51b5be8"
+      "merged_sha256": "4f34e69f7e1f67cc80efae655c370a61bb4b36154bfadee8e7a6bc8c21b480e9"
     },
-    "wall_optics.py": {
-      "rendered_sha256": "2a662dff8f45c4fd78de3fad199538dc943dad350ebca3d8a79311d05328915b",
-      "merged_sha256": "0f4b86bcf964220bef65b809ebccb95e286279d22d12f374bea285395641632d"
+    "rendering/lotus_rabbit_camera.py": {
+      "rendered_sha256": "32f4f5cb6deb9c7b0f104ad52a1e0ab9289b0415040fa0387b194a74529528d4",
+      "merged_sha256": "aac6604e272f5bfd9633710620addc6712335dca62d1488e6881422e5bf30e46"
     },
-    "render_bunnies.py": {
+    "rendering/plant_look.py": {
+      "rendered_sha256": "24f1ad980ae1e0d69f24bbc042beaa8ed6ae640742ad9b9414fc576b9d597c7d",
+      "merged_sha256": "876865489e5ecb0ca211e91574d8162f8af5c527a8fd34997a0d53cc497cea6b"
+    },
+    "rendering/plant_mesh.py": {
+      "rendered_sha256": "959e0d44ec5480c3cc32e7b31f945618abdf96b0d14b1bd4eee6616d8bb6a177",
+      "merged_sha256": "abd9a8d79c38541ba68ae912fe44567802e36983c744c069ed59c80e0114574b"
+    },
+    "rendering/render_bunnies.py": {
       "rendered_sha256": "c07cb6d677b19815d71941ea84d33b17438f5a17a29d45a10f03b6e96c6b2c06",
-      "merged_sha256": "3d9e3059916fda11487130bb90b792c119a93a0a407af2f535e223fe2aa494e3"
+      "merged_sha256": "ff224a38f3d2909a5c3397b51ea01d5b43190eb1b3a4d051141b7377e1004304"
+    },
+    "rendering/render_detail.py": {
+      "rendered_sha256": "50ec07796323b5b4e46112763e30380b2466f5705c42ee7cfaa02c10d963a052",
+      "merged_sha256": "a2bc7e68df1b8675ed6127e86e87cb9790094efe09b8169bf92910509542e81b"
+    },
+    "rendering/render_entry.py": {
+      "rendered_sha256": "2be39e9ce080dd0be5adaf9372ef8277f56d637024b83f2148874af4bcf4e5fb",
+      "merged_sha256": "40c766c0091a3df148a5a8910e3487d1721f097c52ea0d5eeaa48b59eca0ebfd"
+    },
+    "rendering/render_entry_base.py": {
+      "rendered_sha256": "8272b7e20c50879bc58c7033f4a670abb373e808b53a506567713e7e96a281f6",
+      "merged_sha256": "6ccbc028b3626275a146e6a88ec64c331001283a47f442cf855f92f17098a6d7"
+    },
+    "rendering/render_entry_surface.py": {
+      "rendered_sha256": "2654bdb33cf487af8393f5970283653abce440ad2a73fac0e5210967c8597b4e",
+      "merged_sha256": "b33e6738a16717b79fe14cd18b2ab7add5153f6b839c417556980be3ce01c7a9"
+    },
+    "rendering/render_fixed_side.py": {
+      "rendered_sha256": "6d1c866c4e6a3f5e603c6df35d464eba77cdc095df59a9f59f800d8b61255c79",
+      "merged_sha256": "b38c295a5d770e06b890e429743aec906ca85093c9ea94d800b7ab12289d0f04"
+    },
+    "rendering/render_lotus.py": {
+      "rendered_sha256": "f5e516657a1f3a15c7a987cbc3184da08bec42c7b890ce612dd3c9d5242e5eb4",
+      "merged_sha256": "08a7dcb7d44528323663e69e42796671e7bd2bca2232f6436cb2059ebf96ea4b"
+    },
+    "rendering/render_overhead.py": {
+      "rendered_sha256": "848f8aeb800bf5662c90b27dfd8372315465e14df3c438197bdc1296f6751371",
+      "merged_sha256": "519c3ff82f34ee4d279c4c1c71b9cd579b9369579f14b5d536eb5ced3fca265f"
+    },
+    "rendering/render_showcase.py": {
+      "rendered_sha256": "e7156d17149b2e3b86283f05a61e82e02011c660b8337dbbb71202204c6a03bd",
+      "merged_sha256": "56266d3e820e526a23a56db252512f1afff5a61b8ce8251d156b58fb8ecbd1ee"
+    },
+    "rendering/showcase_camera.py": {
+      "rendered_sha256": "39c5391fc6bb1118c6024ad12cc341581d1ff5be9303a423b32c0523027c6546",
+      "merged_sha256": "a167896b726f4dec549cf57f291db752002674404f8cb199bb6a0bce5cfaab51"
+    },
+    "rendering/showcase_stage.py": {
+      "rendered_sha256": "9212074332b902e25fc21c5b48fa79678f453363e738f17d9de2750505cebee6",
+      "merged_sha256": "e318e9e6e162ab9e58915f89d1ba311f54ccb18b41eb366163dd8577f4cd3c3c"
+    },
+    "rendering/tank_stage.py": {
+      "rendered_sha256": "23ef5193cd650c506a0e1079a3bf9ca4ebd4ac8dfda683e583bb18c2c283f261",
+      "merged_sha256": "68fc001c21076e798d6e5f2fbe404057010a22df2f82fd4fa623753d2e34b24e"
+    },
+    "rendering/wall_optics.py": {
+      "rendered_sha256": "2a662dff8f45c4fd78de3fad199538dc943dad350ebca3d8a79311d05328915b",
+      "merged_sha256": "c3dcec09dd2123c97ccdca69b601d2b8c8bf501b6c9ae3a729d0f4040c36b9e7"
     }
   }
 }

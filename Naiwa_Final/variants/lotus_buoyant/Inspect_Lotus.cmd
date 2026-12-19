@@ -12,4 +12,4 @@ echo Blender 5.2 was not found. Install Blender or set LOTUS_BLENDER to blender.
 pause
 exit /b 1
 :launch
-start "" "%LotusBlenderExe%" --factory-startup --python-exit-code 1 --python "%~dp0inspect_lotus.py"
+start "" "%LotusBlenderExe%" --factory-startup --python-exit-code 1 --python "%~dp0rendering\inspect_lotus.py"
