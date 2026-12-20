@@ -1,4 +1,4 @@
-# 悠闲的奶蛙 · Laid-Back Naiwa
+# Physical Simulation
 
 清华大学高级计算机图形学课程项目 · Physical Simulation
 
