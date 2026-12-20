@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "frames": 325,
+  "plant": "lotus.npz",
+  "track": "contact.npz",
+  "intersections": [],
+  "entry": false,
+  "track_sha256": "bb818867fbfce4a60a2faf2ed7be063283718e313e02ede0caf90f77e5a9d541",
+  "plant_sha256": "cedb2b4c95b697376483d5c2f26ab062b1efcb11453a3072ea50ad88cb6d06b2",
+  "minimum_body_plane_clearances_m": {
+    "x_walls": 0.07366134547682801,
+    "y_walls": 0.0009993658277620554,
+    "floor": 1.2816584121824324
+  }
+}

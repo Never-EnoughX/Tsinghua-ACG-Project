@@ -1,0 +1,1129 @@
+{
+  "method": "Exact transformed OBJ including all deforming belly vertices; near-surface reconstructed vertices corrected only for oriented-ray confirmed depth greater than .006. Frame zero is the original tested entry asset.",
+  "tested": 1120059,
+  "frames": 324,
+  "modified": [],
+  "tolerance": 0.006,
+  "reconstructed_surface_trimmed_to_rabbit_contact": [
+    {
+      "frame": 63,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.0073644618447124945,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00014766031106235456
+    },
+    {
+      "frame": 65,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.002881536045223474,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 66,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.0036696970031037924,
+      "maximum_vertex_edge_center_depth_after_cut": 4.1018889552797186e-05
+    },
+    {
+      "frame": 69,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.0034531043402850625,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003232995073264464
+    },
+    {
+      "frame": 70,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.005054383934102952,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00021704475934617218
+    },
+    {
+      "frame": 71,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.0072534002911023125,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00011251514753559603
+    },
+    {
+      "frame": 72,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.006375266518741846,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0001836545264907181
+    },
+    {
+      "frame": 73,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.0042524113257601855,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0002993728368217125
+    },
+    {
+      "frame": 74,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.006054398705810308,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 77,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.005549263334870338,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00018563639905769375
+    },
+    {
+      "frame": 78,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.007122956232896962,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00019103141761850562
+    },
+    {
+      "frame": 81,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.00045281305778771633,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 83,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.0010926814803108571,
+      "maximum_vertex_edge_center_depth_after_cut": 1.5672062707308213e-05
+    },
+    {
+      "frame": 85,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.0030044556073844427,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 86,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.005078797309063374,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 90,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.0025680023509450254,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 91,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.00435173965435475,
+      "maximum_vertex_edge_center_depth_after_cut": 1.9745017535606164e-05
+    },
+    {
+      "frame": 92,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.0026057552137412126,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00024442801854340356
+    },
+    {
+      "frame": 93,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.0025516323134489355,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 95,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.008825424922898884,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003792605273006483
+    },
+    {
+      "frame": 103,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.0005962454133061692,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00023656369180651379
+    },
+    {
+      "frame": 104,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.0012392671786434946,
+      "maximum_vertex_edge_center_depth_after_cut": 1.9979797751293514e-05
+    },
+    {
+      "frame": 105,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.004592560791559517,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 106,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.00170160960258916,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 107,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.003542953996025025,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 108,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.01377983579471781,
+      "maximum_vertex_edge_center_depth_after_cut": 4.4576808999991036e-05
+    },
+    {
+      "frame": 109,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.0010979545587301253,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00016769503163639453
+    },
+    {
+      "frame": 110,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.01030665710299688,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00016046308151795527
+    },
+    {
+      "frame": 112,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.0010633558917604385,
+      "maximum_vertex_edge_center_depth_after_cut": 4.495268278406001e-05
+    },
+    {
+      "frame": 120,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.0010506313851848244,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00023948140012333165
+    },
+    {
+      "frame": 131,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.005387202693298458,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 133,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.009094023619791433,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 135,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.01666058626744657,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00032774715643376105
+    },
+    {
+      "frame": 136,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.07146030038121268,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 137,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.11856310816020177,
+      "maximum_vertex_edge_center_depth_after_cut": 6.945509534329175e-05
+    },
+    {
+      "frame": 138,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.1220158302000253,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0002827056928351521
+    },
+    {
+      "frame": 139,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.12442493749354977,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00014822044260799882
+    },
+    {
+      "frame": 140,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.126840518804039,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00028496463987976307
+    },
+    {
+      "frame": 141,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.12439793057313904,
+      "maximum_vertex_edge_center_depth_after_cut": 9.993725951761005e-05
+    },
+    {
+      "frame": 142,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.1194106788888794,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0002744700830429792
+    },
+    {
+      "frame": 143,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.10835741774031077,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003032765663042664
+    },
+    {
+      "frame": 144,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.08938616250465936,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 145,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.029944647496487987,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 158,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.006456284542059082,
+      "maximum_vertex_edge_center_depth_after_cut": 4.6686780660529615e-05
+    },
+    {
+      "frame": 159,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.003780626299194991,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 163,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.0053491287729144086,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 174,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.008009404179217259,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 175,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.011747026639939859,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 176,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.03365930654685369,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0001035640018689446
+    },
+    {
+      "frame": 177,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.021875388823037953,
+      "maximum_vertex_edge_center_depth_after_cut": 7.539296548813581e-05
+    },
+    {
+      "frame": 178,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.05390683758668977,
+      "maximum_vertex_edge_center_depth_after_cut": 3.0033984814072022e-05
+    },
+    {
+      "frame": 179,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.0701723842883866,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 180,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.09380739196013832,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00030132329010171813
+    },
+    {
+      "frame": 181,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.10329482583188077,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00035756123443134126
+    },
+    {
+      "frame": 182,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.11614503671080006,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00031850547656184057
+    },
+    {
+      "frame": 183,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.12416436602283995,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00039300393677782264
+    },
+    {
+      "frame": 184,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.11645661675852595,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0002532575287157669
+    },
+    {
+      "frame": 185,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.10807943722903117,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00029758662903215733
+    },
+    {
+      "frame": 186,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.11838449357657131,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00020150055963080374
+    },
+    {
+      "frame": 187,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.1184283242284432,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00025222875524312256
+    },
+    {
+      "frame": 188,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.10333463502529927,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003877880508033558
+    },
+    {
+      "frame": 189,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.09418589060083678,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 190,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.08987020904101008,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00018218943721847605
+    },
+    {
+      "frame": 191,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.10941560960866102,
+      "maximum_vertex_edge_center_depth_after_cut": 0.000342971433638595
+    },
+    {
+      "frame": 192,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.12005760465733553,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0002110369123658165
+    },
+    {
+      "frame": 193,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.1140433828839436,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00034438373769633465
+    },
+    {
+      "frame": 194,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.11390094897454142,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00024795386371202766
+    },
+    {
+      "frame": 195,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.09910761568550827,
+      "maximum_vertex_edge_center_depth_after_cut": 0.000249587605705019
+    },
+    {
+      "frame": 196,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.0074005305369970265,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00030698891666484994
+    },
+    {
+      "frame": 208,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.025813945850004193,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 209,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.04108595269224893,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 210,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.04279067847324738,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 211,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.047565161741519646,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 212,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.07222413705344861,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 213,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.07664067712309612,
+      "maximum_vertex_edge_center_depth_after_cut": 9.107326128752901e-05
+    },
+    {
+      "frame": 214,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.10168232189891407,
+      "maximum_vertex_edge_center_depth_after_cut": 5.65451658546226e-05
+    },
+    {
+      "frame": 215,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.09080219946481588,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0
+    },
+    {
+      "frame": 216,
+      "wet_scans": 1,
+      "maximum_depth_before_cut": 0.09720288853758885,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00018028529032133517
+    },
+    {
+      "frame": 217,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.10431627394429097,
+      "maximum_vertex_edge_center_depth_after_cut": 1.2454440591536694e-05
+    },
+    {
+      "frame": 218,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.10170275431789635,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00034796886722091583
+    },
+    {
+      "frame": 219,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.1034563386648733,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003853267853148281
+    },
+    {
+      "frame": 220,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.1075511516038428,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003417941141640767
+    },
+    {
+      "frame": 221,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.11288381661734276,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00036882680560927834
+    },
+    {
+      "frame": 222,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.11635059337198705,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003552366133918985
+    },
+    {
+      "frame": 223,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.11590556404561224,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00037397075421176845
+    },
+    {
+      "frame": 224,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.11885947146863245,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00031534632513998073
+    },
+    {
+      "frame": 225,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.11826414108182963,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0001600698834599461
+    },
+    {
+      "frame": 226,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.12243435874619027,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003607682357821613
+    },
+    {
+      "frame": 227,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.12021681550652566,
+      "maximum_vertex_edge_center_depth_after_cut": 0.000274941772010643
+    },
+    {
+      "frame": 228,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.11739145349829323,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0002972883996786549
+    },
+    {
+      "frame": 229,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.11583151096504275,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0002257438804931007
+    },
+    {
+      "frame": 230,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.11186316852442656,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003388063166686333
+    },
+    {
+      "frame": 231,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.09868514087601572,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00039213301120325915
+    },
+    {
+      "frame": 232,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.10967666351948757,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0002001105557521805
+    },
+    {
+      "frame": 233,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.09239950338417374,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00032459539551287885
+    },
+    {
+      "frame": 234,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.10255903194013782,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0001503919509903062
+    },
+    {
+      "frame": 235,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.09573985267581714,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003759277269430458
+    },
+    {
+      "frame": 236,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.10596531077785475,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00037358592379838225
+    },
+    {
+      "frame": 237,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.10216756692832844,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00034990496146026996
+    },
+    {
+      "frame": 238,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.1015507076801223,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00028204943620366974
+    },
+    {
+      "frame": 239,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.10203278726938476,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00018970400859601793
+    },
+    {
+      "frame": 240,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.10042898563848666,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00024193750691832973
+    },
+    {
+      "frame": 241,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.10528563256292503,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00013865660358918828
+    },
+    {
+      "frame": 242,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.10354318873951973,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00014606340092257594
+    },
+    {
+      "frame": 243,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.11517189770322961,
+      "maximum_vertex_edge_center_depth_after_cut": 2.608097341842949e-05
+    },
+    {
+      "frame": 244,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.10293059305102963,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00025813531716587017
+    },
+    {
+      "frame": 245,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.10085293387330094,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00037715362749993794
+    },
+    {
+      "frame": 246,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.10405601629340139,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00020590025498764587
+    },
+    {
+      "frame": 247,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.10342437178310565,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00038375777070876203
+    },
+    {
+      "frame": 248,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.10681533967326254,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00022457578167552126
+    },
+    {
+      "frame": 249,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.10806964844513339,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003483777038380503
+    },
+    {
+      "frame": 250,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.10778205610594713,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003507173947617411
+    },
+    {
+      "frame": 251,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.11280352956551828,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00039985212274827055
+    },
+    {
+      "frame": 252,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.11655837188234515,
+      "maximum_vertex_edge_center_depth_after_cut": 7.309578301152213e-05
+    },
+    {
+      "frame": 253,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.1203362159255218,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003522343349969014
+    },
+    {
+      "frame": 254,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.12229195687416798,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00015016685728798618
+    },
+    {
+      "frame": 255,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.12213409081152385,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00029231003701454025
+    },
+    {
+      "frame": 256,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.12395565517748543,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00014848038085503502
+    },
+    {
+      "frame": 257,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.12247163306487047,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00039850704418495294
+    },
+    {
+      "frame": 258,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.12189832594078781,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0002701718286890536
+    },
+    {
+      "frame": 259,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.12248194653789032,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00038660561325494193
+    },
+    {
+      "frame": 260,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.12118618768689364,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00022379468642175194
+    },
+    {
+      "frame": 261,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12033888338322786,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00027774974638596176
+    },
+    {
+      "frame": 262,
+      "wet_scans": 2,
+      "maximum_depth_before_cut": 0.11745134993205564,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00038427737706806507
+    },
+    {
+      "frame": 263,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.11810950579834065,
+      "maximum_vertex_edge_center_depth_after_cut": 0.000344235719749704
+    },
+    {
+      "frame": 264,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12152123421729583,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0002447700155526399
+    },
+    {
+      "frame": 265,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.11515851010055123,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00032479183206334704
+    },
+    {
+      "frame": 266,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.11763540994299627,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0002807729642023332
+    },
+    {
+      "frame": 267,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.1165977582637035,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00032337745640426867
+    },
+    {
+      "frame": 268,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.11360701230924872,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00018480877401307223
+    },
+    {
+      "frame": 269,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.1129031219585406,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00028456167933298273
+    },
+    {
+      "frame": 270,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.11016036155068952,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00020505512288073076
+    },
+    {
+      "frame": 271,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.11816716602193122,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00037317802143283185
+    },
+    {
+      "frame": 272,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.1160609708943401,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0002586239713639952
+    },
+    {
+      "frame": 273,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.11604214251381878,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00027598689488600935
+    },
+    {
+      "frame": 274,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12019738853263451,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00038545721495989707
+    },
+    {
+      "frame": 275,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.11460269648130761,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00029398141309851776
+    },
+    {
+      "frame": 276,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.11282374610350211,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00017503749762428923
+    },
+    {
+      "frame": 277,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.11511267702904862,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003515668666362762
+    },
+    {
+      "frame": 278,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.1145169877387584,
+      "maximum_vertex_edge_center_depth_after_cut": 0.000372887103613466
+    },
+    {
+      "frame": 279,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.11846768600915414,
+      "maximum_vertex_edge_center_depth_after_cut": 0.000271122328126803
+    },
+    {
+      "frame": 280,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.11544208760229238,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00035769714318215843
+    },
+    {
+      "frame": 281,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.1162905269220144,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0002889293054887093
+    },
+    {
+      "frame": 282,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.11985626925508404,
+      "maximum_vertex_edge_center_depth_after_cut": 3.8357074775849465e-05
+    },
+    {
+      "frame": 283,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12260230944296512,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0002476881482452154
+    },
+    {
+      "frame": 284,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12478552009607984,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00037962205141782755
+    },
+    {
+      "frame": 285,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12445213788149861,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00033422646414488547
+    },
+    {
+      "frame": 286,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12378735970940913,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00039161551706492896
+    },
+    {
+      "frame": 287,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12306383115149754,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0002703595929476432
+    },
+    {
+      "frame": 288,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12431588553104952,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003556979345530271
+    },
+    {
+      "frame": 289,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.1250083728581235,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00033440282039344304
+    },
+    {
+      "frame": 290,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12263012051016696,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003886794486735016
+    },
+    {
+      "frame": 291,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12499789635528899,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00021041451986879108
+    },
+    {
+      "frame": 292,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12452747314797417,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00039014289285056286
+    },
+    {
+      "frame": 293,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12571508061806494,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003319985675439238
+    },
+    {
+      "frame": 294,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12678129785949632,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00037333456950262183
+    },
+    {
+      "frame": 295,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.1247459882160238,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00038198663280345494
+    },
+    {
+      "frame": 296,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.1264594395966891,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00039472121304832394
+    },
+    {
+      "frame": 297,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.1241568461710891,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003868213847512379
+    },
+    {
+      "frame": 298,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12524728558932174,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00038512051881290965
+    },
+    {
+      "frame": 299,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.1261408483234031,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00029261123160133134
+    },
+    {
+      "frame": 300,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12650849083938234,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003139312183274887
+    },
+    {
+      "frame": 301,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.1250201396601164,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0002272829960659146
+    },
+    {
+      "frame": 302,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12589187856070064,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0002520125572406687
+    },
+    {
+      "frame": 303,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12440420283955848,
+      "maximum_vertex_edge_center_depth_after_cut": 0.000149966886829352
+    },
+    {
+      "frame": 304,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.11973087053300685,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00037627766509074713
+    },
+    {
+      "frame": 305,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12094252262934127,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003545292224641889
+    },
+    {
+      "frame": 306,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12225471553962097,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0002475433210702613
+    },
+    {
+      "frame": 307,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12447573599929933,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00029603833157569164
+    },
+    {
+      "frame": 308,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12064105982045117,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00016927421478554603
+    },
+    {
+      "frame": 309,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12412229315774875,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00032153285789070647
+    },
+    {
+      "frame": 310,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12448949763636007,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0002630649078637361
+    },
+    {
+      "frame": 311,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12440268098056356,
+      "maximum_vertex_edge_center_depth_after_cut": 0.000376350577333942
+    },
+    {
+      "frame": 312,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12411584747638546,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003880220198957249
+    },
+    {
+      "frame": 313,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.1251620786890381,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0002762279724143445
+    },
+    {
+      "frame": 314,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12414135959309618,
+      "maximum_vertex_edge_center_depth_after_cut": 5.9863764572655776e-05
+    },
+    {
+      "frame": 315,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12233099954747022,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003838697996595874
+    },
+    {
+      "frame": 316,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12522287270759966,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003986382456030696
+    },
+    {
+      "frame": 317,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12373204425150106,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00013407170372083783
+    },
+    {
+      "frame": 318,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12487127694754606,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00036827365055680267
+    },
+    {
+      "frame": 319,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12121334545993104,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00022843172230059279
+    },
+    {
+      "frame": 320,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.1176240376336515,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00022408280148636546
+    },
+    {
+      "frame": 321,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12575926729760972,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00018635337621904907
+    },
+    {
+      "frame": 322,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12456995951749658,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0002666100554540753
+    },
+    {
+      "frame": 323,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12295373899174367,
+      "maximum_vertex_edge_center_depth_after_cut": 0.00016772397312568498
+    },
+    {
+      "frame": 324,
+      "wet_scans": 3,
+      "maximum_depth_before_cut": 0.12167670645439467,
+      "maximum_vertex_edge_center_depth_after_cut": 0.0003243317394331097
+    }
+  ],
+  "preserved_already_audited_through": 0,
+  "counters_note": "Recorded correction counts include the inherited optical audit and this run. On restart they exclude previously committed intermediate frames, whose geometry is kept byte-identical.",
+  "driving_contact_sha256": "bb818867fbfce4a60a2faf2ed7be063283718e313e02ede0caf90f77e5a9d541",
+  "water_manifest_sha256": "6f35f34712a54bdac2eda0db1f0176df7efe4ae9d1140e1112a34aac78b823e6"
+}

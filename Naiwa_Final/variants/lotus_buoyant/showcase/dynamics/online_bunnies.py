@@ -8,6 +8,7 @@ from dynamics import bunny_contact as base
 from dynamics import rotating_contact as rigid
 from dynamics.lotus_contact import LotusSystem
 from dynamics.support_search import ScanTree,SurfaceBounds
+from dynamics.pressure_body import advance_body, apply_skin, report_volume, GlassContact, RecordedPressure
 
 
 class OnlineBunnies:
@@ -17,6 +18,8 @@ class OnlineBunnies:
     def __init__(self,restore_wet_blade=True):
         rigid.configure_scene()
         self.body,self.plane=base.load_float()
+        with np.load(base.HERE/'cache/geometry/skin_surface.npz') as skin:
+            self.body.glass = GlassContact(skin['points'])
         self.model=rigid.RigidSimulation()
         self.model.live_water=True
         self.skin=self.model.belly()
@@ -123,7 +126,7 @@ class OnlineBunnies:
         if cases:
             self.support_bench_frames.append((self.n,field.h.copy(),cases))
 
-    def advance(self,incident_plane,impulse,angular_impulse,*,observe=None):
+    def advance(self,incident_plane,impulse,angular_impulse,*,frog_load=None,observe=None):
         plane=np.asarray(incident_plane,dtype=float)
         linear=np.asarray(impulse,dtype=float)
         angular=np.asarray(angular_impulse,dtype=float)
@@ -133,9 +136,22 @@ class OnlineBunnies:
             raise ValueError('Nonfinite pressure or surface data')
         self.last_applied_impulse.fill(0.);self.last_applied_angular_impulse.fill(0.)
         dt=self.mechanical_dt
+        # Offline audits replay measured loads. The old CPU-only drop search
+        # deliberately sets live_water=False and has no pressure field.
+        if self.model.live_water and frog_load is None:
+            if not hasattr(self,'recorded_pressure'):
+                self.recorded_pressure = RecordedPressure(base.HERE/'cache')
+            frog_load = self.recorded_pressure.get(self.n,linear,angular)
+        if frog_load is not None:
+            rigid_load, modes, tissue = frog_load
+        self.applied_body = np.zeros(6)
         for h in range(2):
             ts=(self.n*2+h+1)*dt
-            self.body.step(dt,lambda xy:plane[0]+xy@plane[1:])
+            if frog_load is None:
+                self.body.step(dt,lambda xy:plane[0]+xy@plane[1:])
+            else:
+                self.applied_body += advance_body(self.body, dt, .5 * rigid_load)
+                apply_skin(self.skin, base.MODAL_MASS, modes, tissue, .5)
             self.skin.step(dt)
             self.leaf.step(dt)
             for j,toy in enumerate(self.toys):
@@ -186,7 +202,9 @@ class OnlineBunnies:
         self.plane=plane.copy()
         self.fluid_applied.append(self.last_applied_impulse.copy())
         self.fluid_angular_applied.append(self.last_applied_angular_impulse.copy())
-        if self.n%8==0:self.capture()
+        if self.n%8==0:
+            report_volume(self.body, plane)
+            self.capture()
         return self.pose()
 
     def capture(self):
@@ -240,6 +258,8 @@ class OnlineBunnies:
         result=result_dir/(output.stem+'.json')
         if result.exists():
             summary=json.loads(result.read_text(encoding='utf8'))
+            summary['frog_glass_contacts']=self.body.glass.contacts
+            summary['max_glass_correction_m']=self.body.glass.max_correction
             summary['coupling']='Present body geometry sets fluid velocity boundaries. Measured Eulerian pressure and torque are applied to each real body with one 1/192 s fluid-step lag; mechanical contact advances at 384 Hz.'
             summary['maximum_raw_visible_surface_projection_m']=self.maximum_raw_projection.tolist()
             summary['projections_over_45mm_per_bunny']=self.large_projection_count.tolist()

@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "time_samples": 5185,
+  "visible_pair_samples": 31060,
+  "exact_bvh_candidates": 442,
+  "actual_surface_hits": [],
+  "scan_triangles": 70468,
+  "leaf_sha256": "cedb2b4c95b697376483d5c2f26ab062b1efcb11453a3072ea50ad88cb6d06b2",
+  "contact_sha256": "bb818867fbfce4a60a2faf2ed7be063283718e313e02ede0caf90f77e5a9d541",
+  "scope": "Closed rendered scans, including the sole. Every recorded 384 Hz physics substep for each visible actor from its actual release time."
+}

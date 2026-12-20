@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "step_s": 0.005208333333333333,
+  "entry": {
+    "steps": 1152,
+    "wet_steps": 993,
+    "max_wet_faces": 7974,
+    "peak_force_N": 97341.95286631373,
+    "peak_torque_Nm": 14838.184833459909,
+    "max_linear_error_Ns": 6.750155989720952e-13,
+    "max_angular_error_Nms": 0.0,
+    "sha256": "2f50585ea3ca2e32ddb810751b4e9d6d4efa43307b9b7c9ab47de456343b9396",
+    "max_estimated_immersion": 0.9999999999999991,
+    "last_estimated_immersion": 0.5632090070634207,
+    "min_hull_height_m": -1.6421127955780501,
+    "glass_clearance_24Hz_m": {
+      "x": 0.7911511266566222,
+      "y": 0.29513483515311467,
+      "floor": 0.51373959414369
+    }
+  },
+  "online": {
+    "steps": 2592,
+    "wet_steps": 2592,
+    "max_wet_faces": 7397,
+    "peak_force_N": 17732.269323941204,
+    "peak_torque_Nm": 2780.7861243115003,
+    "max_linear_error_Ns": 7.105427357601002e-14,
+    "max_angular_error_Nms": 7.105427357601002e-15,
+    "sha256": "67b205837037706a10d51cfd6b862ea2c2680c7dd84b9668e67b2f67fc5f53e5",
+    "peak_abs_modal_impulse": 11.938660390408062,
+    "peak_abs_tissue_impulse": 1.4954415686163924,
+    "glass_clearance_24Hz_m": {
+      "x": 0.07366136772479237,
+      "y": 0.0009993880215342088,
+      "floor": 1.281658418061078
+    },
+    "min_belly_displacement_m": -0.13301962614059448,
+    "first_belly_contact_s": [
+      1.46875,
+      3.0520833333333335,
+      5.231770833333333,
+      6.6640625,
+      8.731770833333334
+    ]
+  },
+  "note": "Each measured linear/angular impulse is compared with the next applied change in momentum, excluding gravity and solid contacts. The final measurement is pending."
+}

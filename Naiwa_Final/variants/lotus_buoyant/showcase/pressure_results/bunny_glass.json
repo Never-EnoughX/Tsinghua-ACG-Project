@@ -1,0 +1,22 @@
+{
+  "visible_pose_samples": 18890,
+  "time_samples": 5185,
+  "source_vertices": 36349,
+  "source_triangles": 70468,
+  "glass_triangle_hits": {
+    "west": 0,
+    "east": 0,
+    "south": 0,
+    "north": 0,
+    "floor": 0
+  },
+  "worst": {},
+  "entering_tank": [],
+  "lowest_scan_clearance_above_tank_floor": 1.1977288297073276,
+  "scope": "Finite panes and bottom, using the rendered watertight scan including the curved sole patches. Above-rim flight is allowed.",
+  "sample_rate_hz": 384.00000000000546,
+  "pose_sha256": "bb818867fbfce4a60a2faf2ed7be063283718e313e02ede0caf90f77e5a9d541",
+  "strict_zero_crossings": true,
+  "floor_tolerance_m": 0.0,
+  "passed": true
+}

@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "rate_hz": 192,
+  "states": 193,
+  "interval_seconds": [
+    0.0,
+    1.0
+  ],
+  "max_abs_pose_component_error": 8.881784197001252e-16,
+  "intersections": [],
+  "source_sha256": {
+    "body_coupled.npz": "a865507f3a469444f246d1a4e7f4ada75256e5a1f8366fdcff595c725155ece7",
+    "lotus.npz": "4cf03cccbfd428cf1a7185facb8728d1527fba58bf271eefe9a873ada056905d",
+    "plant_exchange.npz": "45bbae3be0558e0333b05beb27dbc954467c2e85cd01039e93a2cfe320e04546",
+    "frog_pressure.npz": "2f50585ea3ca2e32ddb810751b4e9d6d4efa43307b9b7c9ab47de456343b9396"
+  }
+}

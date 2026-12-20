@@ -1,0 +1,22 @@
+{
+  "sha256": "2ab29f18425fa92e210523b195b025cf80205eca873a7646f3e3cb4c9efd61b3",
+  "frames": 468,
+  "dimensions": [
+    2880,
+    2880
+  ],
+  "samples": 128,
+  "display_seconds": 24.375,
+  "display_fps": "96/5",
+  "camera_id": "showcase_50e450c11884d2eda472dd7acbaab6f5a6e94be9909bf160b6ba81f999cc94e2",
+  "minimum_decoded_psnr_db": 43.692,
+  "input_manifests_sha256": {
+    "entry": "2021810076948f8703259db5729f5abc7737c058149a1895d67a45c06d8d1e7c",
+    "rabbit": "018c68e5e475ef09a5cf14725b684b28ee5573f4aa73e592e760e8c2151e4eb7"
+  },
+  "mp4_clock": {
+    "timescale": 12288,
+    "sample_delta": 640,
+    "frames": 468
+  }
+}

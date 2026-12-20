@@ -2,7 +2,7 @@
 import json
 import tempfile
 from pathlib import Path
-from run import HERE, digest, prepare
+from run import HERE, digest, prepare, published_path
 from film.encode_fixed_side import media_clock
 from checks.check_pressure_exchange import check as pressure
 from checks.check_resurfacing import run as resurfacing
@@ -18,7 +18,7 @@ def verify():
     def read(name):
         return json.loads((results/(name+'.json')).read_text(encoding='utf8'))
     for name,h in json.loads((HERE/'files.json').read_text()).items():
-        require(digest(HERE/name)==h,name)
+        require(digest(published_path(name))==h,name)
     video=read('showcase_playback')
     state=read('lotus_freeze')
     movie=HERE/video['file']
@@ -41,7 +41,7 @@ def verify():
         require(read(name)['passed'],name)
     with tempfile.TemporaryDirectory() as temp:
         tmp=Path(temp)
-        work=prepare(tmp/'production')
+        work=prepare(tmp/'production',published=True)
         pressure(cache/'pressure_exchange.npz',tmp/'pressure.json')
         drops(cache,tmp/'drops.json')
         floating=resurfacing(cache/'contact.npz',cache/'water/water_gauges.npz',

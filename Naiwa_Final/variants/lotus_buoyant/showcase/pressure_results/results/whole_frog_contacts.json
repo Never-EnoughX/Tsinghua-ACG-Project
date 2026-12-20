@@ -1,0 +1,11 @@
+{
+  "source_sha256": "bb818867fbfce4a60a2faf2ed7be063283718e313e02ede0caf90f77e5a9d541",
+  "passed": true,
+  "strict_zero_crossings": true,
+  "tolerance_m": 0.0,
+  "maximum_separating_translation_upper_bound_m": 0.0,
+  "sampled_frames": 325,
+  "exact_bvh_candidates": 724,
+  "intersections": [],
+  "method": "All recorded visible physics poses. Exact triangle intersection with the deforming belly and the complete original body, eyes and mouth. Bbox and static XY tiles only remove disjoint triangles."
+}
