@@ -20,6 +20,7 @@ H100 集群使用 Blender Cycles 重新渲染全部 468 帧。固定斜俯视全
 | 动力学 | [入水与压力反馈](Naiwa_Final/variants/lotus_buoyant/showcase/fluid/simulate_entry.py) · [弹性腹面](Naiwa_Final/variants/lotus_buoyant/showcase/dynamics/pressure_body.py) · [荷叶与释放点](Naiwa_Final/variants/lotus_buoyant/showcase/dynamics/lotus_contact.py) · [刚体接触](Naiwa_Final/variants/lotus_buoyant/showcase/dynamics/rotating_contact.py) · [物理子步](Naiwa_Final/variants/lotus_buoyant/showcase/dynamics/online_bunnies.py) |
 | 共用模块 | [流体求解](Naiwa_Final/variants/lotus_buoyant/fluid/) · [水面重建](Naiwa_Final/variants/lotus_buoyant/geometry/) · [渲染](Naiwa_Final/variants/lotus_buoyant/rendering/) · [编码](Naiwa_Final/variants/lotus_buoyant/film/) |
 | 实测结果 | [奶蛙压强](Naiwa_Final/variants/lotus_buoyant/showcase/pressure_results/frog_pressure.json) · [承重姿态](Naiwa_Final/variants/lotus_buoyant/showcase/pressure_results/posture.json) · [沉浮](Naiwa_Final/variants/lotus_buoyant/showcase/pressure_results/resurfacing.json) · [碰撞](Naiwa_Final/variants/lotus_buoyant/showcase/pressure_results/results/bunny_pairs.json) · [成片校验](Naiwa_Final/variants/lotus_buoyant/showcase/pressure_results/results/showcase_playback.json) |
+| 课堂展示 | [运行说明](Classroom/README.md) · [荷叶承重实验](Classroom/leaf/leaf_load.py) · [腹部慢放](Classroom/slow_motion/replay.py) · [局部镜头](Classroom/slow_motion/cuts.py) · [旋转片尾](Classroom/orbit/camera.py) |
 | 期中材料 | [PDF](Midterm_Report/Midterm%20report.pdf) · [中英文 LaTeX 工作稿与配图](Midterm_Report/Lotus_Update/) |
 
 ## 历史成片

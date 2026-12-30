@@ -1,0 +1,14 @@
+[1:v]scale=1280:720:flags=lanczos:out_color_matrix=bt709:out_range=tv,format=yuv444p,tpad=stop_mode=clone:stop=59,setsar=1[still];
+color=black:s=666x126:r=24,format=gray,drawtext=fontfile=title.ttf:text='Thanks!':x=(w-tw)/2:y=8:fontsize=143:fontcolor=white,lut=y='clip((val-16)*255/219,0,255)',setrange=full,split=3[sharp][inv][sd];
+[inv]vflip,scale=666:62:flags=lanczos,format=gray,geq=lum='lum(clip(X+(0.9+Y*0.110)*(sin(Y*0.45+X*0.016+T*3.2)+0.57*sin(Y*1.24+X*0.044-T*4.4)+0.32*sin(Y*2.25-T*5.5)),0,W-1),clip(Y+(0.35+0.023*Y)*(sin(X*0.041+Y*0.56-T*2.9)+0.8*sin(Y*0.91+T*2.05+X*0.019)),0,H-1))*0.26*pow(max(0,1-Y/H),1.55)',gblur=sigma=1.2:sigmaV=0.52,fade=t=in:s=175:n=20[mirror];
+[sd]gblur=sigma=6.2,lut=y='val*0.24',fade=t=in:s=171:n=20[shadow];
+[sharp]fade=t=in:s=171:n=20[hard];
+color=c=white:s=666x126:r=24,format=yuv444p[white];
+color=c=0x062c30:s=666x126:r=24,format=yuv444p[teal];
+color=c=0xe9ffff:s=666x62:r=24,format=yuv444p[foam];
+[white][hard]alphamerge[letters];
+[teal][shadow]alphamerge[shade];
+[foam][mirror]alphamerge[wave];
+[still][shade]overlay=x=307:y=32:format=yuv444[light];
+[light][letters]overlay=x=307:y=29:format=yuv444[reading];
+[reading][wave]overlay=x=307:y=150:format=yuv444,format=yuv420p,trim=end_frame=240,settb=1/24,setpts=N[arc]
